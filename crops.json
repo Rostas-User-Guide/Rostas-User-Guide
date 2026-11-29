@@ -290,18 +290,18 @@
     },
     "settings-opens-on-status": {
       "src": "settings-opens-on-status.png",
-      "box": [0, 0, 1608, 934],
-      "highlights": [[356, 88, 795, 143]]
+      "box": [0, 0, 1568, 685],
+      "highlights": [[490, 63, 789, 98]]
     },
     "settings-message-logs": {
       "src": "settings-message-logs.png",
-      "box": [244, 236, 1372, 668],
-      "highlights": [[407, 248, 707, 288]]
+      "box": [0, 0, 1568, 410],
+      "highlights": [[152, 6, 446, 43]]
     },
     "settings-system-status": {
       "src": "settings-system-status.png",
-      "box": [0, 0, 1128, 409],
-      "highlights": [[265, 31, 361, 272]]
+      "box": [0, 0, 1568, 256],
+      "highlights": [[378, 26, 507, 232]]
     },
     "settings-app-news-address": {
       "src": "settings-app-news-address.png",

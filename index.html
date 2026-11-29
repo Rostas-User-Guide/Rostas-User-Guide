@@ -832,6 +832,7 @@
     <div class="toc-children" id="children-c-new">
       <a class="toc-item toc-h2" href="#c-new-step1">Step 1 — Name &amp; Icon</a>
       <a class="toc-item toc-h2" href="#c-new-step2">Step 2 — Roles</a>
+      <a class="toc-item toc-h2" href="#c-new-past-roster">Starting from a past roster</a>
       <a class="toc-item toc-h2" href="#c-new-step3">Step 3 — Season</a>
       <a class="toc-item toc-h2" href="#c-new-step4">Step 4 — Volunteers</a>
       <a class="toc-item toc-h2" href="#c-new-step5">Step 5 — Set up</a>
@@ -1055,6 +1056,7 @@
       <div class="howdoi-label">Set-up and settings <span class="howdoi-count">3</span></div>
       <ul>
         <li><a href="#c-new-roster" data-job>Set up a new roster</a></li>
+        <li><a href="#c-new-past-roster" data-job>Set up a new roster from a past roster</a></li>
         <li><a href="#c-manage-roles" data-job>Add or change a role</a></li>
         <li><a href="#f-credits" data-job>Buy more text credits</a></li>
       </ul>
@@ -2528,6 +2530,8 @@
   </figure>
 
   <h3 class="sub-title" id="c-new-step2">Step 2 — Roles</h3>
+  <p>Step 2 opens on <strong>Start from rosters you already have</strong>. If you have a recent roster in Word, Excel or a spreadsheet, or a printed one you can photograph, start there: Rostas reads it and fills in the roles, the day, and each volunteer's roles, how often they serve and who they serve with. Nothing is used until you've checked it. See <a href="#c-new-past-roster">Starting from a past roster</a> below.</p>
+  <p>No past roster? Click <strong>Set up roles by hand instead</strong> and set them up as follows.</p>
   <p>Define the roles that need to be filled each time this roster runs. For each role, set a minimum and maximum number of people required, and, if you like, the time it <strong>Starts</strong>. You can add, rename, or retire roles later from <a href="#c-manage-roles">Adding and changing roles</a>.</p>
 
   <div class="callout callout-info">
@@ -2543,6 +2547,72 @@
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
     <strong>Role names matter.</strong> Use clear, specific names that volunteers will recognise — e.g. "Sound Desk", "Welcome Team", "Data Projection". These names appear in SMS messages and emails sent to volunteers.
+  </div>
+
+  <h3 class="sub-title" id="c-new-past-roster">Starting from a past roster</h3>
+  <p>A roster that works needs a lot of detail: the roles, the day, and for every volunteer what they do, how often, and who they serve with. Your past rosters already show most of this. Give Rostas one and it fills in Steps 2 to 5 for you to check, so setting up is mostly checking rather than typing.</p>
+
+  <ol class="steps">
+    <li><strong>Paste or upload your most recent roster.</strong> Copy the roster table from Word, Excel or Google Sheets, click in the <strong>Your most recent roster</strong> box and paste (<strong>Ctrl+V</strong>, or <strong>⌘+V</strong> on a Mac). Or click <strong>upload the file</strong>: a Word <code>.docx</code>, Excel <code>.xlsx</code>, a <code>.csv</code>, a PDF or a photo of a printed roster. The table appears in the box with a line such as "Got it: 9 rows × 3 columns", so you can see what Rostas read.</li>
+    <li><strong>Add older rosters if you have them (optional).</strong> Click <strong>+ Import another roster</strong> for up to three in all, most recent first. The older ones help Rostas see who used to serve and how often.</li>
+    <li><strong>Click Read roster →.</strong> Step 2 then opens with the roles already filled in.</li>
+  </ol>
+
+  <figure>
+    <img src="crops/new-roster-past-roster-paste.png" data-full="new-roster-past-roster-paste.png" alt="Start from rosters you already have: a past Welcome Team roster pasted into the Your most recent roster box, eight Sunday dates with Door and Morning Tea columns, and the line Got it: 9 rows × 3 columns" class="screenshot crop" width="638" height="506" loading="lazy" decoding="async">
+    <figcaption>A past roster pasted in from a spreadsheet: a row for each date, a column for each role, and the names in the cells.</figcaption>
+  </figure>
+
+  <p><strong>What Rostas can read.</strong> A table with a row (or column) of dates and a role name for each line, with the names of who served in the cells. Two people in one cell, such as "Ethan Doyle &amp; Rosa Benedetti", are both counted. If Rostas can't make sense of a pasted table, it tries once more with AI. If it still can't, it says how much it could read, so you can tidy the table and paste it again.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">🔒</span>
+    <strong>Photos and PDFs are read by AI.</strong> Rostas sends a photo or PDF to Claude, an AI from Anthropic, to copy the roster out of it. The picture, including the names in it, goes to Anthropic to be read; it isn't used to train AI. Crop the photo to just the roster table if you can.
+  </div>
+
+  <p>From there, each step shows a note beginning <strong>From your past roster</strong> that says what it filled in. Change anything that isn't right:</p>
+  <ul>
+    <li><strong>Step 2 — Roles:</strong> one role for each role in your past roster, for example "2 roles over 8 dates". <strong>Max</strong> is the usual number of people on a date. Check the minimums, rename or reorder the roles, and set a <strong>Starts</strong> time if you want one.</li>
+    <li><strong>Step 3 — Season:</strong> the day and how often, for example "Sunday on 100% of dates, weekly". You still choose <strong>First rostered role starts at</strong> (unless you gave a role a start time) and the start date.</li>
+    <li><strong>Step 4 — Volunteers:</strong> opens on <strong>Match names</strong> (below), then the people from your past roster are ticked for you.</li>
+    <li><strong>Step 5 — Set up:</strong> each volunteer's roles, how often they serve, and who they serve with are filled in, and each profile shows the dates it was worked out from.</li>
+  </ul>
+
+  <p id="c-new-match-names"><strong>Match names</strong></p>
+  <p>Your past roster names people the way you wrote them, like "Tom" or "Bev". Match names links each one to a volunteer in Rostas. Names that clearly belong to one person, including a usual nickname such as "Ollie" for Oliver, are matched automatically. The top line says how many, for example "5 of 7 matched automatically. 2 still to choose".</p>
+  <p>Each name Rostas isn't sure of gets a card showing how many times it appears and in which role. A <strong>Red</strong> card still needs a choice; a <strong>Gold</strong> choice is Rostas's best guess, so leave it if it's right. On each card, tap one of:</p>
+  <ul>
+    <li><strong>A volunteer's name</strong> — the people it might be. A first name on its own, like "Sophie", offers everyone with that name.</li>
+    <li><strong>Someone else…</strong> — type to find anyone else in Rostas.</li>
+    <li><strong>New person</strong> — adds them to Rostas. If your volunteers come from Infoodle, Planning Center or a Google Sheet, this button reads <strong>Add them in your Sheet, then re-match</strong> instead (or your database's name): add the person there first, so your two lists stay the same.</li>
+    <li><strong>Not a person</strong> — for something like "Combined service" or "No morning tea".</li>
+    <li><strong>There are really two</strong> — when one name covers two different people, such as two Johns. You then say which person served on each date.</li>
+  </ul>
+  <p>A name that stands for a family or couple ("The Smiths") shows the people Rostas thinks it means, ticked: untick anyone who isn't part of it and click <strong>Yes, that's them</strong>. Someone who has been made inactive shows as <strong>(inactive): skip</strong>.</p>
+  <p>Open <strong>Check these</strong> to see the names that were matched automatically, each with how many times they appear, and click <strong>Change</strong> beside any that are wrong. When every card is chosen, click <strong>Next: Volunteers →</strong>. <strong>Save</strong> keeps your choices so far if you need to stop.</p>
+
+  <figure>
+    <img src="crops/new-roster-match-names.png" data-full="new-roster-match-names.png" alt="Match names: 5 of 7 matched automatically, 2 still to choose. Red cards ask Who is Mere Tane? and Who is Sophie?, each with volunteer names, Someone else, Add them in your Sheet then re-match and Not a person; Check these (5 matched) below" class="screenshot crop" width="680" height="562" loading="lazy" decoding="async">
+    <figcaption>Two names to choose: "Sophie" (two volunteers share the name) and "Mere Tane", who isn't in this church's Google Sheet yet.</figcaption>
+  </figure>
+
+  <p id="c-new-past-roster-profiles"><strong>Checking what was filled in</strong></p>
+  <p>On Step 5, the count reads "6 still to check" instead of "still have no roles", because everyone already has roles from your past roster. Click <strong>Start with the first volunteer</strong> as usual. Each profile opens with a <strong>From your past roster</strong> note listing what was filled in and why:</p>
+  <ul>
+    <li><strong>Roles</strong> — each role they did, with how many dates, for example "Door: Does This (3 of 8 dates)".</li>
+    <li><strong>How often</strong> — their usual gap between dates, for example "every 3 weeks (their usual gap; served 3 of 8 dates)".</li>
+    <li><strong>Buddy</strong> or family — someone they nearly always served with, for example "with Ethan Doyle on 4 of 4 dates". <strong>Connect Buddy</strong> is switched on with that person already chosen.</li>
+  </ul>
+  <p>Change anything that isn't right, then press the gold <strong>›</strong> for the next volunteer. A past roster only shows what happened, not what people would like, so keep an eye out for someone who covered a role once as a favour, or who served more often than they'd want.</p>
+
+  <figure>
+    <img src="crops/new-roster-past-roster-profile.png" data-full="new-roster-past-roster-profile.png" alt="Rosa Benedetti's profile during setup, with the note From your past roster: Roles, Morning Tea: Does This (4 of 8 dates); How often, every 2 weeks; Buddy, with Ethan Doyle on 4 of 4 dates. Morning Tea is set to Does This, 2wk is chosen and Connect Buddy is on with Ethan Doyle" class="screenshot crop" width="824" height="358" loading="lazy" decoding="async">
+    <figcaption>A profile filled in from a past roster. The note at the top says where each setting came from.</figcaption>
+  </figure>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">⏳</span>
+    <strong>Give it a moment.</strong> Reading the roster and saving Steps 3 and 4 can take up to half a minute while the button shows <strong>Saving…</strong>. Click once and wait for the next step to appear.
   </div>
 
   <h3 class="sub-title" id="c-new-step3">Step 3 — Season</h3>
@@ -2573,6 +2643,7 @@
 
   <h3 class="sub-title" id="c-new-step4">Step 4 — Volunteers</h3>
   <p>Put everyone who serves on this roster on it. If nobody is in Rostas yet, the step opens by asking <strong>Where is your volunteer list now?</strong> with three ways to bring people in. Once people are in, it opens on the list instead: tick each volunteer who serves on this roster (use the search box on a long list, or <strong>Select all</strong>). The line above the list says how many are on this roster already, and they don't appear in it again.</p>
+  <p>Started from a past roster? This step opens on <a href="#c-new-match-names">Match names</a> first, and then the people from your past roster are already ticked: untick anyone who no longer serves.</p>
   <p>Only a name is required, but add mobile numbers and emails wherever you have them: they're how volunteers get their roster, availability requests and replacement asks.</p>
 
   <figure>
@@ -2615,6 +2686,7 @@
 
   <h3 class="sub-title" id="c-new-step5">Step 5 — Set up</h3>
   <p>This step is what makes your first roster right. It shows how many of the roster's volunteers are set up, with a progress bar, and how many still have no roles. A volunteer with no roles is left out of every build.</p>
+  <p>Started from a past roster? Everyone's roles, how often and who they serve with are already filled in, so this step is for checking them: see <a href="#c-new-past-roster-profiles">Checking what was filled in</a>.</p>
 
   <figure>
     <img src="crops/new-roster-step5-setup.png" data-full="new-roster-step5-setup.png" alt="Set up each volunteer on Lockup: 0 of 21 Lockup volunteers are set up, 21 still have no roles, a list of what to set on each profile and a Start with the first volunteer button" class="screenshot crop" width="702" height="589" loading="lazy" decoding="async">

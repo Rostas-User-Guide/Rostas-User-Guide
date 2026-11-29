@@ -396,6 +396,7 @@
   .tl-amber { background: var(--amber-light); border-top: 3px solid var(--amber); }
   .tl-red   { background: var(--red-light);   border-top: 3px solid var(--red); }
   .tl-blue  { background: #e4eefa;            border-top: 3px solid #1e4a7a; }
+.tl-purple { background: #efe9fb;           border-top: 3px solid #7b5cc4; }
   .tl-card .tl-label { font-weight: 700; margin-bottom: 3px; font-size: 13.5px; }
 
   .screenshot {
@@ -817,7 +818,7 @@
 
     <!-- Part D -->
     <div class="toc-part">Part D — Insights</div>
-    <a class="toc-item toc-h1" href="#d-overview">The overview table</a>
+    <a class="toc-item toc-h1" href="#d-overview">The role bar</a>
     <a class="toc-item toc-h1" href="#d-role-detail">Digging into a role</a>
     <a class="toc-item toc-h1" href="#d-reorder">Reordering roles</a>
 
@@ -881,7 +882,7 @@
     </div>
     <div class="toc-children" id="children-d-actions">
       <a class="toc-item toc-h2" href="#d-connected">Seeing connected cards</a>
-      <a class="toc-item toc-h2" href="#d-decline">Saving someone as declined</a>
+      <a class="toc-item toc-h2" href="#d-decline">Finding a sub</a>
       <a class="toc-item toc-h2" href="#d-empty">Emptying a slot</a>
       <a class="toc-item toc-h2" href="#d-live">When the roster changes</a>
     </div>
@@ -1159,8 +1160,8 @@
   <p>The Board is your day-to-day view of the current roster. It shows every slot, every date, and every volunteer assignment at a glance. A traffic light colour system tells you instantly what's filled, what's pending, and what needs attention.</p>
 
   <figure>
-    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Roster Board showing the full grid with colour-coded cells" class="screenshot crop" width="1224" height="428" loading="lazy" decoding="async">
-    <figcaption>The Roster Board — dates run down the left, roles across the top. Click any cell to select it and take action. Use the roster type tabs at the top to switch between rosters.</figcaption>
+    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board: roster buttons along the top, the colour key (Filled, Pending, Unfilled, Subs Chain, Subs exhausted) with the role-link and pairing keys, and the grid of dates and role columns with green, red dashed, grey Paused and one blue card" class="screenshot crop" width="1112" height="594" loading="lazy" decoding="async">
+    <figcaption>The Roster Board — dates run down the left, roles across the top. Click any card to select it and take action. Use the roster buttons at the top to switch between rosters; the colour key is under the Board's title.</figcaption>
   </figure>
 
   <div class="tl-grid">
@@ -1172,13 +1173,17 @@
       <div class="tl-label">🟡 Pending</div>
       Provisionally assigned (volunteer marked Not sure). Monitor for confirmation.
     </div>
-    <div class="tl-card tl-blue">
-      <div class="tl-label">🔵 SMS Chain</div>
-      The replacement chain is running — Rostas is asking backup volunteers. The card says “In chain”.
-    </div>
     <div class="tl-card tl-red">
       <div class="tl-label">🔴 Unfilled</div>
       No suitable volunteer found automatically. Needs your attention.
+    </div>
+    <div class="tl-card tl-blue">
+      <div class="tl-label">🔵 Subs Chain</div>
+      The replacement chain is running — Rostas is asking backup volunteers, by app message or text.
+    </div>
+    <div class="tl-card tl-purple">
+      <div class="tl-label">🟣 Subs exhausted</div>
+      The replacement chain ran out of people to ask. Nobody is being asked now, so choose a replacement yourself.
     </div>
   </div>
 
@@ -1747,11 +1752,11 @@
     </table></div>
 
   <h2 class="section-title" id="e-list">The profiles list</h2>
-  <p>Once your volunteers are in, the Profiles list shows everyone in one place: their photo, name, roster types, phone, email, whether they have the app installed, and their notifications. The photo is one the volunteer added in the Rostas app; until they add one you'll see their initials in the circle instead. Search by name, email, or phone, or filter by Roster Type at the top of the page, or Active, Inactive, or All using the chips below the search bar. Click any row to open that volunteer's profile.</p>
+  <p>Once your volunteers are in, the Profiles list shows everyone in one place: their photo, name, roster types, phone, email, <strong>App</strong> (a phone icon when they have the Rostas app installed) and their notifications. The photo is one the volunteer added in the Rostas app; until they add one you'll see their initials in the circle instead. Search by name, email, or phone, or filter by Roster Type at the top of the page, or Active, Inactive, or All using the chips below the search bar. Click any row to open that volunteer's profile.</p>
 
   <figure>
-    <img src="crops/vol-list.png" data-full="vol-list.png" alt="The Profiles list: No roles set, Import Volunteers and Add Volunteer buttons and the search box along the top, All, Active, Inactive and Needs review chips, then rows for Amy Thornton, Paul Unsetly, Fiona Walsh and Marcus Williams, each with a photo or initials circle, a tick box, name, roster types, phone, email, app installed and notifications" class="screenshot crop" width="1215" height="549" loading="lazy" decoding="async">
-    <figcaption>The Profiles list — everyone in one place, with each volunteer's photo or initials on the left. The toolbar holds Import Volunteers and Add Volunteer; click any row to open a profile.</figcaption>
+    <img src="crops/vol-list.png" data-full="vol-list.png" alt="The Profiles list: No roles set, Import Volunteers and Add Volunteer buttons and the search box along the top, All, Active and Inactive chips, then rows for Ruth Abernethy, Sophie Anderson, Felix Arden and Rosa Benedetti, each with a photo or initials circle, a tick box, name, roster types, phone, email, App and Notifications. Sophie Anderson has a phone icon under App and Not set up under Notifications." class="screenshot crop" width="1043" height="454" loading="lazy" decoding="async">
+    <figcaption>The Profiles list — everyone in one place, with each volunteer's photo or initials on the left. The toolbar holds Import Volunteers and Add Volunteer. A phone icon in the <strong>App</strong> column means that volunteer has the Rostas app. Click any row to open a profile.</figcaption>
   </figure>
 
   <div class="callout callout-tip">
@@ -1769,7 +1774,7 @@
   </ol>
 
   <figure>
-    <img src="crops/vol-bulk-select.png" data-full="vol-bulk-select.png" alt="The Profiles list with three volunteers ticked and a bar above the list reading 3 selected, with Cancel, Add to roster and Delete selected buttons" class="screenshot crop" width="1215" height="609" loading="lazy" decoding="async">
+    <img src="crops/vol-bulk-select.png" data-full="vol-bulk-select.png" alt="The Profiles list with three volunteers ticked, Sophie Anderson, Felix Arden and Rosa Benedetti, and a bar above the list reading 3 selected, with Cancel, Add to roster and Delete selected buttons" class="screenshot crop" width="1043" height="514" loading="lazy" decoding="async">
     <figcaption>Three volunteers ticked. The bar above the list says how many are selected and holds the actions.</figcaption>
   </figure>
 
@@ -2349,45 +2354,56 @@
     <figcaption>Insights lives in the side nav, right below Profiles.</figcaption>
   </figure>
 
-  <h2 class="section-title" id="d-overview">The overview table</h2>
-  <p>Pick a roster along the top (Sunday, Music, Community Meal, and so on) and Insights shows every one of its roles against your next unbuilt window of dates. Two separate numbers matter for each role:</p>
+  <h2 class="section-title" id="d-overview">The role bar</h2>
+  <p>Pick a roster along the top (Sunday, Music, Community Meal, and so on) and Insights shows every one of its roles against your next unbuilt window of dates. The heading gives those dates, for example <strong>Fill your next roster · 4 Apr–23 May</strong>.</p>
+
+  <p>Under the heading, a navy <strong>role bar</strong> lists the roster's roles in order. It stays pinned to the top of the page as you scroll, so you can always see which roles need help and jump between them:</p>
+  <ul>
+    <li><strong>Red, with a warning sign:</strong> not enough volunteers to fill every must-fill (Min) slot.</li>
+    <li><strong>Green, with a tick:</strong> enough volunteers for every must-fill slot.</li>
+    <li><strong>White:</strong> no forecast yet for this roster.</li>
+  </ul>
+  <p>Click a role in the bar to jump to its card. The first button in the bar is the roster you're looking at; click it to go back to the top of the page and choose a different roster.</p>
+
+  <figure>
+    <img src="crops/insights-overview-table.png" data-full="insights-overview-table.png" alt="Insights page for Sunday headed Fill your next roster, 4 Apr to 23 May, with the navy role bar: a Sunday button, then Baking and Morning Tea, Door and Offering and Serving Morning Tea in red with warning signs, and Barista Coffee and Prayer Ministry in green with ticks. Below it the Baking and Morning Tea card shows Min short by 9 slots and Max short by 9 slots." class="screenshot crop" width="1092" height="272" loading="lazy" decoding="async">
+    <figcaption>Sunday's next build window. In the role bar, three roles are red (short on Min) and two are green. The first card, Baking &amp; Morning Tea, says how short it is.</figcaption>
+  </figure>
+
+  <p>Each role's card then gives the numbers. Two separate numbers matter for each role:</p>
 
   <div class="tbl-wrap">
     <table>
-      <thead><tr><th>Column</th><th>What it means</th></tr></thead>
+      <thead><tr><th>Pill on the card</th><th>What it means</th></tr></thead>
       <tbody>
-        <tr><td><strong>People</strong></td><td>How many volunteers currently hold this role.</td></tr>
-        <tr><td><strong>Must-fill (Min)</strong></td><td>The fewest people needed for the role to actually function, across the whole build window.</td></tr>
-        <tr><td><strong>Ideal (Max)</strong></td><td>The full complement you'd like, across the same window.</td></tr>
-        <tr><td><strong>Min status / Max status</strong></td><td>Whether the forecast reaches each of those numbers: green "OK", or pink "short by N slots".</td></tr>
+        <tr><td><strong>N primary</strong></td><td>How many volunteers do this as one of their regular roles.</td></tr>
+        <tr><td><strong>N fillable</strong></td><td>How many more can fill in for this role when needed.</td></tr>
+        <tr><td><strong>N spots to fill</strong></td><td>How many slots the role has across the build window.</td></tr>
+        <tr><td><strong>Min OK / Min short by N slots</strong></td><td>Whether the forecast reaches the fewest people the role needs to actually function, across the whole window: green "OK", or red "short by N slots".</td></tr>
+        <tr><td><strong>Max OK / Max short by N slots</strong></td><td>The same for the full complement you'd like (the role's Max).</td></tr>
       </tbody>
     </table>
   </div>
 
-  <figure>
-    <img src="crops/insights-overview-table.png" data-full="insights-overview-table.png" alt="Insights page headed Fill your next roster, with roster tabs and the overview table: Role, People, Must-fill (Min), Ideal (Max), Min status and Max status. Barista Coffee shows Min OK and Max OK; Prayer Ministry shows Min and Max short by 2 slots." class="screenshot crop" width="730" height="412" loading="lazy" decoding="async">
-    <figcaption>The overview table for Sunday's next build window. Barista Coffee has enough people; Prayer Ministry is 2 slots short on both Min and Max.</figcaption>
-  </figure>
-
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Min and Max are different questions.</strong> A role can be "Min OK" — enough people to function — while still short of "Ideal (Max)", the fuller complement you'd rather have. Watch Min status first; it's the number that actually stops a roster running short-handed. When a role's Min and Max are the same number, the two statuses always agree.
+    <strong>Min and Max are different questions.</strong> A role can be "Min OK" — enough people to function — while still short of its Max, the fuller complement you'd rather have. Watch Min first (it's what the role bar's red and green show); it's the number that actually stops a roster running short-handed. When a role's Min and Max are the same number, the two statuses always agree.
   </div>
 
   <h3 class="sub-title" id="d-recompute">When the forecast is out of date</h3>
-  <p>The statuses come from a forecast that Rostas makes automatically overnight. After you change a role's numbers, the roles themselves, or a volunteer's limits, the statuses become quick estimates until then, and a note above the table says so. Click <strong>Recompute now</strong> if you want the exact forecast straight away. It takes about 3–4 minutes, sometimes longer, and you can leave the page while it runs. When it's ready, Insights offers a <strong>Reload</strong> button that brings you back to the same roster. A roster that has never had a forecast shows the same button, and its status columns stay empty until one runs. When the forecast is up to date, there's no note and no button.</p>
+  <p>The statuses come from a forecast that Rostas makes automatically overnight. After you change a role's numbers, the roles themselves, or a volunteer's limits, the statuses become quick estimates until then, and a note above the role bar says so. Click <strong>Recompute now</strong> if you want the exact forecast straight away. It takes about 3–4 minutes, sometimes longer, and you can leave the page while it runs. When it's ready, Insights offers a <strong>Reload</strong> button that brings you back to the same roster. A roster that has never had a forecast shows the same button, and its status columns stay empty until one runs. When the forecast is up to date, there's no note and no button.</p>
 
   <figure>
-    <img src="crops/insights-recompute-note.png" data-full="insights-recompute-note.png" alt="A note above the Marae Volunteers table: roles or volunteers have changed since the last forecast, so these statuses are quick estimates; the exact forecast updates automatically overnight; recomputing now takes about 3 to 4 minutes. A Recompute now button on the right." class="screenshot crop" width="730" height="288" loading="lazy" decoding="async">
+    <img src="crops/insights-recompute-note.png" data-full="insights-recompute-note.png" alt="Community Meal on Insights, 16 Nov to 22 Feb. A note above the role bar: roles or volunteers have changed since the last forecast, so these statuses are quick estimates; the exact forecast updates automatically overnight; recomputing now takes about 3 to 4 minutes. A Recompute now button on the right." class="screenshot crop" width="1125" height="352" loading="lazy" decoding="async">
     <figcaption>Something changed since the last forecast, so these statuses are estimates. Recompute now gets the exact forecast without waiting for the overnight run.</figcaption>
   </figure>
 
   <h2 class="section-title" id="d-role-detail">Digging into a role</h2>
-  <p>Click a role's name to jump to its card further down the page. A card with a pink border is short of its Min; a green border means Min is OK. Each card repeats that role's numbers (how many people do it as a primary role, how many fill in, and the spots to fill), then lists every volunteer linked to it in three columns. A volunteer's pill shows their current frequency limit, and where it would genuinely help, a yellow tip suggests a change. Names in gold are people who fill in for this role rather than doing it regularly.</p>
+  <p>Click a role in the role bar to jump to its card further down the page. The pills at the top of the card say whether it's short: a red <strong>Min short by N slots</strong> pill means it can't fill every must-fill slot, and a green <strong>Min OK</strong> means it can. Under the pills, the card lists every volunteer linked to the role in up to four columns. A volunteer's pill shows their current frequency limit, and where it would genuinely help, a yellow tip suggests a change. Names in gold are people who fill in for this role rather than doing it regularly.</p>
 
   <figure>
-    <img src="crops/insights-role-detail-recruit.png" data-full="insights-role-detail-recruit.png" alt="Rice role card with a pink border: 20 primary, 32 spots to fill, Min short by 2 slots, Max short by 10 slots, an Add volunteer fills about 4 slots tip, and volunteer rows each showing a yellow 2wk fills 2 tip above a 4wk current pill" class="screenshot crop" width="730" height="414" loading="lazy" decoding="async">
-    <figcaption>Community Meal's Rice card. It's short of its Min, so it has a pink border. Most volunteers carry a yellow tip: moving them from every 4 weeks to every 2 would fill 2 more slots each. The Add volunteer tip says what one new recruit would add.</figcaption>
+    <img src="crops/insights-role-detail-recruit.png" data-full="insights-role-detail-recruit.png" alt="Curry role card: 15 primary, 2 fillable, 32 spots to fill from 16 Nov to 22 Feb, Min short by 3 slots, Max short by 11 slots, an Add volunteer fills about 4 slots tip, and the first row of volunteers, Sophie Anderson, Tane Horomona, Hana Sampleton and Tom Bradshaw in gold, each with a yellow 2wk fills 2 tip above a 4wk current pill" class="screenshot crop" width="1026" height="200" loading="lazy" decoding="async">
+    <figcaption>The top of Community Meal's Curry card. It's 3 slots short of its Min. Each volunteer carries a yellow tip: moving them from every 4 weeks to every 2 would fill 2 more slots each. The Add volunteer tip says what one new recruit would add. Tom Bradshaw, in gold, fills in for this role.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
@@ -2406,11 +2422,11 @@
 
   <p>Clicking anywhere else on a volunteer's row, including the "Nwk current" pill, opens their profile.</p>
 
-  <p>Some rows have a small grey note after the name. <strong>"with Rebecca"</strong> means this person serves with a buddy or household partner, and <strong>"+ Door &amp; Offering"</strong> means they have a role linked to this one, so they also do it on the same date (see <a href="#e-detail-relational">relational rostering</a>). Hover over the note for the details. The forecast in the statuses already allows for these links, but the yellow "fills N" estimates don't, so recompute to see the real effect of a change. A tip that the pairing wouldn't allow (for example, every 6 weeks for someone whose buddy serves every 4) isn't shown at all.</p>
+  <p>Some rows have a small grey note after the name. <strong>"with Tom"</strong> means this person serves with a buddy or household partner, and <strong>"+ Door &amp; Offering"</strong> means they have a role linked to this one, so they also do it on the same date (see <a href="#e-detail-relational">relational rostering</a>). A long note is shortened with "…"; hover over it for the details. The forecast in the statuses already allows for these links, but the yellow "fills N" estimates don't, so recompute to see the real effect of a change. A tip that the pairing wouldn't allow (for example, every 6 weeks for someone whose buddy serves every 4) isn't shown at all.</p>
 
   <figure>
-    <img src="crops/insights-linked-notes.png" data-full="insights-linked-notes.png" alt="Baking and Morning Tea role card in three columns. David Chen has a grey with Rebecca note, Sarah Mitchell a grey plus Door note, and Emma Larsen's name is in gold." class="screenshot crop" width="730" height="460" loading="lazy" decoding="async">
-    <figcaption>Sunday's Baking &amp; Morning Tea card. David Chen serves with Rebecca, and Sarah Mitchell's Baking role is linked to Door &amp; Offering. Emma Larsen, in gold, fills in for this role.</figcaption>
+    <img src="crops/insights-linked-notes.png" data-full="insights-linked-notes.png" alt="Barista Coffee role card in four columns, Min OK and Max OK. Liam Fraser has a grey with Tom note, several others have shortened with notes, and Lisa Ngatai and Chris Parata are in gold." class="screenshot crop" width="1026" height="328" loading="lazy" decoding="async">
+    <figcaption>Sunday's Barista Coffee card. Liam Fraser serves with Tom; the other "with …" notes are shortened, so hover to read them. Lisa Ngatai and Chris Parata, in gold, fill in for this role.</figcaption>
   </figure>
 
   <h2 class="section-title" id="d-reorder">Reordering roles</h2>
@@ -2818,7 +2834,7 @@
       Provisionally assigned (volunteer marked Not sure). Will receive a confirm/decline message.
     </div>
     <div class="tl-card tl-blue">
-      <div class="tl-label">🔵 SMS Chain</div>
+      <div class="tl-label">🔵 Subs Chain</div>
       A replacement is being found for this slot.
     </div>
     <div class="tl-card tl-red">
@@ -3231,8 +3247,8 @@
   <p>The Board shows every roster date as a row, with roles as columns. Each cell shows the assigned volunteer's name and date. Colour coding tells you the status of each assignment at a glance.</p>
 
   <figure>
-    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Roster Board showing the full grid with colour-coded cells, role headers, and legend" class="screenshot crop" width="1224" height="428" loading="lazy" decoding="async">
-    <figcaption>The Roster Board — dates run down the left, role columns across the top with green headers. Use the roster type tabs at the very top to switch between rosters. The legend and frequency search are in the header row above the grid.</figcaption>
+    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board with the roster buttons highlighted at the top and the colour key highlighted under the title: Filled, Pending, Unfilled, Subs Chain and Subs exhausted circles. Below, the grid of dates and green role headings with Filled, Unfilled, Paused and one blue Subs Chain card" class="screenshot crop" width="1112" height="594" loading="lazy" decoding="async">
+    <figcaption>The Roster Board — dates run down the left, role columns across the top with green headings. Use the roster buttons at the very top to switch between rosters. The colour key sits under the Board's title, with the volunteer search on the right.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
@@ -3243,8 +3259,9 @@
       <tbody>
         <tr><td><span style="background:#e8f5ee;border:1px solid #2d7a4f;padding:2px 10px;border-radius:4px;font-size:12px;">Green</span></td><td><strong>Filled</strong></td><td>Rostered, and marked available. (Confirming is separate: the volunteer taps “Yes, I'll be there”.)</td></tr>
         <tr><td><span style="background:#fef3c7;border:1px solid #d97706;padding:2px 10px;border-radius:4px;font-size:12px;">Amber</span></td><td><strong>Pending</strong></td><td>Volunteer marked Not sure — provisionally assigned, awaiting confirmation.</td></tr>
-        <tr><td><span style="background:#e8f0fb;border:1px solid #4a7cd4;padding:2px 10px;border-radius:4px;font-size:12px;">Blue</span></td><td><strong>SMS Chain</strong></td><td>Replacement chain active — Rostas is asking backup volunteers automatically (app notification, or a text).</td></tr>
         <tr><td><span style="background:#fdecea;border:1px solid #c0392b;padding:2px 10px;border-radius:4px;font-size:12px;">Red</span></td><td><strong>Unfilled</strong></td><td>No volunteer assigned. Needs attention.</td></tr>
+        <tr><td><span style="background:#e8f0fb;border:1px solid #4a7cd4;padding:2px 10px;border-radius:4px;font-size:12px;">Blue</span></td><td><strong>Subs Chain</strong></td><td>Replacement chain active — Rostas is asking backup volunteers automatically (app notification, or a text).</td></tr>
+        <tr><td><span style="background:#efe9fb;border:1px solid #7b5cc4;padding:2px 10px;border-radius:4px;font-size:12px;">Purple</span></td><td><strong>Subs exhausted</strong></td><td>The replacement chain ran out of people to ask, so nobody is being asked any more. Choose a replacement yourself, or keep the person on. See <a href="#d-actions">Changing a card on the Board</a>.</td></tr>
         <tr><td><span style="background:#ffffff;border:1px solid #d0d0d0;padding:2px 10px;border-radius:4px;font-size:12px;">White</span></td><td><strong>Excluded</strong></td><td>Date was excluded from this roster during confirmation. Not a gap to fill — nothing needs doing.</td></tr>
       </tbody>
     </table>
@@ -3256,15 +3273,15 @@
   </div>
 
   <h3 class="sub-title" id="d-legend">Legend and Frequency</h3>
-  <p>The legend row at the top of the board shows the four colours (white excluded dates have no chip of their own). To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned.</p>
+  <p>The colour key under the Board's title shows each colour as a small labelled circle: Filled, Pending and Unfilled on the first line, Subs Chain and Subs exhausted on the second (white excluded dates have no circle of their own). Beside it, the <strong>Role links</strong> and <strong>Relates to</strong> keys explain the small icons on the cards. To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned.</p>
 
   <h3 class="sub-title" id="d-print">Printing the roster</h3>
   <p>To print the roster for a noticeboard or to hand out:</p>
   <ol class="steps">
     <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out.
       <figure>
-        <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Roster Board: roster buttons, the four-colour legend, role-link and pairing keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1209" height="164" loading="lazy" decoding="async">
-        <figcaption>The top of the Roster Board: the legend on the left, and <strong>Print / save as PDF</strong> under the volunteer search.</figcaption>
+        <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Sunday Roster Board: the colour key circles Filled, Pending, Unfilled, Subs Chain and Subs exhausted, the Role links and Relates to keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1112" height="90" loading="lazy" decoding="async">
+        <figcaption>The top of the Roster Board: the colour key on the left, and <strong>Print / save as PDF</strong> under the volunteer search.</figcaption>
       </figure>
     </li>
     <li>Click <strong>Print / save as PDF</strong> at the top of the new tab.</li>
@@ -3276,23 +3293,25 @@
   <p>Click any card on the Board to select it. The card gets a navy border and an action bar appears above the green role headings, showing who is on the card, their frequency and any recent change, with buttons on the right. The buttons depend on the card: a Filled card has nothing to confirm, so it shows no fill button at all.</p>
 
   <figure>
-    <img src="crops/board-action-bar-filled.png" data-full="board-action-bar-filled.png" alt="Roster Board with a Filled card selected and the navy action bar showing Save as declined, Replace, Swap with and Close" class="screenshot crop" width="882" height="170" loading="lazy" decoding="async">
-    <figcaption>A Filled card selected. The action bar shows Save as declined, Replace and Swap with…; there's no fill button because the card is already Filled.</figcaption>
+    <img src="crops/board-action-bar-filled.png" data-full="board-action-bar-filled.png" alt="Roster Board with Ben Nakamura's Filled card selected and the navy action bar showing Open Ben's Profile, Find sub (highlighted), Empty, a ticked Tell Ben box, Replace, Swap with and Close" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
+    <figcaption>A Filled card selected. The action bar shows Find sub, Empty, the Tell Ben box, Replace and Swap with…; there's no fill button because the card is already Filled. On the left, the bar says how often Ben serves, who he serves with and his linked role.</figcaption>
+  </figure>
+
+  <p>A <strong>Pending</strong> card has the same buttons, with <strong>Confirm</strong> first.</p>
+
+  <figure>
+    <img src="crops/board-action-bar-chain.png" data-full="board-action-bar-chain.png" alt="Roster Board with Rebecca Chen's blue Subs Chain card selected and the navy action bar showing Open Rebecca's Profile, Keep Rebecca, stop requests, Empty, Pick replacement, Swap with and Close" class="screenshot crop" width="1176" height="131" loading="lazy" decoding="async">
+    <figcaption>A card in a Subs Chain (blue) selected. <strong>Keep Rebecca, stop requests</strong> keeps her on; <strong>Pick replacement</strong> lets you choose who covers instead of waiting for replies.</figcaption>
   </figure>
 
   <figure>
-    <img src="crops/board-action-bar-pending.png" data-full="board-action-bar-pending.png" alt="Roster Board with Daniel's Pending card selected and the navy action bar showing Confirm, Save as declined, Replace, Swap with and Close" class="screenshot crop" width="852" height="219" loading="lazy" decoding="async">
-    <figcaption>A Pending card selected. <strong>Confirm</strong> appears first, then the same buttons as a Filled card.</figcaption>
+    <img src="crops/board-action-bar-exhausted.png" data-full="board-action-bar-exhausted.png" alt="Roster Board with James Taufa's purple Subs exhausted card selected and the navy action bar showing Open James's Profile, Keep James, Empty, Pick replacement, Swap with and Close. His linked card in Door and Offering the same day has a bold green border" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
+    <figcaption>A Subs exhausted (purple) card selected: the chain ran out of people to ask. <strong>Keep James</strong> keeps him on (there are no requests left to stop); <strong>Pick replacement</strong> lets you choose who covers.</figcaption>
   </figure>
 
   <figure>
-    <img src="crops/board-action-bar-chain.png" data-full="board-action-bar-chain.png" alt="Roster Board with Grace's blue SMS-chain card selected and the navy action bar showing Keep Grace, stop requests, Pick replacement, Swap with and Close" class="screenshot crop" width="852" height="219" loading="lazy" decoding="async">
-    <figcaption>A card in an SMS chain (blue) selected. <strong>Keep Grace, stop requests</strong> keeps her on; <strong>Pick replacement</strong> lets you choose who covers instead of waiting for replies.</figcaption>
-  </figure>
-
-  <figure>
-    <img src="crops/board-action-bar-empty.png" data-full="board-action-bar-empty.png" alt="Roster Board with Daniel Park's Filled card selected and the Empty button highlighted in the navy action bar, between Save as declined and Replace" class="screenshot crop" width="1192" height="176" loading="lazy" decoding="async">
-    <figcaption>The <strong>Empty</strong> button sits next to <strong>Save as declined</strong>. Use it to take someone off a card and leave the slot Unfilled, without asking anyone to cover.</figcaption>
+    <img src="crops/board-action-bar-empty.png" data-full="board-action-bar-empty.png" alt="Roster Board with Ben Nakamura's Filled card selected and the Empty button and the ticked Tell Ben box highlighted in the navy action bar, between Find sub and Replace" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
+    <figcaption>The <strong>Empty</strong> button sits next to <strong>Find sub</strong>, followed by the <strong>Tell Ben</strong> box. Use Empty to take someone off a card and leave the slot Unfilled, without asking anyone to cover.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
@@ -3301,12 +3320,15 @@
         <tr><th>Button</th><th>Shows on</th><th>What it does</th></tr>
       </thead>
       <tbody>
+        <tr><td><strong>Open …'s Profile</strong><br><em>(e.g. Open Ben's Profile)</em></td><td>Any card with someone on it</td><td>Opens that volunteer's profile.</td></tr>
         <tr><td><strong>Confirm</strong></td><td>Pending cards</td><td>Marks the card Filled for the person already on it. Use it when they've confirmed in person or by phone. Sends nothing.</td></tr>
         <tr><td><strong>Undo decline</strong></td><td>Declined cards</td><td>Puts the person back on the card as Filled. Use it when they declined by mistake or have changed their mind. Sends nothing.</td></tr>
-        <tr><td><strong>Keep … stop requests</strong><br><em>(shows the volunteer's name, e.g. Keep Sarah, stop requests)</em></td><td>Cards in an SMS chain (blue)</td><td>Keeps the original person on and stops the replacement requests. Use it when they've told you they can come after all. Sends nothing.</td></tr>
-        <tr><td><strong>Save as declined</strong></td><td>Filled, Pending and Declined cards</td><td>Asks you to confirm, then marks the person declined and starts the automated SMS replacement chain. See <a href="#d-decline">Saving someone as declined</a>.</td></tr>
-        <tr><td><strong>Empty</strong></td><td>Filled, Pending and Declined cards, and cards in an SMS chain (blue)</td><td>Asks you to confirm, then takes the person off and leaves the slot <strong>Unfilled</strong>. Nobody is asked to cover, and any requests already going out stop. See <a href="#d-empty">Emptying a slot</a>.</td></tr>
-        <tr><td><strong>Replace</strong></td><td>Any card with someone on it (reads <strong>Pick replacement</strong> on a card in an SMS chain)</td><td>Opens the replacement panel so you choose who covers. See <a href="#d-replace">Choosing a replacement yourself</a>.</td></tr>
+        <tr><td><strong>Keep … stop requests</strong><br><em>(shows the volunteer's name, e.g. Keep Sarah, stop requests)</em></td><td>Cards in a Subs Chain (blue)</td><td>Keeps the original person on and stops the replacement requests. Use it when they've told you they can come after all. Sends nothing.</td></tr>
+        <tr><td><strong>Keep …</strong><br><em>(e.g. Keep James)</em></td><td>Subs exhausted cards (purple)</td><td>Keeps the original person on. The chain has already run out of people, so there are no requests to stop. Sends nothing.</td></tr>
+        <tr><td><strong>Find sub</strong></td><td>Filled, Pending and Declined cards</td><td>Saves the person as declined straight away and starts the automated replacement chain to find a sub. See <a href="#d-decline">Finding a sub</a>.</td></tr>
+        <tr><td><strong>Empty</strong></td><td>Filled, Pending and Declined cards, and Subs Chain (blue) and Subs exhausted (purple) cards</td><td>Takes the person off straight away and leaves the slot <strong>Unfilled</strong>. Nobody is asked to cover, and any requests already going out stop. See <a href="#d-empty">Emptying a slot</a>.</td></tr>
+        <tr><td><strong>Tell …</strong> tick box<br><em>(e.g. Tell Ben)</em></td><td>Filled and Pending cards</td><td>Ticked to start with. While it's ticked, <strong>Find sub</strong> and <strong>Empty</strong> let the person know they're no longer rostered. Untick it first if you've already told them.</td></tr>
+        <tr><td><strong>Replace</strong></td><td>Any card with someone on it (reads <strong>Pick replacement</strong> on a Subs Chain or Subs exhausted card)</td><td>Opens the replacement panel so you choose who covers. See <a href="#d-replace">Choosing a replacement yourself</a>.</td></tr>
         <tr><td><strong>Assign volunteer</strong></td><td>Unfilled cards (red dashed)</td><td>Opens the same panel so you can fill the gap.</td></tr>
         <tr><td><strong>Swap with…</strong></td><td>Any card with someone on it</td><td>Swaps this assignment with another volunteer's slot — both move at once. Rostas flags any clashes as amber warnings, but they're advisory: you can always proceed.</td></tr>
         <tr><td><strong>Close</strong></td><td>Every card</td><td>Deselects the card without making any changes.</td></tr>
@@ -3337,51 +3359,39 @@
     <figcaption>Rebecca Chen selected. David Chen, who is paired with her and serving the same Sunday, gets a bold green border.</figcaption>
   </figure>
 
-  <h3 class="sub-title" id="d-decline">Saving someone as declined</h3>
+  <h3 class="sub-title" id="d-decline">Finding a sub</h3>
   <p>When a volunteer tells you they can't make it:</p>
   <ol class="steps">
     <li>Click their card on the Board.</li>
-    <li>Click <strong>Save as declined</strong>. A confirm step opens under the action bar.</li>
-    <li>Leave the <strong>Let … know they're no longer rostered</strong> box ticked (it shows the volunteer's name, for example <em>Let Sarah know they're no longer rostered</em>), or untick it if you've already spoken to them.
-      <figure>
-        <img src="crops/board-decline-confirm.png" data-full="board-decline-confirm.png" alt="Board confirm step: Save Daniel as declined? Rostas will start asking others to cover, with a ticked box Let Daniel know they're no longer rostered" class="screenshot crop" width="882" height="195" loading="lazy" decoding="async">
-        <figcaption>The decline confirm step. The "Let … know they're no longer rostered" box, with the volunteer's name, is ticked to start with.</figcaption>
-      </figure>
-    </li>
-    <li>Click <strong>Save as declined</strong> again. (Click <strong>Cancel</strong> to change nothing.)</li>
+    <li>Leave the <strong>Tell …</strong> box in the action bar ticked (it shows the volunteer's first name, for example <em>Tell Sarah</em>), or untick it if you've already spoken to them.</li>
+    <li>Click <strong>Find sub</strong>. It saves straight away: there's no confirm step.</li>
   </ol>
   <p>What happens next:</p>
   <ul>
     <li>If that date's roster has already gone out and the box was ticked, Rostas tells them: an app notification, or a text with a link to their roster if they don't have the app.</li>
     <li>If the roster for that date hasn't gone out yet, nothing is sent and the Board tells you so. They simply won't be on the roster when it's sent.</li>
-    <li>Rostas then starts the <a href="#d-sms-chain">SMS replacement chain</a> to find someone to cover. If the roster is paused, the card waits for you instead.</li>
+    <li>Rostas then starts the <a href="#d-sms-chain">replacement chain</a> to find someone to cover, and the card turns blue (Subs Chain). If the chain runs out of people to ask, the card turns purple (Subs exhausted). If the roster is paused, the card waits for you instead.</li>
   </ul>
 
   <h3 class="sub-title" id="d-empty">Emptying a slot</h3>
   <p>Sometimes you want someone off a card but don't want Rostas to start texting people to cover it, and you don't know yet who should do it instead. For example, the service format is changing that week, or you'll sort it out in person on Sunday. <strong>Empty</strong> takes the person off and leaves the slot Unfilled, ready for you to fill later.</p>
   <ol class="steps">
     <li>Click the card on the Board.</li>
-    <li>Click <strong>Empty</strong>. A confirm step opens under the action bar.</li>
-    <li>If someone is on the card, leave the <strong>Let … know they're no longer rostered</strong> box ticked (it shows their name), or untick it if you've already told them.
-      <figure>
-        <img src="crops/board-empty-confirm.png" data-full="board-empty-confirm.png" alt="Board confirm step: Empty this slot? Daniel comes off and it shows Unfilled. Nobody is asked to cover. A ticked box Let Daniel know they're no longer rostered, and Empty slot and Cancel buttons" class="screenshot crop" width="1192" height="285" loading="lazy" decoding="async">
-        <figcaption>The Empty confirm step. The "Let … know they're no longer rostered" box is ticked to start with.</figcaption>
-      </figure>
-    </li>
-    <li>Click <strong>Empty slot</strong>. (Click <strong>Cancel</strong> to change nothing.)</li>
+    <li>On a Filled or Pending card, leave the <strong>Tell …</strong> box in the action bar ticked (it shows their first name), or untick it if you've already told them.</li>
+    <li>Click <strong>Empty</strong>. It saves straight away: there's no confirm step.</li>
   </ol>
   <p>What happens next:</p>
   <ul>
     <li>The card turns into a red dashed <strong>Unfilled</strong> card straight away. Click it and use <strong>Assign volunteer</strong> when you know who should do it.</li>
     <li>If that date's roster has already gone out and the box was ticked, Rostas tells the person they're no longer rostered: an app notification, or a text with a link to their roster if they don't have the app. If the roster hasn't gone out yet, nothing is sent and the Board tells you so.</li>
-    <li>On a card in an SMS chain, the replacement requests still going out are closed, and nobody else is asked.</li>
+    <li>On a Subs Chain card, the replacement requests still going out are closed, and nobody else is asked.</li>
     <li>A Declined card has nobody on it to tell, so there's no box to tick; the slot simply becomes Unfilled.</li>
     <li>Once a service has started, its slots can't be emptied. The Board says so and nothing changes.</li>
   </ul>
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Empty, Save as declined or Replace?</strong> All three take the person off. <strong>Save as declined</strong> asks Rostas to find cover by text. <strong>Replace</strong> lets you choose who covers now. <strong>Empty</strong> asks nobody and leaves the gap for you to fill later.
+    <strong>Empty, Find sub or Replace?</strong> All three take the person off. <strong>Find sub</strong> asks Rostas to find cover by app message or text. <strong>Replace</strong> lets you choose who covers now. <strong>Empty</strong> asks nobody and leaves the gap for you to fill later.
   </div>
 
   <h3 class="sub-title" id="d-live">When the roster changes while the Board is open</h3>
@@ -3501,7 +3511,7 @@
   </div>
 
   <h2 class="section-title" id="d-sms-chain">The SMS Replacement Chain</h2>
-  <p>When a volunteer taps "Can't make it" in their roster email, their reminder or the app — or when you click <strong>Save as declined</strong> on the board — Rostas starts the automated SMS replacement chain. It works through available volunteers one at a time until someone accepts.</p>
+  <p>When a volunteer taps "Can't make it" in their roster email, their reminder or the app — or when you click <strong>Find sub</strong> on the board — Rostas starts the automated SMS replacement chain. It works through available volunteers one at a time until someone accepts.</p>
 
   <div class="tbl-wrap">
     <table>
@@ -3512,7 +3522,7 @@
         <tr><td>Rostas identifies the next eligible volunteer and asks them — an app notification if they have the app, otherwise a text with a link</td><td>Immediately (within quiet hours)</td></tr>
         <tr><td>If they accept — slot is filled, original volunteer released</td><td>As soon as they reply</td></tr>
         <tr><td>If they decline or don't respond — next volunteer is contacted</td><td>After 2 hours (normal), 30 min (urgent, within 24 hours of the first rostered role) or 10 min (within 2 hours) — counted from when the request went out, and measured against the roster's start time (Settings → Timing &amp; behaviour → <em>Roster</em> — first rostered role starts at)</td></tr>
-        <tr><td>If no one accepts — Rostas emails that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank.</td><td>After list is exhausted</td></tr>
+        <tr><td>If no one accepts — Rostas emails that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank. On the Board the card turns purple (<strong>Subs exhausted</strong>).</td><td>After list is exhausted</td></tr>
       </tbody>
     </table>
   </div>
@@ -3531,7 +3541,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">🌙</span>
-    <strong>Quiet hours apply to the SMS chain.</strong> Messages are never sent during your quiet hours (set in Settings → Timing &amp; behaviour, default 9pm–8am). If the chain reaches a volunteer inside that window it pauses automatically and resumes once quiet hours end. You can monitor progress on the board — cells in the SMS chain state show in blue.
+    <strong>Quiet hours apply to the SMS chain.</strong> Messages are never sent during your quiet hours (set in Settings → Timing &amp; behaviour, default 9pm–8am). If the chain reaches a volunteer inside that window it pauses automatically and resumes once quiet hours end. You can monitor progress on the board — cards with a chain running show blue (<strong>Subs Chain</strong>), and purple (<strong>Subs exhausted</strong>) once it has run out of people to ask.
   </div>
 
   <h2 class="section-title" id="d-search">Seeing all of a volunteer's dates</h2>
@@ -3539,8 +3549,8 @@
   <ol class="steps">
     <li>Type their name in the <strong>Search volunteer…</strong> box at the top right of the Board. Their assignments are highlighted across the whole Board.
       <figure>
-        <img src="crops/board-search-highlight.png" data-full="board-search-highlight.png" alt="Typing a volunteer name into the board search bar highlights all their assignments" class="screenshot crop" width="1219" height="375" loading="lazy" decoding="async">
-        <figcaption>Every one of the volunteer's assignments is highlighted, so you can see their whole schedule at a glance.</figcaption>
+        <img src="crops/board-search-highlight.png" data-full="board-search-highlight.png" alt="Sophie typed into the Sunday Board's search box. Her cards have gold borders, and the header shows Frequency: Once every 1 weeks, and Relates to: Ben Nakamura" class="screenshot crop" width="1176" height="452" loading="lazy" decoding="async">
+        <figcaption>Every one of the volunteer's assignments gets a gold border, so you can see their whole schedule at a glance. The header shows how often they serve and who they're paired with.</figcaption>
       </figure>
     </li>
     <li>Read the <strong>Frequency</strong> panel beside the box: how often they're rostered and when they last served.</li>
@@ -4009,7 +4019,7 @@
   </ol>
 
   <h3 class="sub-title" id="f-text-reply">“A volunteer replied to the text and nothing happened”</h3>
-  <p>Rostas doesn't read replies to its texts, so a reply goes nowhere. Ask the volunteer to <strong>tap the link</strong> in the text instead: it opens a page where they answer Yes or No. If you already know their answer, record it yourself on the Board (<a href="#d-decline">Save as declined</a>, or <a href="#d-replace">choose a replacement</a>).</p>
+  <p>Rostas doesn't read replies to its texts, so a reply goes nowhere. Ask the volunteer to <strong>tap the link</strong> in the text instead: it opens a page where they answer Yes or No. If you already know their answer, record it yourself on the Board (<a href="#d-decline">Find sub</a>, or <a href="#d-replace">choose a replacement</a>).</p>
 
   <h3 class="sub-title" id="f-no-email">“A volunteer never got their roster email”</h3>
   <ol>
@@ -4027,7 +4037,7 @@
 
   <h3 class="sub-title" id="f-wrong-date">“I was rostered on a date I said I couldn't do”</h3>
   <ol>
-    <li><strong>Did they mark the date after the build?</strong> Availability given after a build doesn't move anyone already placed. Before you send, <strong>Rebuild roster</strong> picks it up. After you send, click their card and use <a href="#d-decline">Save as declined</a>: Rostas then finds a replacement.</li>
+    <li><strong>Did they mark the date after the build?</strong> Availability given after a build doesn't move anyone already placed. Before you send, <strong>Rebuild roster</strong> picks it up. After you send, click their card and use <a href="#d-decline">Find sub</a>: Rostas then finds a replacement.</li>
     <li><strong>Did they mark it Not sure</strong> rather than Can't make it? Then they're Pending (amber) and can say no from their link or the app.</li>
     <li>Check their availability on their profile to see what Rostas has on record. See <a href="#e-detail-availability">Availability on the profile</a>.</li>
   </ol>
@@ -4105,7 +4115,7 @@
         <tr><td><strong>Chain</strong> (SMS replacement chain)</td><td>What happens when someone can't make it: Rostas asks suitable volunteers one at a time (an app notification, or a text with a link) until someone says yes. While it's running the card is blue and says “In chain”. See <a href="#d-sms-chain">The SMS Replacement Chain</a>.</td></tr>
         <tr><td><strong>Credits</strong></td><td>Prepaid texts. One credit sends one text; emails and app notifications are free. See <a href="#f-credits">SMS Credits</a>.</td></tr>
         <tr><td><strong>Cycle</strong> (roster cycle)</td><td>One round of: confirm dates, ask about roles and availability, build, check, send. You run one each time a roster needs its next stretch of dates. See <a href="#c-rebuild">Run a roster cycle</a>.</td></tr>
-        <tr><td><strong>Declined</strong></td><td>A volunteer has said they can't make a date they were rostered for, either themselves or because you clicked Save as declined. This usually starts a chain. See <a href="#d-decline">Saving someone as declined</a>.</td></tr>
+        <tr><td><strong>Declined</strong></td><td>A volunteer has said they can't make a date they were rostered for, either themselves or because you clicked Find sub on the Board. This usually starts a chain. See <a href="#d-decline">Finding a sub</a>.</td></tr>
         <tr><td><strong>Empty</strong></td><td>A button on the Board that takes someone off a card and leaves the slot Unfilled, without asking anyone to cover. See <a href="#d-empty">Emptying a slot</a>.</td></tr>
         <tr><td><strong>Excluded</strong></td><td>A date you've taken out of a build on purpose (pink on the Build Dates screen, a white row on the Board). Not a gap to fill. See <a href="#c-season-remove">Removing a date</a>.</td></tr>
         <tr><td><strong>Fewer dates</strong></td><td>A button on the Board before you send: removes dates from the end of a roster built too far ahead. Dates already sent are never removed. See <a href="#c-rebuild-fewer">Fewer dates</a>.</td></tr>

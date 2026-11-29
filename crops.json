@@ -40,8 +40,8 @@
     },
     "vol-list": {
       "src": "vol-list.png",
-      "box": [0, 0, 1620, 732],
-      "highlights": [[676, 51, 1152, 111], [830, 138, 1541, 197]]
+      "box": [0, 0, 1391, 606],
+      "highlights": [[584, 19, 1019, 70], [1032, 182, 1080, 211]]
     },
     "builds-dashboard-rows": {
       "src": "builds-dashboard.png",
@@ -50,8 +50,8 @@
     },
     "board-overview": {
       "src": "board-overview.png",
-      "box": [280, 0, 1912, 571],
-      "highlights": [[300, 8, 792, 60], [300, 135, 720, 170]]
+      "box": [0, 0, 1483, 792],
+      "highlights": [[27, 10, 751, 56], [28, 113, 327, 168]]
     },
     "vol-import-csv-upload": {
       "src": "vol-import-csv-upload.png",
@@ -75,8 +75,8 @@
     },
     "vol-bulk-select": {
       "src": "vol-bulk-select.png",
-      "box": [0, 0, 1620, 812],
-      "highlights": [[985, 223, 1541, 282], [160, 524, 182, 760]]
+      "box": [0, 0, 1391, 685],
+      "highlights": [[870, 177, 1379, 228], [101, 432, 121, 645]]
     },
     "vol-bulk-add-roster": {
       "src": "vol-bulk-add-roster.png",
@@ -115,23 +115,23 @@
     },
     "insights-overview-table": {
       "src": "insights-overview-table.png",
-      "box": [395, 26, 1368, 575],
-      "highlights": [[945, 316, 1331, 344], [945, 442, 1331, 470]]
+      "box": [0, 0, 1456, 362],
+      "highlights": [[103, 171, 1354, 216], [462, 315, 776, 340]]
     },
     "insights-recompute-note": {
       "src": "insights-recompute-note.png",
-      "box": [395, 26, 1368, 410],
-      "highlights": [[1190, 147, 1349, 196]]
+      "box": [0, 0, 1500, 470],
+      "highlights": [[1273, 190, 1445, 239]]
     },
     "insights-role-detail-recruit": {
       "src": "insights-role-detail-recruit.png",
-      "box": [395, 228, 1368, 780],
-      "highlights": [[1103, 345, 1339, 371], [605, 394, 708, 422]]
+      "box": [100, 30, 1468, 296],
+      "highlights": [[1177, 161, 1435, 186], [324, 214, 433, 242]]
     },
     "insights-linked-notes": {
       "src": "insights-linked-notes.png",
-      "box": [395, 100, 1368, 714],
-      "highlights": [[524, 434, 594, 452], [853, 328, 900, 344]]
+      "box": [100, 40, 1468, 478],
+      "highlights": [[243, 302, 304, 320], [1135, 243, 1221, 264]]
     },
     "new-roster-step0-schedule-2": {
       "src": "new-roster-step0-schedule-2.png",
@@ -235,38 +235,28 @@
     },
     "board-legend-print": {
       "src": "board-legend-print.png",
-      "box": [0, 0, 1612, 219],
-      "highlights": [[28, 162, 490, 202], [1198, 155, 1580, 194]]
+      "box": [0, 66, 1483, 186],
+      "highlights": [[28, 113, 327, 168], [1162, 134, 1472, 162]]
     },
     "board-action-bar-filled": {
       "src": "board-action-bar-filled.png",
-      "box": [0, 0, 1176, 226],
-      "highlights": [[806, 12, 1166, 43], [114, 96, 242, 152]]
-    },
-    "board-action-bar-pending": {
-      "src": "board-action-bar-pending.png",
-      "box": [0, 0, 1136, 292],
-      "highlights": [[516, 9, 1046, 46], [158, 120, 332, 198]]
+      "box": [0, 0, 1568, 194],
+      "highlights": [[1003, 18, 1093, 44], [139, 116, 303, 183]]
     },
     "board-action-bar-chain": {
       "src": "board-action-bar-chain.png",
-      "box": [0, 0, 1136, 292],
-      "highlights": [[486, 9, 904, 46], [716, 120, 890, 198]]
+      "box": [0, 0, 1568, 175],
+      "highlights": [[898, 18, 1365, 44], [320, 99, 486, 172]]
+    },
+    "board-action-bar-exhausted": {
+      "src": "board-action-bar-exhausted.png",
+      "box": [0, 0, 1568, 194],
+      "highlights": [[1006, 18, 1120, 44], [499, 113, 667, 184]]
     },
     "board-action-bar-empty": {
       "src": "board-action-bar-empty.png",
-      "box": [330, 555, 1920, 790],
-      "highlights": [[1448, 567, 1549, 605], [857, 691, 1191, 775]]
-    },
-    "board-empty-confirm": {
-      "src": "board-empty-confirm.png",
-      "box": [330, 555, 1920, 935],
-      "highlights": [[340, 634, 1910, 750]]
-    },
-    "board-decline-confirm": {
-      "src": "board-decline-confirm.png",
-      "box": [0, 0, 1176, 260],
-      "highlights": [[8, 62, 498, 138]]
+      "box": [0, 0, 1568, 194],
+      "highlights": [[1102, 18, 1268, 44], [139, 116, 303, 183]]
     },
     "board-swap-confirm": {
       "src": "board-swap-confirm.png",
@@ -290,8 +280,8 @@
     },
     "board-search-highlight": {
       "src": "board-search-highlight.png",
-      "box": [0, 0, 1625, 500],
-      "highlights": [[1254, 24, 1597, 78], [124, 252, 298, 322]]
+      "box": [0, 0, 1568, 603],
+      "highlights": [[1228, 12, 1557, 64], [859, 360, 1027, 430]]
     },
     "settings-main-two-column": {
       "src": "settings-main.png",

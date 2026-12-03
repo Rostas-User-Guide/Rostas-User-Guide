@@ -34,9 +34,11 @@
 
   body {
     font-family: 'DM Sans', sans-serif;
-    font-size: 15px;
-    line-height: 1.7;
+    font-size: 16px;
+    line-height: 1.65;
     color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
     background: var(--bg);
     display: flex;
     min-height: 100vh;
@@ -235,9 +237,9 @@
   .part-banner {
     background: var(--navy);
     color: #fff;
-    border-radius: 6px;
-    padding: 1rem 1.4rem;
-    margin: 2.5rem 0 2rem;
+    border-radius: 8px;
+    padding: 1.4rem 1.75rem;
+    margin: 4.5rem 0 2.25rem;
     display: flex;
     flex-direction: column;
   }
@@ -251,40 +253,55 @@
     margin-bottom: 4px;
   }
 
-  .part-banner .part-title { font-family: 'Lora', serif; font-size: 1.6rem; font-weight: 700; }
-  .part-banner .part-sub { font-size: 12px; color: #a8bdd4; margin-top: 4px; }
+  .part-banner .part-title { font-family: 'Lora', serif; font-size: 1.85rem; font-weight: 700; line-height: 1.2; }
+  .part-banner .part-sub { font-size: 13.5px; color: #a8bdd4; margin-top: 6px; }
+  #main-inner > .part-banner:first-child { margin-top: 0; }
 
+  /* 3 Dec 2026 typography pass: clearer heading sizes, more space above a
+     heading than below it so each heading sits with the text it introduces. */
   h2.section-title {
     font-family: 'Lora', serif;
-    font-size: 1.35rem;
+    font-size: 1.7rem;
     font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
     color: var(--navy);
     border-bottom: 2px solid var(--gold-light);
-    padding-bottom: 0.4rem;
-    margin: 2.2rem 0 1rem;
+    padding-bottom: 0.55rem;
+    margin: 3.75rem 0 1.25rem;
   }
+  .part-banner + h2.section-title { margin-top: 0; }
 
   /* 9 Nov 2026: lettered steps (1A, 2B…) in Getting started */
-  p.gs-step { margin: 1.6rem 0 0.5rem; font-size: 1rem; color: var(--navy); }
+  p.gs-step { margin: 2.5rem 0 0.6rem; font-size: 1.1rem; line-height: 1.4; color: var(--navy); }
   .step-tag { display: inline-block; min-width: 2.4em; padding: 0.1em 0.55em; margin-right: 0.3em;
     border-radius: 999px; background: var(--gold); color: #fff; font-weight: 700;
     font-size: 0.85em; text-align: center; }
 
   h3.sub-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
+    font-family: 'Lora', serif;
+    font-size: 1.25rem;
     font-weight: 600;
+    line-height: 1.35;
     color: var(--navy-mid);
-    margin: 1.4rem 0 0.5rem;
+    margin: 2.5rem 0 0.6rem;
   }
+  h2.section-title + h3.sub-title { margin-top: 1.25rem; }
 
-  p { margin-bottom: 0.8rem; }
-  ul, ol { margin: 0.5rem 0 0.9rem 1.5rem; }
-  li { margin-bottom: 0.3rem; }
+  p { margin-bottom: 1rem; }
+  ul, ol { margin: 0.5rem 0 1.25rem 1.5rem; }
+  li { margin-bottom: 0.4rem; }
+  li::marker { color: var(--navy-mid); }
+
+  /* Keep running text to a comfortable reading width (about 75 characters a
+     line). Screenshots, tables and cards still use the full column. */
+  #main-inner p, #main-inner ul, #main-inner ol:not(.steps),
+  ol.steps > li > p, .callout, .step-box { max-width: 44rem; }
+  #main-inner p[style*="center"], .callout:has(img, table), #main-inner .howdoi ul { max-width: none; }
 
   code {
-    font-family: 'Courier New', monospace;
-    font-size: 12.5px;
+    font-family: ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace;
+    font-size: 0.85em;
     background: #eef1f6;
     padding: 1px 5px;
     border-radius: 3px;
@@ -324,7 +341,7 @@
   ol.steps { list-style: none; counter-reset: step; margin: 0.8rem 0 1.2rem; padding: 0; }
   ol.steps > li {
     counter-increment: step; position: relative;
-    padding-left: 2.4rem; margin-bottom: 0.75rem; min-height: 1.7rem;
+    padding-left: 2.5rem; margin-bottom: 1rem; min-height: 1.7rem;
   }
   ol.steps > li::before {
     content: counter(step); position: absolute; left: 0; top: 0.05rem;
@@ -340,8 +357,8 @@
     background: var(--gold-pale);
     border-left: 4px solid var(--gold);
     border-radius: 4px;
-    padding: 0.8rem 1.1rem;
-    margin: 1rem 0;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
   }
 
   .step-box .step-label {
@@ -353,14 +370,14 @@
     margin-bottom: 4px;
   }
 
-  .step-box p { margin: 0; font-size: 14px; }
+  .step-box p { margin: 0; font-size: 15px; }
 
   .callout {
-    border-radius: 5px;
-    padding: 0.75rem 1.1rem;
-    margin: 1rem 0;
-    font-size: 14px;
-    line-height: 1.55;
+    border-radius: 6px;
+    padding: 0.95rem 1.25rem;
+    margin: 1.5rem 0;
+    font-size: 15px;
+    line-height: 1.6;
     border-left: 4px solid;
   }
 
@@ -369,12 +386,15 @@
   .callout-info  { background: #e8f0fb;            border-color: #4a7cd4;      color: #1a3366; }
   .callout-icon  { font-weight: 700; margin-right: 4px; }
 
-  .tbl-wrap { overflow-x: auto; margin: 1rem 0; }
+  .callout p:last-child, .step-box p:last-child { margin-bottom: 0; }
+
+  .tbl-wrap { overflow-x: auto; margin: 1.5rem 0 1.75rem; }
 
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 13.5px;
+    font-size: 14.5px;
+    line-height: 1.55;
     background: #fff;
     border-radius: 6px;
     overflow: hidden;
@@ -382,16 +402,16 @@
   }
 
   thead tr { background: var(--navy); color: #fff; }
-  thead th { padding: 0.6rem 0.8rem; text-align: left; font-weight: 600; font-size: 12px; letter-spacing: 0.04em; }
+  thead th { padding: 0.7rem 0.95rem; text-align: left; font-weight: 600; font-size: 13px; letter-spacing: 0.03em; }
   tbody tr:nth-child(even) { background: #f4f7fb; }
-  tbody td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tbody td { padding: 0.75rem 0.95rem; border-bottom: 1px solid var(--border); vertical-align: top; }
   tbody tr:last-child td { border-bottom: none; }
 
   .tick { color: var(--green); font-weight: 700; }
   .dash { color: var(--text-muted); }
 
-  .tl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.8rem; margin: 1rem 0; }
-  .tl-card { border-radius: 6px; padding: 0.8rem 1rem; font-size: 13px; line-height: 1.4; }
+  .tl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+  .tl-card { border-radius: 6px; padding: 0.95rem 1.1rem; font-size: 14px; line-height: 1.5; }
   .tl-green { background: var(--green-light); border-top: 3px solid var(--green); }
   .tl-amber { background: var(--amber-light); border-top: 3px solid var(--amber); }
   .tl-red   { background: var(--red-light);   border-top: 3px solid var(--red); }
@@ -464,10 +484,11 @@
   }
 
   figcaption, .img-caption {
-    font-size: 12px;
+    font-size: 13.5px;
+    line-height: 1.5;
     color: var(--text-muted);
     font-style: italic;
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
   }
 
   /* Video placeholder */
@@ -513,6 +534,8 @@
     #sidebar { width: 100%; height: auto; position: relative; }
     #main { padding: 0; }
     #main-inner { width: 100%; min-width: unset; padding: 1.5rem 1.2rem 3rem; }
+    h2.section-title { font-size: 1.45rem; margin-top: 3rem; }
+    .part-banner { margin-top: 3.5rem; }
     .tl-grid { grid-template-columns: 1fr; }
   }
 

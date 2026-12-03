@@ -2020,7 +2020,7 @@
         <tr><td><strong>Active</strong></td><td>Whether this volunteer appears in roster builds. Turn off to pause someone without deleting them.</td></tr>
         <tr><td><strong>Email</strong></td><td>Whether they receive email notifications. Turn off if they've opted out or prefer SMS only.</td></tr>
         <tr><td><strong>SMS</strong></td><td>Whether they receive SMS messages at all. Turn off if they've opted out of texts.</td></tr>
-        <tr><td><strong>Always text&nbsp;</strong></td><td>Opts this volunteer in to the day-before reminder text even when the reminder mode would otherwise skip them (see Settings — reminder mode). Useful for volunteers who reliably miss email.&nbsp; In settings&nbsp;<span style="color: rgb(55, 65, 81); font-family: &quot;DM Sans&quot;, system-ui, sans-serif; font-size: 16px; background-color: rgb(247, 249, 251);">Text non-responders (recommended) texts only volunteers with no email, those who haven't confirmed the reminder email, and anyone set to "Always text" in this profile details page.&nbsp;</span></td></tr>
+        <tr><td><strong>Always text</strong></td><td>Gives this volunteer the day-before reminder every time, even after they have confirmed and the reminder mode would otherwise skip them (see <a href="#f-reminder-mode">Day-before reminders</a>). If they have the app, it comes as an app notification; otherwise as a text. Useful for volunteers who reliably miss email.</td></tr>
         <tr><td><strong>Cover requests</strong></td><td>On (the usual): the automatic replacement requests may ask them to cover when someone can't make it. Off: they're never asked by those requests, on any roster, though they're still rostered and you can still ask them from the Roster Board. Volunteers can change this themselves in the app (<a href="#e-volunteer-app-settings">App Settings</a>). If a replacement request runs out of people to ask, the Audit Log names anyone skipped because this is off.</td></tr>
       </tbody>
     </table>
@@ -2501,14 +2501,16 @@
 
   <p>Under the heading, a navy <strong>role bar</strong> lists the roster's roles in order. It stays pinned to the top of the page as you scroll, so you can always see which roles need help and jump between them:</p>
   <ul>
-    <li><strong>Red, with a warning sign:</strong> not enough volunteers to fill every must-fill (Min) slot.</li>
-    <li><strong>Green, with a tick:</strong> enough volunteers for every must-fill slot.</li>
+    <li><strong>Red outline, with a warning sign:</strong> not enough volunteers to fill every must-fill (Min) slot.</li>
+    <li><strong>Green outline, with a tick:</strong> enough volunteers for every must-fill slot.</li>
     <li><strong>White:</strong> no forecast yet for this roster.</li>
   </ul>
   <p>Click a role in the bar to jump to its card. The first button in the bar is the roster you're looking at; click it to go back to the top of the page and choose a different roster.</p>
 
+  <p>To find a role or a person quickly, type in <strong>Search roles or names</strong> at the top right. The list shows matching roles and people from every roster, with this roster's first. Click one to jump straight to it. Names that match on the roster you're looking at are outlined as you type. People need at least two letters.</p>
+
   <figure>
-    <img src="crops/insights-overview-table.png" data-full="insights-overview-table.png" alt="Insights page for Sunday headed Fill your next roster, 4 Apr to 23 May, with the navy role bar: a Sunday button, then Baking and Morning Tea, Door and Offering and Serving Morning Tea in red with warning signs, and Barista Coffee and Prayer Ministry in green with ticks. Below it the Baking and Morning Tea card shows Min short by 9 slots and Max short by 9 slots." class="screenshot crop" width="1092" height="272" loading="lazy" decoding="async">
+    <img src="crops/insights-overview-table.png" data-full="insights-overview-table.png" alt="Insights page for Sunday headed Fill your next roster, 4 Apr to 23 May, with a Search roles or names box on the right. Below it the navy role bar: a Sunday button, then Baking and Morning Tea, Door and Offering and Serving Morning Tea outlined in red with warning signs, and Barista Coffee and Prayer Ministry outlined in green with ticks. Below that the Baking and Morning Tea card shows Min short by 9 slots and Max short by 9 slots." class="screenshot crop" width="1176" height="245" loading="lazy" decoding="async">
     <figcaption>Sunday's next build window. In the role bar, three roles are red (short on Min) and two are green. The first card, Baking &amp; Morning Tea, says how short it is.</figcaption>
   </figure>
 
@@ -2523,6 +2525,7 @@
         <tr><td><strong>N spots to fill</strong></td><td>How many slots the role has across the build window.</td></tr>
         <tr><td><strong>Min OK / Min short by N slots</strong></td><td>Whether the forecast reaches the fewest people the role needs to actually function, across the whole window: green "OK", or red "short by N slots".</td></tr>
         <tr><td><strong>Max OK / Max short by N slots</strong></td><td>The same for the full complement you'd like (the role's Max).</td></tr>
+        <tr><td><strong>On a small team, reactivating someone or recruiting…</strong></td><td>Shows on a role with fewer than 8 active volunteers. With so few people, asking them to serve more often rarely closes the gap. Bringing back someone inactive, or adding a new volunteer, usually does.</td></tr>
       </tbody>
     </table>
   </div>
@@ -2536,7 +2539,7 @@
   <p>The statuses come from a forecast that Rostas makes automatically overnight. After you change a role's numbers, the roles themselves, or a volunteer's limits, the statuses become quick estimates until then, and a note above the role bar says so. Click <strong>Recompute now</strong> if you want the exact forecast straight away. It takes about 3–4 minutes, sometimes longer, and you can leave the page while it runs. When it's ready, Insights offers a <strong>Reload</strong> button that brings you back to the same roster. A roster that has never had a forecast shows the same button, and its status columns stay empty until one runs. When the forecast is up to date, there's no note and no button.</p>
 
   <figure>
-    <img src="crops/insights-recompute-note.png" data-full="insights-recompute-note.png" alt="Community Meal on Insights, 16 Nov to 22 Feb. A note above the role bar: roles or volunteers have changed since the last forecast, so these statuses are quick estimates; the exact forecast updates automatically overnight; recomputing now takes about 3 to 4 minutes. A Recompute now button on the right." class="screenshot crop" width="1125" height="352" loading="lazy" decoding="async">
+    <img src="crops/insights-recompute-note.png" data-full="insights-recompute-note.png" alt="Community Meal on Insights, 16 Nov to 22 Feb. A note above the role bar: roles or volunteers have changed since the last forecast, so these statuses are quick estimates; the exact forecast updates automatically overnight; recomputing now takes about 3 to 4 minutes. A Recompute now button on the right. Below, the Rice card shows Min short by 18 slots and the small-team tip." class="screenshot crop" width="1176" height="306" loading="lazy" decoding="async">
     <figcaption>Something changed since the last forecast, so these statuses are estimates. Recompute now gets the exact forecast without waiting for the overnight run.</figcaption>
   </figure>
 
@@ -3117,7 +3120,7 @@
     <strong>What happens automatically after Step 6:</strong>
     <ul style="margin:0.5rem 0 0 0;padding-left:1.2rem;">
       <li>Reminder email sent 3 days before each rostered date (change this in Settings → Timing &amp; behaviour → Reminder days before service)</li>
-      <li>The day before, an app notification or a text, depending on Settings → Timing &amp; behaviour → Day-before reminder texts</li>
+      <li>The day before, an app notification or a text, depending on Settings → Timing &amp; behaviour → Day-before reminders</li>
       <li>If a volunteer taps "Can't make it", the SMS replacement chain starts automatically</li>
     </ul>
     No further action needed until the next roster cycle.
@@ -3904,7 +3907,7 @@
     <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below.</li>
     <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are two addresses: <strong>News sheet address</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app.</li>
     <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs).</li>
-    <li><strong>Timing &amp; Behaviour</strong> — your timezone, your holidays country and region, each roster's first rostered role start time, how many weeks ahead to build rosters, availability form deadline, reminder timing and day-before reminder texts, SMS quiet hours and replacement timers. <strong>Timezone</strong> sits just above <strong>Holidays region</strong>, because they go together. See <a href="#f-holidays">Holidays by region</a>.</li>
+    <li><strong>Timing &amp; Behaviour</strong> — your timezone, your holidays country and region, each roster's first rostered role start time, how many weeks ahead to build rosters, availability form deadline, reminder timing and day-before reminders, SMS quiet hours and replacement timers. <strong>Timezone</strong> sits just above <strong>Holidays region</strong>, because they go together. See <a href="#f-holidays">Holidays by region</a>.</li>
     <li><strong>Quick Controls</strong> — the on/off switches: SMS enabled, the three test modes (SMS, Email, App push), and a switch to show or hide each roster type on the Builds dashboard and the Board. It also holds the <strong>Volunteer database</strong> row, where you connect Infoodle, Planning Center or your own Google Sheet (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>). Hiding a roster doesn't stop its reminders; to stop everything for a while, use <strong>Pause roster</strong> (Builds → ⋯).</li>
     <li><strong>Advanced</strong> — settings that affect system internals (web app URL, licence key, roster type list, Infoodle and AWS SMS keys). These are locked by default. Click Unlock to edit in the right panel and read the warning carefully before changing anything here. Incorrect values can stop roster builds or break SMS links. Contact tech support if unsure.</li>
   </ul>
@@ -4011,28 +4014,34 @@
   </ul>
   <p>If volunteers are frequently timing out before responding, consider increasing the normal timer. If you're often scrambling at short notice, reducing the urgent or panic timers gets through the candidate list faster.</p>
 
-  <h3 class="sub-title" id="f-reminder-mode">Reminder SMS mode — controlling reminder texts</h3>
-  <p>The day-before reminder text is the single biggest driver of SMS cost — one text per rostered volunteer, every rostered date. The <strong>Day-before reminder texts</strong> setting (Settings → Timing &amp; behaviour) decides who actually receives it. (The 3-day reminder <em>email</em> is unaffected and still goes to everyone with an email address.)</p>
+  <h3 class="sub-title" id="f-reminder-mode">Day-before reminders — who gets them</h3>
+  <p>The day before each rostered date, volunteers get a reminder with a <strong>Can you make it?</strong> link. Volunteers with the app get it as an app notification, which is free. Everyone else gets a text. If the app notification can't be delivered, a text goes instead. The <strong>Day-before reminders</strong> setting (Settings → Timing &amp; behaviour) decides who gets the reminder at all. (The 3-day reminder <em>email</em> is unaffected and still goes to everyone with an email address.)</p>
+  <p>Texts are the single biggest SMS cost, so the more volunteers who have the app, the less this setting costs you. See <a href="#e-detail-contact">App installed</a> on each profile.</p>
 
   <figure>
-    <img src="settings-reminder-sms-mode.png" alt="Day-before reminder texts setting with Text everyone, Text non-responders and Text no-one options" class="screenshot" width="640" height="667" loading="lazy" decoding="async">
-    <figcaption>Reminder SMS mode — choose who gets the day-before text.</figcaption>
+    <img src="settings-reminder-sms-mode.png" alt="The Day-before reminders setting: its description, the example Remind non-responders (recommended), a dropdown set to Remind everyone, a Learn more in the help guide link, and Save and Cancel buttons" class="screenshot" width="678" height="495" loading="lazy" decoding="async">
+    <figcaption>Choose who gets the day-before reminder.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
     <table>
-      <thead><tr><th>Mode</th><th>Who gets the day-before text</th></tr></thead>
+      <thead><tr><th>Mode</th><th>Who gets the day-before reminder</th></tr></thead>
       <tbody>
-        <tr><td><strong>Text everyone</strong></td><td>Every rostered volunteer gets a text, even if they already confirmed by email.</td></tr>
-        <tr><td><strong>Text non-responders (recommended)</strong></td><td>Texts only those who need it: volunteers with no email address, those who haven't confirmed the reminder email, and anyone set to "Always text". Keeps SMS costs down.</td></tr>
-        <tr><td><strong>Text no-one</strong></td><td>No day-before texts at all. Overrides "Always text".</td></tr>
+        <tr><td><strong>Remind everyone</strong></td><td>Every rostered volunteer, even if they already confirmed.</td></tr>
+        <tr><td><strong>Remind non-responders (recommended)</strong></td><td>Only those who haven't confirmed yet, plus anyone set to "Always text". A volunteer counts as confirmed once they tap <strong>Yes, I'll be there</strong> in the 3-day reminder email or <strong>Yes</strong> in the app. Keeps SMS costs down.</td></tr>
+        <tr><td><strong>No reminders</strong></td><td>No day-before reminder at all, not even app notifications. Overrides "Always text".</td></tr>
       </tbody>
     </table>
   </div>
 
+  <div class="callout callout-warn">
+    <span class="callout-icon">⚠️</span>
+    <strong>No reminders turns off app reminders too.</strong> If you want to stop paying for texts but still remind app users, choose Remind non-responders instead. App reminders cost nothing.
+  </div>
+
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Text non-responders is the default, and the best value for most churches.</strong> It leans on free email and only spends a text where it'll actually help — someone with no email, or who hasn't confirmed. For the few volunteers who reliably miss email, turn on <a href="#e-detail-contact">"Always text"</a> on their profile so they still get a text under Text non-responders.
+    <strong>Remind non-responders is the default, and the best value for most churches.</strong> App users are reminded free, and texts only go to people without the app who haven't confirmed. For the few volunteers who need a reminder every time, turn on <a href="#e-detail-contact">"Always text"</a> on their profile. If they have the app, they get it as an app notification rather than a text.
   </div>
 
   <h3 class="sub-title" id="f-wording">Message wording</h3>
@@ -4210,7 +4219,7 @@
   <h3 class="sub-title" id="f-no-sms">“A volunteer says they never got a text”</h3>
   <ol>
     <li><strong>Did they get an app notification instead?</strong> If the volunteer has the Rostas app with notifications on, Rostas sends an app notification and only texts if that doesn't arrive. Ask them to look in the app.</li>
-    <li><strong>Was it a day-before reminder?</strong> With the recommended reminder mode, <em>Text non-responders</em>, anyone who already confirmed the reminder email doesn't get the text. That's by design. Turn on <strong>Always text</strong> on their profile if they'd rather have one every time. See <a href="#f-reminder-mode">Reminder SMS mode</a>.</li>
+    <li><strong>Was it a day-before reminder?</strong> With the recommended reminder mode, <em>Remind non-responders</em>, anyone who already confirmed (by email or in the app) doesn't get the text. That's by design. Turn on <strong>Always text</strong> on their profile if they'd rather have one every time. See <a href="#f-reminder-mode">Day-before reminders</a>.</li>
     <li><strong>Was it during quiet hours?</strong> No texts go out overnight (9pm–8am unless you've changed it). A replacement request waits and goes in the morning.</li>
     <li><strong>Is their SMS toggle on?</strong> Open their profile. If <strong>SMS</strong> is off, they (or someone) opted them out of texts. Turn it back on only if they ask you to.</li>
     <li><strong>Is their mobile number right?</strong> Check it on their profile, digit by digit. It should be a full mobile number, such as <code>+64 21 123 4567</code>.</li>

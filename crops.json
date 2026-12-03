@@ -115,13 +115,13 @@
     },
     "insights-overview-table": {
       "src": "insights-overview-table.png",
-      "box": [0, 0, 1456, 362],
-      "highlights": [[103, 171, 1354, 216], [462, 315, 776, 340]]
+      "box": [0, 0, 1568, 327],
+      "highlights": [[20, 155, 1548, 208], [338, 287, 620, 313]]
     },
     "insights-recompute-note": {
       "src": "insights-recompute-note.png",
-      "box": [0, 0, 1500, 470],
-      "highlights": [[1273, 190, 1445, 239]]
+      "box": [0, 0, 1568, 408],
+      "highlights": [[1390, 165, 1534, 208]]
     },
     "insights-role-detail-recruit": {
       "src": "insights-role-detail-recruit.png",

@@ -293,12 +293,6 @@
   li { margin-bottom: 0.4rem; }
   li::marker { color: var(--navy-mid); }
 
-  /* Keep running text to a comfortable reading width (about 75 characters a
-     line). Screenshots, tables and cards still use the full column. */
-  #main-inner p, #main-inner ul, #main-inner ol:not(.steps),
-  ol.steps > li > p, .callout, .step-box { max-width: 44rem; }
-  #main-inner p[style*="center"], .callout:has(img, table), #main-inner .howdoi ul { max-width: none; }
-
   code {
     font-family: ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace;
     font-size: 0.85em;

@@ -336,7 +336,7 @@
     "settings-advanced-roster-active": {
       "src": "settings-advanced-roster-active.png",
       "box": [275, 164, 1920, 975],
-      "highlights": [[278, 734, 1258, 970], [1286, 346, 1348, 381]]
+      "highlights": [[278, 734, 1258, 970], [1286, 362, 1348, 396]]
     },
     "settings-email-test-mode": {
       "src": "settings-email-test-mode.png",

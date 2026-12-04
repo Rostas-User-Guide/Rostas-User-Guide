@@ -75,8 +75,8 @@
     },
     "vol-bulk-select": {
       "src": "vol-bulk-select.png",
-      "box": [0, 0, 1391, 685],
-      "highlights": [[870, 177, 1379, 228], [101, 432, 121, 645]]
+      "box": [0, 0, 1484, 598],
+      "highlights": [[784, 90, 1462, 141], [100, 310, 136, 588]]
     },
     "vol-bulk-add-roster": {
       "src": "vol-bulk-add-roster.png",
@@ -135,18 +135,18 @@
     },
     "new-roster-step0-schedule-2": {
       "src": "new-roster-step0-schedule-2.png",
-      "box": [326, 250, 1282, 944],
-      "highlights": [[370, 359, 920, 419], [592, 874, 652, 934]]
+      "box": [300, 205, 1712, 900],
+      "highlights": [[336, 326, 838, 384], [1336, 528, 1393, 584]]
     },
     "new-roster-step1-roles": {
       "src": "new-roster-step1-roles.png",
-      "box": [22, 212, 957, 850],
-      "highlights": [[637, 515, 797, 827]]
+      "box": [306, 210, 1156, 900],
+      "highlights": [[862, 500, 1013, 878]]
     },
     "new-roster-step2-season": {
       "src": "new-roster-step2-season.png",
-      "box": [28, 222, 1580, 1176],
-      "highlights": [[60, 446, 338, 528], [516, 908, 704, 960]]
+      "box": [306, 210, 1890, 1070],
+      "highlights": [[336, 437, 519, 487], [754, 809, 927, 859]]
     },
     "new-roster-step3-volunteers": {
       "src": "new-roster-step3-volunteers.png",
@@ -155,8 +155,8 @@
     },
     "new-roster-step4-review": {
       "src": "new-roster-step4-review.png",
-      "box": [326, 220, 1282, 1156],
-      "highlights": [[514, 1058, 760, 1112], [1196, 525, 1242, 1010]]
+      "box": [306, 210, 1156, 1025],
+      "highlights": [[468, 942, 693, 994], [1088, 485, 1130, 905]]
     },
     "roster-wizard-step1-dates": {
       "src": "roster-wizard-step1-dates.png",
@@ -350,8 +350,8 @@
     },
     "settings-checklist": {
       "src": "settings-checklist.png",
-      "box": [30, 0, 642, 356],
-      "highlights": [[40, 169, 530, 257]]
+      "box": [0, 0, 980, 460],
+      "highlights": [[26, 218, 650, 292]]
     },
     "profile-role-link-dominant-shadow": {
       "src": "screenshot-2026-08-01-10.33.49-am.png",
@@ -370,8 +370,8 @@
     },
     "new-roster-step4-sources": {
       "src": "new-roster-step4-sources.png",
-      "box": [30, 188, 965, 950],
-      "highlights": [[87, 348, 253, 397], [87, 581, 328, 631]]
+      "box": [330, 245, 1130, 810],
+      "highlights": [[357, 362, 508, 408], [357, 577, 577, 623]]
     },
     "new-roster-import-back": {
       "src": "new-roster-import-back.png",
@@ -436,8 +436,8 @@
     },
     "profile-on-call": {
       "src": "profile-on-call.png",
-      "box": [513, 253, 863, 493],
-      "highlights": [[541, 421, 834, 471]]
+      "box": [650, 325, 1070, 566],
+      "highlights": [[668, 518, 1012, 552]]
     },
     "wizard-build-reach": {
       "src": "wizard-build-reach.png",

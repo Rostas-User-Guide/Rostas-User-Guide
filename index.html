@@ -1122,8 +1122,8 @@
   </div>
 
   <figure>
-    <img src="builds-dashboard.png" alt="The Builds dashboard showing full-width rows, one per roster type" class="screenshot" width="1606" height="516" loading="lazy" decoding="async">
-    <figcaption>The Builds dashboard — your starting point for each roster cycle. Each roster type is a full-width row showing its current state, recent and upcoming dates, and a menu of actions. Click a row's state button to open its wizard.</figcaption>
+    <img src="builds-dashboard.png" alt="The Builds dashboard: a navy bar with Add New Roster and the Before Rebuilding buttons, then full-width rows, one per roster type" class="screenshot" width="1535" height="535" loading="lazy" decoding="async">
+    <figcaption>The Builds dashboard — your starting point for each roster cycle. Each roster type is a full-width row showing its current state, recent and upcoming dates, and a menu of actions. Click a row's state button to open its wizard. The navy bar at the top holds <strong>Add New Roster</strong> and two shortcuts to check before you rebuild.</figcaption>
   </figure>
 
   <!-- ══ KEY CONCEPTS ══ -->
@@ -1630,7 +1630,7 @@
   <p>The New Roster wizard does this, once for each roster. On screen its steps are numbered Step 1 to Step 6 of 6; below, each lettered step says which ones it covers.</p>
 
   <p class="gs-step" id="gs-1a"><span class="step-tag">1A</span> <strong>Name, roles and season</strong> (wizard Steps 1–3)</p>
-  <p>On the <strong>Builds</strong> dashboard, click the green <strong>New Roster</strong> row at the bottom. Give the roster a short name (it appears in every text and email), list its roles with how many people each needs, then set its season: the day, how often and from when. Tick the holiday pauses if the roster stops for school or public holidays.<br><a href="#c-new-step1">Every option: Steps 1–3</a></p>
+  <p>On the <strong>Builds</strong> dashboard, click <strong>Add New Roster</strong> in the navy bar at the top. Give the roster a short name (it appears in every text and email), list its roles with how many people each needs, then set its season: the day, how often and from when. Tick the holiday pauses if the roster stops for school or public holidays.<br><a href="#c-new-step1">Every option: Steps 1–3</a></p>
 
   <p class="gs-step" id="getting-started-import"><span class="step-tag">1B</span> <strong>Get your volunteers in</strong> (wizard Step 4)</p>
   <p>If your list lives in Infoodle, Planning Center or a Google Sheet, <strong>connect it</strong>: Rostas then keeps names, mobiles and emails up to date every night, so you never keep two lists. Otherwise import a spreadsheet or your phone's contacts, or add a few people by hand. Only a name is required, but add mobiles and emails wherever you can: they're how volunteers hear from you. Then tick everyone who serves on this roster.<br><a href="#c-new-step4">Which way suits your list: Step 4</a></p>
@@ -1710,7 +1710,7 @@
     </li>
     <li>Click <strong>Preview volunteers</strong>. The button shows how many people Rostas found, for example <em>Preview 24 volunteers</em>. Look over the list.</li>
     <li>Click <strong>Check for duplicates</strong>.</li>
-    <li>If anyone is already in Rostas, choose <strong>Skip duplicates</strong> (recommended) or <strong>Update existing records</strong>.</li>
+    <li>If anyone is already in Rostas, choose <strong>Skip duplicates</strong> (recommended) or <strong>Update existing records</strong>. Someone counts as already in Rostas when their email or mobile matches and so does their first name, so a couple who share an email are both added.</li>
     <li>Click <strong>Import volunteers</strong> (it shows the same number). A summary shows how many were added. They're in the Profiles list straight away.
       <figure>
         <img src="crops/vol-import-csv-success.png" data-full="vol-import-csv-success.png" alt="CSV import step 3 — success confirmation" class="screenshot crop" width="825" height="641" loading="lazy" decoding="async">
@@ -1777,7 +1777,7 @@
     </table></div>
 
   <h2 class="section-title" id="e-list">The profiles list</h2>
-  <p>Once your volunteers are in, the Profiles list shows everyone in one place: their photo, name, roster types, phone, email, <strong>App</strong> (a phone icon when they have the Rostas app installed) and their notifications. The photo is one the volunteer added in the Rostas app; until they add one you'll see their initials in the circle instead. Search by name, email, or phone, or filter by Roster Type at the top of the page, or Active, Inactive, or All using the chips below the search bar. Click any row to open that volunteer's profile. The blue <strong>Message Replies</strong> button, first on the line under the search box, opens every message you've sent and the answers to it (see <a href="#e-message">Messaging volunteers</a>).</p>
+  <p>Once your volunteers are in, the Profiles list shows everyone in one place: their photo, name, roster types, phone, email, <strong>App</strong> (a phone icon when they have the Rostas app installed) and their notifications. The photo is one the volunteer added in the Rostas app, or one you uploaded with <strong>Upload photo</strong> on the row's ⋯ menu; until there is one you'll see their initials in the circle instead. Search by name, email, or phone, or filter by Roster Type at the top of the page, or Active, Inactive, or All using the chips below the search bar. Click any row to open that volunteer's profile. The blue <strong>Message Replies</strong> button, first on the line under the search box, opens every message you've sent and the answers to it (see <a href="#e-message">Messaging volunteers</a>).</p>
 
   <figure>
     <img src="crops/vol-list.png" data-full="vol-list.png" alt="The Profiles list: No roles set, Role: All, Import Volunteers and Add Volunteer buttons and the search box along the top; below them the blue Message Replies button, the volunteer counts, Sync now, and All, Active and Inactive chips; then rows for Ruth Abernethy, Sophie Anderson, Felix Arden and Rosa Benedetti, each with a photo or initials circle, a tick box, name, roster types, phone, email, App and Notifications. Sophie Anderson has a phone icon under App and Not set up under Notifications." class="screenshot crop" width="1099" height="494" loading="lazy" decoding="async">
@@ -1845,7 +1845,13 @@
     <strong>This can't be undone.</strong> Their past assignments are kept, so your record of who served on past dates stays correct. Everything else listed in the box is removed for good. Check the future assignments count: those dates will need someone new.
   </div>
 
-  <p><strong>Volunteers synced from Infoodle or Planning Center are skipped.</strong> Your database owns these people, so Rostas won't delete them here. The box names anyone it's leaving out. Remove them in Infoodle or Planning Center, or turn off Active for them in Rostas. The exception is someone already marked <em>Deleted in Infoodle</em> (or deleted in Planning Center): they can be deleted here. If everyone you ticked is synced, Rostas says nothing can be deleted and suggests deactivating them instead.</p>
+  <p><strong>Volunteers still in your connected volunteer list are skipped.</strong> If your volunteers come from Infoodle, Planning Center or a Google Sheet, that list owns them, so Rostas won't delete someone here while they're still current there. The box names anyone it's leaving out and says how to take them out there. Once someone has gone from your list, they can be deleted here:</p>
+  <ul>
+    <li><strong>Infoodle:</strong> archived or deleted in Infoodle, or no longer in any group with “Roster” in its name.</li>
+    <li><strong>Planning Center:</strong> made inactive or deleted there, or no longer in any Roster group.</li>
+    <li><strong>Google Sheet:</strong> their row has been taken out of the sheet.</li>
+  </ul>
+  <p>People who have gone are easy to find: the Profiles list shows a red banner saying how many, and a red <strong>Gone from Infoodle</strong> chip (or <em>Gone from Planning Center</em>, or <em>Gone from the Google Sheet</em>) that lists just them. If everyone you ticked is still current, Rostas says nothing can be deleted and suggests deactivating them instead.</p>
 
   <h3 class="sub-title" id="e-no-roles">Finding volunteers with no roles set</h3>
   <p>A volunteer who is ticked for a roster but hasn't been given any roles on it is left out of that roster's builds — Rostas has nothing to place them in. The <strong>No roles set</strong> button finds these people so you can set their roles in one sitting.</p>
@@ -2014,7 +2020,7 @@
 
   <figure>
     <img src="vol-detail-overview.png" alt="Fiona Walsh's profile on the Sunday roster: her photo, contact details and toggles on the left; roster tabs Sunday, Marae Volunteers and Lockup along the top; on the right her Roles, Frequency set to once every 2 weeks, Relational Rostering, and Next Roster Availability with eight available Sundays" class="screenshot" width="1184" height="741" loading="lazy" decoding="async">
-    <figcaption>A volunteer's profile. Their photo appears once they add one in the Rostas app; until then you'll see their initials.</figcaption>
+    <figcaption>A volunteer's profile. Their photo appears once they add one in the Rostas app (or you upload one from the Profiles list's ⋯ menu); until then you'll see their initials.</figcaption>
   </figure>
 
   <div class="callout callout-info">
@@ -2060,7 +2066,7 @@
       </figure>
     </li>
     <li>Click <strong>Issue new link</strong>.</li>
-    <li>Click <strong>OK</strong> to confirm. Their old links stop working straight away, and the app on their phone signs out. Their next email or text carries the new link, and they set the app up again from it.</li>
+    <li>Click <strong>Give a new link</strong> to confirm. Their old links stop working straight away, and the app on their phone signs out. Their next email or text carries the new link, and they set the app up again from it.</li>
   </ol>
 
 
@@ -2459,7 +2465,7 @@
     <li>Open <strong>Profiles</strong>.</li>
     <li>Click the <strong>⋯</strong> button at the right-hand end of their row.
       <figure>
-        <img src="crops/vol-list-install-menu.png" data-full="vol-list-install-menu.png" alt="The Profiles list with the ⋯ menu open on a volunteer's row, showing Install App TXT, Install App Email, Deactivate and Delete volunteer" class="screenshot crop" width="1215" height="351" loading="lazy" decoding="async">
+        <img src="crops/vol-list-install-menu.png" data-full="vol-list-install-menu.png" alt="The Profiles list with the ⋯ menu open on a volunteer's row, showing Install App TXT, Install App Email, Upload photo, Deactivate and Delete volunteer" class="screenshot crop" width="1129" height="356" loading="lazy" decoding="async">
         <figcaption>The two <strong>Install App</strong> options are at the top of the menu.</figcaption>
       </figure>
     </li>
@@ -2624,9 +2630,10 @@
 
   <h2 class="section-title" id="c-dashboard">The Builds Dashboard</h2>
   <p>The Builds dashboard is your home base for all roster activity. Open it by clicking <strong>Builds</strong> in the sidebar. Every roster type appears as a full-width row — one per roster — so you can see the state of your whole operation at a glance and act on any roster without leaving the page.</p>
+  <p>Above the rows, a navy bar holds <strong>Add New Roster</strong> on the left (see <a href="#c-new-roster">Set up a new roster</a>). Beside it, under <strong>Before Rebuilding</strong>, are two shortcuts for the checks worth doing before each build: <strong>Add, delete &amp; edit Profiles</strong> opens Profiles, and <strong>Check your Roster Insights page</strong> opens Insights.</p>
 
   <figure>
-    <img src="crops/builds-dashboard-rows.png" data-full="builds-dashboard.png" alt="The Builds dashboard showing full-width rows, one per roster type, each with a state button, date-chip strip and menu" class="screenshot crop" width="1204" height="251" loading="lazy" decoding="async">
+    <img src="crops/builds-dashboard-rows.png" data-full="builds-dashboard.png" alt="The Builds dashboard showing full-width rows, one per roster type, each with a state button, date-chip strip and menu" class="screenshot crop" width="1151" height="251" loading="lazy" decoding="async">
     <figcaption>The Builds dashboard — each roster type is a full-width row. On the left are the roster's icon, name, day and weeks left; across the middle, a date-chip strip shows the dates in its last build; on the right, a state button tells you where that roster is in its cycle, with the ⋯ menu beside it.</figcaption>
   </figure>
 
@@ -2664,16 +2671,16 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Starting a brand-new roster type?</strong> The green <strong>New Roster</strong> row at the bottom of the Builds dashboard sets one up from scratch. See <a href="#c-new-roster">Set up a new roster</a> below.
+    <strong>Starting a brand-new roster type?</strong> <strong>Add New Roster</strong>, in the navy bar at the top of the Builds dashboard, sets one up from scratch. See <a href="#c-new-roster">Set up a new roster</a> below.
   </div>
 
   <!-- ══ SET UP A NEW ROSTER ══ -->
   <h2 class="section-title" id="c-new-roster">Set up a new roster</h2>
   <p>Run this wizard when you're setting up a roster type for the first time — for example, adding a Music roster or a Hospitality team. It walks you through six steps: Name &amp; Icon, Roles, Season, Volunteers, Set up, and Review. Allow <strong>20–30 minutes</strong>: most of it is the Set up step, where you go through each volunteer's profile.</p>
-  <p>To start it, click the green <strong>New Roster</strong> row at the bottom of the <strong>Builds</strong> dashboard.</p>
+  <p>To start it, click <strong>Add New Roster</strong> in the navy bar at the top of the <strong>Builds</strong> dashboard.</p>
   <figure>
-    <img src="crops/gs-1a-new-roster.png" data-full="builds-dashboard.png" alt="The bottom of the Builds dashboard: a roster row, then the green New Roster row, Set up a new roster type, highlighted" class="screenshot crop" width="615" height="150" loading="lazy" decoding="async">
-    <figcaption>The green <strong>New Roster</strong> row is always last on the Builds dashboard.</figcaption>
+    <img src="crops/gs-1a-new-roster.png" data-full="builds-dashboard.png" alt="The top of the Builds dashboard: the navy bar with Add New Roster, Set up a new roster type, highlighted, above the first roster row" class="screenshot crop" width="615" height="154" loading="lazy" decoding="async">
+    <figcaption><strong>Add New Roster</strong> is at the left of the navy bar, at the top of the Builds dashboard.</figcaption>
   </figure>
 
   <div class="callout callout-info">
@@ -3136,7 +3143,7 @@
     <span class="callout-icon">📬</span>
     <strong>What happens automatically after Step 6:</strong>
     <ul style="margin:0.5rem 0 0 0;padding-left:1.2rem;">
-      <li>Reminder email sent 3 days before each rostered date (change this in Settings → Timing &amp; behaviour → Reminder days before service)</li>
+      <li>Reminder email sent 3 days before each rostered date (change this in Settings → Timing &amp; behaviour → Reminder days before rostered date)</li>
       <li>The day before, an app notification or a text, depending on Settings → Timing &amp; behaviour → Day-before reminders</li>
       <li>If a volunteer taps "Can't make it", the SMS replacement chain starts automatically</li>
     </ul>
@@ -3149,7 +3156,7 @@
   <p>The <strong>⋯</strong> menu beside each row's state button on the Builds dashboard holds everything you do with a roster between builds — pausing it, adjusting its dates or roles, changing its season length, clearing its data, or deleting it outright. Click it to open a pop-up of options.</p>
 
   <figure>
-    <img src="crops/builds-row-menu.png" data-full="builds-row-menu.png" alt="The Builds dashboard with the three-dot menu open on the Sunday row, showing Pause roster, Manage Dates, Manage roles, Season Length, Reset roster data and Delete roster" class="screenshot crop" width="729" height="344" loading="lazy" decoding="async">
+    <img src="crops/builds-row-menu.png" data-full="builds-row-menu.png" alt="The Builds dashboard with the three-dot menu open on the Sunday row, showing Pause roster, Manage Dates, Manage roles, Season Length, Reset roster data and Delete roster" class="screenshot crop" width="720" height="308" loading="lazy" decoding="async">
     <figcaption>The ⋯ menu open on a roster row. When a roster is paused, the top option reads "Resume roster" instead of "Pause roster".</figcaption>
   </figure>
 
@@ -3690,7 +3697,7 @@
         <tr><td><strong>Best fit</strong> · Fillable role</td><td>Available, and they're happy to fill in for this role</td><td>Puts them on the card</td></tr>
         <tr><td><strong>Unsure</strong> · Primary / Fillable role</td><td>Said they're not sure about that date</td><td>Puts them on the card as Pending</td></tr>
         <tr><td><strong>On call</strong> · Put on by a coordinator (blue)</td><td>Marked <a href="#e-detail-on-call">On call only</a> on their profile. Offered for every role, ticked or not</td><td>Puts them on the card (never sends a request)</td></tr>
-        <tr><td><strong>Other options</strong> · Bends a usual rule</td><td>Could do it, but it bends one of their rules, for example serving more often than their usual frequency</td><td>Puts them on the card</td></tr>
+        <tr><td><strong>Other options</strong> · Bends a usual rule</td><td>Could do it, but it bends one of their rules, for example serving more often than their usual frequency. Someone who said they can't make that date, or was taken off it, is listed here too, marked <em>Declined or taken off this day</em>, never under Best fit</td><td>Puts them on the card</td></tr>
         <tr><td><strong>Hasn't ticked this role</strong> · On this roster (tan)</td><td>On this roster, but with no role marked for this one</td><td>Puts them on the card</td></tr>
         <tr><td><strong>Another roster</strong> · Not on this roster</td><td>Serve on a different roster, not this one</td><td>Sends a one-off request for this date (see below)</td></tr>
         <tr><td><strong>Already on today</strong> · Would be a 2nd role</td><td>Already rostered in another role that day</td><td>Gives them a second role (see <a href="#d-two-roles">below</a>)</td></tr>
@@ -3841,7 +3848,7 @@
   <h2 class="section-title" id="f-system-status">Using System Status</h2>
   <p>Settings opens on the Status page, so it's the first thing you see every time. Read it from the top down:</p>
   <ol>
-    <li><strong>The verdict</strong> — when something needs a look, an amber button on the System Status header line says how many things (for example <em>5 things need a look</em>); click it to jump down to Warnings. When all is well, a green <em>Everything is running smoothly</em> line sits at the top instead.</li>
+    <li><strong>The verdict</strong> — a pill on the navy System Status header line. When something needs a look, it has a red border and a warning sign and says how many things (for example <em>5 things need a look</em>); click it to jump down to Warnings. When all is well, it has a green border and a tick and says <em>Everything is running smoothly</em>.</li>
     <li><strong>Three charts</strong>: Replacement Requests, Communications Sent and Activity (see <a href="#f-status-rhythm">below</a>).</li>
     <li><strong>Message Logs</strong> — what Rostas sent on a day and how people answered, with the date picker in its heading. Today shows first.</li>
     <li><strong>Warnings, Roster Health and Counts</strong> — the three columns at the bottom.</li>
@@ -3900,7 +3907,7 @@
         <li><strong>Ended without a replacement</strong>: everyone suitable was asked, the date has passed, or a newer request started for the same slot.</li>
       </ul>
       Lots of amber across the cards can mean your replacement timers are too short for how quickly your volunteers reply, or that quiet hours leave too small a sending window.</li>
-    <li><strong>Communications Sent (7 days)</strong> — how many messages went to volunteers each day: emails (navy), texts (gold) and app notifications (green). An app notification counts as App only when it was delivered; if it fell back to a text, it counts as SMS. Next to the key it says how many volunteers have the app with notifications on, so an empty green part can simply mean nobody needed a notification that week. The card under the chart starts as <strong>Latest message on</strong> today's date. <strong>Click a colour on a bar to see those messages:</strong> the card becomes, for example, <em>First email on 27/11/2026</em> and shows that message, who it went to and how they answered; the day's other messages of that kind are listed across the page below the charts. The navy part shows emails, the gold part texts and the green part app notifications. Days with nothing sent can't be clicked. <strong>See all of … in Message Logs</strong> at the bottom of the card opens the whole day.</li>
+    <li><strong>Communications Sent (7 days)</strong> — how many messages went to volunteers each day: emails (navy), texts (gold) and app notifications (green). An app notification counts as App only when it was delivered; if it fell back to a text, it counts as SMS. Next to the key it says how many volunteers have the app with notifications on, so an empty green part can simply mean nobody needed a notification that week. The card under the chart starts as <strong>Latest message on</strong> today's date. <strong>Click a colour on a bar to see those messages:</strong> the card becomes, for example, <em>First email on 27/11/2026</em> and shows that message, who it went to and how they answered; the day's other messages of that kind are listed across the page below the charts. When there is more than one, the <strong>‹ 1 of N ›</strong> arrows on the card step through them. The navy part shows emails, the gold part texts and the green part app notifications. Days with nothing sent can't be clicked. <strong>See all of … in Message Logs</strong> at the bottom of the card opens the whole day.</li>
     <li><strong>Activity (7 days)</strong> — one bar per day. The bar's height is how busy Rostas was (how many log entries it wrote). Most of each bar is green, everyday activity; amber slices are warnings and red slices are errors, and the number above the bar is how many problems there were. The card under the chart shows the <strong>Latest problem</strong>: what happened, in plain words, and what to do about it, marked <em>You can fix this</em>, <em>Nothing to do</em> or <em>Ask for help</em> (with an <strong>Email Tech Support</strong> link that sends the details). The arrows on the card step through that day's problems. Click a red or amber slice to see that day's problems instead; the rest are listed across the page below the charts. Days with no problems can't be clicked.</li>
   </ul>
   <p>Below the charts, two things are worth checking regularly:</p>
@@ -4323,6 +4330,7 @@
   <ol>
     <li><strong>Is it quiet hours?</strong> The chain waits overnight and carries on in the morning.</li>
     <li><strong>Is the roster paused, or SMS turned off?</strong> Check Builds → ⋯ and System Status.</li>
+    <li><strong>Has the hourly text limit been reached?</strong> Rostas sends up to 300 texts an hour. If a busy hour reaches that, the chain waits and asks the same person once the hour opens up, rather than skipping them. Message Logs shows <em>Hourly text limit reached</em>.</li>
     <li><strong>Has everyone been asked?</strong> When the list runs out, Rostas emails that roster's coordinator (or your Organisation email). Check your inbox.</li>
     <li>Don't wait: click the card and choose <strong>Pick replacement</strong> (see <a href="#d-replace">Choosing a replacement yourself</a>). Once the slot is filled, the chain stops. If the original volunteer can come after all, choose <strong>Keep … stop requests</strong> (it shows their name).</li>
   </ol>
@@ -4483,7 +4491,7 @@
   <p>Rostas syncs the people in your Infoodle <strong>groups with “Roster” in the name</strong> — for example “Sunday Roster” or “Music Roster”. To add someone to Rostas, add them to one of those groups in Infoodle. If you press <em>Save and test connection</em> and no group has “Roster” in its name yet, Rostas tells you to rename the groups your volunteers belong to, and then press Sync now.</p>
   <p>If your church was set up with a fixed list of group numbers (under <strong>Advanced → Infoodle group IDs</strong>), Rostas keeps using exactly that list, and the panel says so. Clear that setting if you would rather use the “Roster” name rule.</p>
 
-  <p>When someone is removed in Infoodle, Rostas doesn't delete them out from under you. Instead it flags them with a <strong>"Deleted in Infoodle"</strong> marker in the Profiles list, so you can confirm they should go and remove them here deliberately — protecting you from losing a volunteer's history by accident.</p>
+  <p>When someone is archived or deleted in Infoodle, or taken out of every Roster group, Rostas doesn't delete them out from under you. It makes them inactive and flags them in the Profiles list (a <strong>Gone from Infoodle</strong> chip and a red banner), so you can confirm they should go and delete them here deliberately — protecting you from losing a volunteer's history by accident (see <a href="#e-bulk-delete">Deleting several volunteers</a>). If they come back in Infoodle, the flag clears on the next sync.</p>
 
   <h2 class="section-title" id="appendix-planning-center">Planning Center</h2>
   <p>Planning Center connects by signing in to your Planning Center account — there are no codes or keys to copy.</p>
@@ -4503,7 +4511,7 @@
   </figure>
 
   <h3 class="sub-title" id="appendix-pco-groups">Which people are synced</h3>
-  <p>As with Infoodle, Rostas syncs the people in your Planning Center <strong>groups with “Roster” in the name</strong> (archived groups are ignored). Someone who leaves all of those groups is marked inactive in Rostas rather than deleted, so their history is kept.</p>
+  <p>As with Infoodle, Rostas syncs the people in your Planning Center <strong>groups with “Roster” in the name</strong> (archived groups are ignored). Someone who leaves all of those groups, or is made inactive or deleted in Planning Center, is marked inactive in Rostas rather than deleted, so their history is kept. If they have gone for good, you can then delete them on Profiles (see <a href="#e-bulk-delete">Deleting several volunteers</a>).</p>
 
   <h3 class="sub-title" id="appendix-pco-reconnect">Reconnecting or disconnecting</h3>
   <p>If Planning Center stops accepting the connection — for example the sign-in has expired or was revoked — the strip at the top of Settings turns red and reads <strong>Planning Center needs reconnecting</strong>. Press <strong>Reconnect</strong> and sign in again; volunteers aren't affected in the meantime, they just stop updating.</p>
@@ -4542,7 +4550,7 @@
     <li><strong>A blank cell never wipes anything.</strong> If you clear someone's email in the sheet, Rostas keeps the one it has.</li>
     <li><strong>Someone listed twice</strong> (the same email or mobile on two rows) is added once. Rows with no name are skipped.</li>
     <li><strong>People already in Rostas</strong> from before (added by hand, imported, or from another database) who are also on the sheet with the same email or mobile are left exactly as they are, so nobody is doubled up.</li>
-    <li><strong>Someone removed from the sheet</strong> is made inactive in Rostas, never deleted, so their history is kept. Add their row back and they become active again on the next sync.</li>
+    <li><strong>Someone removed from the sheet</strong> is made inactive in Rostas, never deleted, so their history is kept. Add their row back and they become active again on the next sync. If they have gone for good, you can then delete them on Profiles (see <a href="#e-bulk-delete">Deleting several volunteers</a>).</li>
   </ul>
 
   <div class="callout callout-warn">

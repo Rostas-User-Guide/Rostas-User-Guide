@@ -20,8 +20,8 @@
     },
     "gs-1a-new-roster": {
       "src": "builds-dashboard.png",
-      "box": [0, 312, 820, 512],
-      "highlights": [[12, 412, 808, 500]]
+      "box": [0, 95, 820, 300],
+      "highlights": [[40, 122, 290, 180]]
     },
     "settings-main-chips": {
       "src": "settings-main.png",
@@ -45,8 +45,8 @@
     },
     "builds-dashboard-rows": {
       "src": "builds-dashboard.png",
-      "box": [0, 75, 1606, 410],
-      "highlights": [[1322, 95, 1582, 172]]
+      "box": [0, 195, 1535, 530],
+      "highlights": [[1238, 218, 1437, 262]]
     },
     "board-overview": {
       "src": "board-overview.png",
@@ -110,8 +110,8 @@
     },
     "vol-list-install-menu": {
       "src": "vol-list-install-menu.png",
-      "box": [0, 520, 1620, 988],
-      "highlights": [[1262, 695, 1516, 807]]
+      "box": [70, 375, 1575, 850],
+      "highlights": [[1283, 545, 1510, 640]]
     },
     "insights-overview-table": {
       "src": "insights-overview-table.png",
@@ -210,8 +210,8 @@
     },
     "builds-row-menu": {
       "src": "builds-row-menu.png",
-      "box": [620, 92, 1592, 550],
-      "highlights": [[1512, 117, 1562, 167]]
+      "box": [560, 195, 1520, 605],
+      "highlights": [[1448, 218, 1492, 262]]
     },
     "build-dates-bands": {
       "src": "build-dates-bands.png",

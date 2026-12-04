@@ -929,7 +929,7 @@
     <a class="toc-item toc-h1" href="#f-roster-coordinator">A different coordinator for one roster</a>
     <a class="toc-item toc-h1" href="#f-sms-templates">Texts and their wording</a>
     <a class="toc-item toc-h1" href="#f-credits">SMS Credits</a>
-    <a class="toc-item toc-h1" href="#f-quick-controls">Switching rosters and test modes on or off (Quick Controls)</a>
+    <a class="toc-item toc-h1" href="#f-quick-controls">Test modes and on/off switches</a>
     <a class="toc-item toc-h1" href="#f-advanced">Advanced Settings</a>
     <a class="toc-item toc-h1" href="#f-checklist">Setup Checklist</a>
     <div class="toc-parent" id="parent-f-trouble">
@@ -1598,7 +1598,7 @@
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <strong>Your copy starts in test mode.</strong> A new copy of Rostas has <strong>SMS test mode</strong> and <strong>Email test mode</strong> switched on, so nothing reaches a volunteer while you set up and try things out: texts go to the coordinator's phone and emails come to you. The <a href="#f-system-status">Status</a> page shows an amber warning for each one while it's on. Leave them on while you import volunteers and try a build. <strong>Turn them off just before you send your first real roster</strong> (<a href="#c-rebuild-step6">Step 6 — Notify</a>): click <strong>Turn off test mode</strong> beside each warning on the Status page, or switch them off in Settings → <a href="#f-quick-controls">Quick Controls</a>. While a test mode is on, every volunteer's message for that channel comes to you instead.
+    <strong>Your copy starts in test mode.</strong> A new copy of Rostas has <strong>SMS test mode</strong> and <strong>Email test mode</strong> switched on, so nothing reaches a volunteer while you set up and try things out: texts go to the coordinator's phone and emails come to you. The <a href="#f-system-status">Status</a> page shows an amber warning for each one while it's on. Leave them on while you import volunteers and try a build. <strong>Turn them off just before you send your first real roster</strong> (<a href="#c-rebuild-step6">Step 6 — Notify</a>): click <strong>Turn off test mode</strong> beside each warning on the Status page, or switch them off in Settings (each is the last row of its section: <a href="#f-quick-controls">SMS, Email and App</a>). While a test mode is on, every volunteer's message for that channel comes to you instead.
   </div>
 
   <!-- 4 Nov 2026: Getting started. A first roster built on half-finished profiles
@@ -1675,7 +1675,7 @@
   <p>Rostas warns you first if anyone still has no roles, or if a role has nobody who does it. Fix those or build as is. The Board then opens with the result: check it there, because nothing has been sent yet.<br><a href="#c-rebuild-step5">Step 5 and checking the Board</a></p>
 
   <p class="gs-step" id="gs-2f"><span class="step-tag">2F</span> <strong>Notify</strong></p>
-  <p>Your copy starts in test mode, so nothing reaches a volunteer yet. Before your first real send, switch the three test modes (SMS, Email and App push) off in <a href="#f-quick-controls">Settings → Quick Controls</a>. Then click <strong>Send notifications</strong> on the Board. If the box that opens shows an orange warning, a test mode is still on: cancel and switch it off first.<br><a href="#c-rebuild-step6">Step 6</a></p>
+  <p>Your copy starts in test mode, so nothing reaches a volunteer yet. Before your first real send, switch the three test modes off in Settings: <strong>SMS test mode</strong> is the last row under <strong>SMS</strong>, <strong>Email test mode</strong> the last under <strong>Email</strong>, and <strong>App push test mode</strong> the last under <strong>App</strong> (see <a href="#f-quick-controls">Test modes and on/off switches</a>). Then click <strong>Send notifications</strong> on the Board. If the box that opens shows an orange warning, a test mode is still on: cancel and switch it off first.<br><a href="#c-rebuild-step6">Step 6</a></p>
 
   <div class="callout callout-info">
     <span class="callout-icon">🔁</span>
@@ -3078,7 +3078,7 @@
   <p>When the roster looks right:</p>
   <ol class="steps">
     <li>Click <strong>Send notifications →</strong> on the Board. Nothing is sent yet.</li>
-    <li>Read the box. It shows how many volunteers will be told by the Rostas app, by email and by text (with the cost of the texts), anyone who must wait until quiet hours end, anyone who can't be reached, and any role still <strong>below its minimum</strong>. If an orange warning says a test mode is on, click <strong>Cancel</strong> and switch it off in <a href="#f-quick-controls">Settings → Quick Controls</a> first: while a test mode is on, every volunteer's message for that channel comes to you instead.
+    <li>Read the box. It shows how many volunteers will be told by the Rostas app, by email and by text (with the cost of the texts), anyone who must wait until quiet hours end, anyone who can't be reached, and any role still <strong>below its minimum</strong>. If an orange warning says a test mode is on, click <strong>Cancel</strong> and switch it off in Settings first (it's the last row of the <a href="#f-quick-controls">SMS, Email or App section</a>): while a test mode is on, every volunteer's message for that channel comes to you instead.
       <figure>
         <img src="roster-wizard-step5-send-confirm.png" alt="The Send notifications? box showing how many volunteers will be told by app, email and text, and roles below minimum" class="screenshot-mid" width="566" height="453" loading="lazy" decoding="async">
         <figcaption>The check before anything is sent.</figcaption>
@@ -3803,18 +3803,18 @@
 
   <h3 class="sub-title" id="f-navigation">Finding your way around</h3>
   <p>The Settings view has two parts that work together.</p>
-  <p>The <strong>chip strip</strong> runs across the top and lets you jump directly to any category — Org, Contacts, SMS, App, Email, Timing, Controls, Advanced and Status. Clicking a chip scrolls the left panel to that section instantly; <strong>Status</strong> takes you back to the Status page. The gold <strong>Comms</strong> chip (with an arrow) opens the Communications Preview in place of Settings — use it to see how your message templates look before sending.</p>
+  <p>The <strong>chip strip</strong> runs across the top and lets you jump directly to any category — Org, Coords (coordinator contacts), SMS, App, Email, Timing, Advanced and Status. Clicking a chip scrolls the left panel to that section instantly; <strong>Status</strong> takes you back to the Status page. The gold <strong>Comms</strong> chip (with an arrow) opens the Communications Preview in place of Settings — use it to see how your message templates look before sending.</p>
   <p>The <strong>search bar</strong> (top right, "Search settings…") filters the left panel live as you type. It searches across setting names and descriptions simultaneously — so typing "SMS" shows not just the SMS category but any setting whose description mentions SMS, across all categories. Non-matching rows disappear; categories with no matches collapse. Clear the search to restore the full list. The search bar is there on the Status page too: start typing and Settings switches to the settings list so you can see the matches.</p>
 
   <figure>
-    <img src="crops/settings-main-chips.png" data-full="settings-main.png" alt="Settings view showing the category chips across the top and the Search settings box" class="screenshot crop" width="1232" height="147" loading="lazy" decoding="async">
-    <figcaption>The chip strip across the top of Settings — click any category pill to jump straight to that section. The gold Communications chip opens the message preview. Any warnings show in a yellow strip above the list, with an <em>Open System Status</em> link.</figcaption>
+    <img src="crops/settings-main-chips.png" data-full="settings-main.png" alt="Settings view showing the category chips Org, Coords, SMS, App, Email, Timing, Advanced, Comms and Status across the top, and the Search settings box" class="screenshot crop" width="1234" height="106" loading="lazy" decoding="async">
+    <figcaption>The chip strip across the top of Settings — click any category pill to jump straight to that section. The pill for the section you're looking at turns navy. The gold Comms chip opens the message preview. Any warnings show in a yellow strip above the list, with an <em>Open System Status</em> link.</figcaption>
   </figure>
 
   <h3 class="sub-title" id="f-layout">The two-column layout</h3>
 
   <figure>
-    <img src="crops/settings-main-chips.png" data-full="settings-main.png" alt="Settings view scrolled showing two-column layout with settings list left and edit panel right" class="screenshot crop" width="1232" height="147" loading="lazy" decoding="async">
+    <img src="crops/settings-main-two-column.png" data-full="settings-main.png" alt="Settings view scrolled to the end of the SMS section, with SMS test mode selected in the list on the left and its edit panel on the right" class="screenshot crop" width="1234" height="417" loading="lazy" decoding="async">
     <figcaption>The two-column layout — categories and settings in the scrollable left panel, the selected setting's detail and edit field in the sticky right panel.</figcaption>
   </figure>
 
@@ -3827,8 +3827,8 @@
   <h3 class="sub-title" id="f-editing">Editing a setting</h3>
 
   <figure>
-    <img src="crops/settings-panel-standard.png" data-full="settings-panel-standard.png" alt="Settings right panel showing Organisation name field with description, example and input" class="screenshot crop" width="492" height="282" loading="lazy" decoding="async">
-    <figcaption>The right panel — key name at top, friendly label, full description, example value, and the input field. Validation runs as you type. The Save button stays disabled until the value is valid.</figcaption>
+    <img src="crops/settings-panel-standard.png" data-full="settings-panel-standard.png" alt="Settings right panel for SMS test mode showing its key name, description, example, an on/off switch and the Save and Cancel buttons" class="screenshot crop" width="494" height="417" loading="lazy" decoding="async">
+    <figcaption>The right panel — the setting's name in the header, its key name, full description, example value, and the field to change (here an on/off switch). Validation runs as you type. The Save button stays disabled until the value is valid.</figcaption>
   </figure>
 
   <ol class="steps">
@@ -3869,10 +3869,10 @@
         <tr><th>You see this warning</th><th>Its button</th><th>What to do</th></tr>
       </thead>
       <tbody>
-        <tr><td>Texts to volunteers are turned off…</td><td>Turn on SMS</td><td>Switch SMS enabled back on (Quick Controls)</td></tr>
-        <tr><td>SMS test mode is on…</td><td>Turn off test mode</td><td>Switch SMS test mode off (Quick Controls)</td></tr>
-        <tr><td>Email test mode is on…</td><td>Turn off test mode</td><td>Switch Email test mode off (Quick Controls)</td></tr>
-        <tr><td>App push test mode is on…</td><td>Turn off test mode</td><td>Switch App push test mode off (Quick Controls)</td></tr>
+        <tr><td>Texts to volunteers are turned off…</td><td>Turn on SMS</td><td>Switch SMS enabled back on (bottom of the SMS section)</td></tr>
+        <tr><td>SMS test mode is on…</td><td>Turn off test mode</td><td>Switch SMS test mode off (bottom of the SMS section)</td></tr>
+        <tr><td>Email test mode is on…</td><td>Turn off test mode</td><td>Switch Email test mode off (bottom of the Email section)</td></tr>
+        <tr><td>App push test mode is on…</td><td>Turn off test mode</td><td>Switch App push test mode off (bottom of the App section)</td></tr>
         <tr><td>SMS isn't switched on for your account yet…</td><td><span class="dash">—</span></td><td>Email support@rostas.app — SMS sending is set up by Rostas, so this can't be fixed from Settings</td></tr>
         <tr><td>… replacement requests still need you - nobody was available.</td><td>See which ones</td><td>Shows the requests that ran out of people to ask. Fill those slots yourself on the Roster Board</td></tr>
         <tr><td>Your web app link isn't set…</td><td>Fix in Advanced settings</td><td>Only if Rostas support asks you to: Advanced → Web app URL</td></tr>
@@ -3921,19 +3921,18 @@
   <ul>
     <li><strong>Organisation</strong> — your organisation's name, tagline, country calling code, contact email, website, volunteer-facing logo, and the logo shown at the top of reminder emails (Email logo URL). The organisation name is the most important field: it appears in every SMS and email sent to volunteers as [OrgName]. Every email Rostas sends also comes from this name. Get this right first.</li>
     <li><strong>Coordinator Contacts</strong> — your name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
-    <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below.</li>
-    <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are two addresses: <strong>News sheet address</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app.</li>
-    <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs).</li>
+    <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below. The last two rows are the switches <strong>SMS enabled</strong> and <strong>SMS test mode</strong> (see <a href="#f-quick-controls">Test modes and on/off switches</a>).</li>
+    <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are two addresses: <strong>News sheet address</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app. The last row is <strong>App push test mode</strong>.</li>
+    <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs). The last row is <strong>Email test mode</strong>.</li>
     <li><strong>Timing &amp; Behaviour</strong> — your timezone, your holidays country and region, each roster's first rostered role start time, how many weeks ahead to build rosters, availability form deadline, reminder timing and day-before reminders, SMS quiet hours and replacement timers. <strong>Timezone</strong> sits just above <strong>Holidays region</strong>, because they go together. See <a href="#f-holidays">Holidays by region</a>.</li>
-    <li><strong>Quick Controls</strong> — the on/off switches: SMS enabled, the three test modes (SMS, Email, App push), and a switch to show or hide each roster type on the Builds dashboard and the Board. It also holds the <strong>Volunteer database</strong> row, where you connect Infoodle, Planning Center or your own Google Sheet (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>). Hiding a roster doesn't stop its reminders; to stop everything for a while, use <strong>Pause roster</strong> (Builds → ⋯).</li>
-    <li><strong>Advanced</strong> — settings that affect system internals (web app URL, licence key, roster type list, Infoodle and AWS SMS keys). These are locked by default. Click Unlock to edit in the right panel and read the warning carefully before changing anything here. Incorrect values can stop roster builds or break SMS links. Contact tech support if unsure.</li>
+    <li><strong>Advanced</strong> — first, the <strong>Volunteer database</strong> row, where you connect Infoodle, Planning Center or your own Google Sheet (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>). Then settings that affect system internals (web app URL, licence key, roster type list, Infoodle and AWS SMS keys). These have a lock icon and are locked by default: click Unlock to edit in the right panel and read the warning carefully before changing anything. Incorrect values can stop roster builds or break SMS links. Contact tech support if unsure. Last come the <strong>roster active</strong> switches, one per roster, which show or hide a roster on the Builds dashboard and the Board. Volunteer database and the roster switches aren't locked.</li>
   </ul>
 
   <h3 class="sub-title" id="f-app-content">News and podcasts in the app</h3>
   <p>The Rostas app can show your church's weekly news sheet and your recorded Sunday messages, as well as rosters. Each one is switched on by filling in an address under <strong>Settings → App</strong>:</p>
 
   <figure>
-    <img src="crops/settings-app-news-address.png" data-full="settings-app-news-address.png" alt="Settings App section with News sheet address selected, showing its description, example and the https address field" class="screenshot crop" width="882" height="303" loading="lazy" decoding="async">
+    <img src="crops/settings-app-news-address.png" data-full="settings-app-news-address.png" alt="Settings App section with News sheet address selected, showing its description, example and the https address field" class="screenshot crop" width="1234" height="312" loading="lazy" decoding="async">
     <figcaption>Settings → App. News sheet address and Podcast address sit at the top, above the app notification wording.</figcaption>
   </figure>
 
@@ -3992,7 +3991,7 @@
   <h2 class="section-title" id="f-roster-coordinator">A different coordinator for one roster</h2>
   <p>You (the main coordinator) look after every roster unless you say otherwise. If one roster is run by someone else — say your music director runs the Music roster — give that roster its own coordinator:</p>
   <ol class="steps">
-    <li>Open <strong>Settings</strong> and click the <strong>Contacts</strong> chip.</li>
+    <li>Open <strong>Settings</strong> and click the <strong>Coords</strong> chip.</li>
     <li>Find that roster's rows, for example <strong>Music coordinator name</strong>, <strong>Music coordinator email</strong> and <strong>Music coordinator mobile</strong>.</li>
     <li>Click <strong>Music coordinator name</strong>, type their name and click <strong>Save</strong>.</li>
     <li>Do the same for <strong>Music coordinator email</strong>, and the mobile if you want it. Anything left blank uses your details.</li>
@@ -4013,12 +4012,12 @@
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <p><strong>SMS enabled</strong> (Quick Controls) — the master kill switch. When this is false, no SMS leaves Rostas at all — not replacements, not reminders, not test sends. The System Status card shows a red warning when this is off. Only disable it deliberately (e.g. during a migration or if you need to pause sending temporarily).</p>
+    <p><strong>SMS enabled</strong> (second-last row of the SMS section) — the master kill switch. When this is false, no SMS leaves Rostas at all — not replacements, not reminders, not test sends. The System Status card shows a red warning when this is off. Only disable it deliberately (e.g. during a migration or if you need to pause sending temporarily).</p>
   </div>
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <p><strong>SMS test mode</strong> (Quick Controls) — when true, every SMS that would go to a volunteer is redirected to the coordinator mobile instead. The message is prefixed with [TEST - would go to candidate]. Use this while setting up or testing replacement chains. Turn it off before your first real roster cycle. The System Status card shows an amber warning when test mode is on.</p>
+    <p><strong>SMS test mode</strong> (last row of the SMS section) — when true, every SMS that would go to a volunteer is redirected to the coordinator mobile instead. The message is prefixed with [TEST - would go to candidate]. Use this while setting up or testing replacement chains. Turn it off before your first real roster cycle. The System Status card shows an amber warning when test mode is on.</p>
   </div>
 
   <p><strong>Quiet hours</strong> — SMS quiet hours start and end (Settings → Timing &amp; behaviour) are set as times of day, e.g. 9:00 PM and 8:00 AM. Rostas will not send any SMS outside this window, including replacement chain advances. If a replacement request hits quiet hours, it waits until the quiet period ends before texting the next candidate. The default is 9pm–8am.</p>
@@ -4065,7 +4064,7 @@
   <p>Every SMS template has three protections built in to prevent accidental breakage.</p>
 
   <figure>
-    <img src="crops/settings-panel-sms.png" data-full="settings-panel-sms.png" alt="Settings panel showing an SMS template with its cost counter reading 122 / 160 · 1 credit, required placeholders, and a Preview SMS result of 145 / 160 chars · 1 credit" class="screenshot crop" width="384" height="351" loading="lazy" decoding="async">
+    <img src="crops/settings-panel-sms.png" data-full="settings-panel-sms.png" alt="Settings panel showing an SMS template with its cost counter reading 122 / 160 · 1 credit, required placeholders, and a Preview SMS result of 145 / 160 chars · 1 credit" class="screenshot crop" width="494" height="623" loading="lazy" decoding="async">
     <figcaption>SMS template fields show a live counter of what the text will cost (characters, the limit, and credits), the required placeholder list, and a Preview SMS button. The Save button is disabled if the message would cost more than one credit or is missing a required placeholder.</figcaption>
   </figure>
 
@@ -4141,28 +4140,38 @@
     <strong>Keeping SMS costs down.</strong> Reminders are the biggest driver of SMS use — one text per rostered volunteer before every rostered date. If you'd like to stretch your credits further, email reminders cost nothing, and you can rely on SMS mainly for the time-sensitive replacement chain. Your Rostas contact can help you tune this. If you change a text's wording, keep it under 160 characters and leave out emoji, or each text can cost two or three credits (see <a href="#f-wording">Message wording</a>).
   </div>
 
-  <h2 class="section-title" id="f-quick-controls">Switching rosters and test modes on or off (Quick Controls)</h2>
-  <p>Quick Controls contains the most commonly needed on/off switches. Check these if something isn't behaving as expected.</p>
-
-  <figure>
-    <img src="crops/settings-panel-standard-3.png" data-full="settings-panel-standard-3.png" alt="Settings right panel showing a toggle field for SMS enabled" class="screenshot crop" width="1213" height="308" loading="lazy" decoding="async">
-    <figcaption>Toggle fields in the right panel — a single switch with immediate visual feedback. The current state is always visible in the left panel list before you even click the row.</figcaption>
-  </figure>
+  <h2 class="section-title" id="f-quick-controls">Test modes and on/off switches</h2>
+  <p>A handful of on/off switches are worth knowing about. Check these if something isn't behaving as expected. Each sits at the bottom of the section it belongs to, so the switch for texts is with the texts, the one for emails with the emails, and so on. (They used to be together under a <strong>Controls</strong> pill, which is gone.)</p>
 
   <div class="tbl-wrap">
     <table>
       <thead>
-        <tr><th>Setting</th><th>What it does</th><th>Default</th></tr>
+        <tr><th>Setting</th><th>Where it is</th><th>What it does</th><th>Default</th></tr>
       </thead>
       <tbody>
-        <tr><td>Roster active (one per roster type)</td><td>Shows or hides a roster type on the Builds dashboard and the Board. Doesn't stop its reminders — use Pause roster for that.</td><td>On</td></tr>
-        <tr><td>SMS enabled</td><td>Master switch for all SMS. Off = no SMS anywhere in the system</td><td>On</td></tr>
-        <tr><td>SMS test mode</td><td>Sends every text to the coordinator's phone instead of the volunteer. Use for testing.</td><td>Off</td></tr>
-        <tr><td>Email test mode</td><td>Sends every volunteer email to you instead (your Coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>Off</td></tr>
-        <tr><td>App push test mode</td><td>Sends every app notification to the coordinator's own app instead. Use for testing.</td><td>Off</td></tr>
+        <tr><td>SMS enabled</td><td>SMS, second-last row</td><td>Master switch for all SMS. Off = no SMS anywhere in the system</td><td>On</td></tr>
+        <tr><td>SMS test mode</td><td>SMS, last row</td><td>Sends every text to the coordinator's phone instead of the volunteer. Use for testing.</td><td>Off</td></tr>
+        <tr><td>Email test mode</td><td>Email, last row</td><td>Sends every volunteer email to you instead (your Coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>Off</td></tr>
+        <tr><td>App push test mode</td><td>App, last row</td><td>Sends every app notification to the coordinator's own app instead. Use for testing.</td><td>Off</td></tr>
+        <tr><td>Roster active (one per roster)</td><td>Advanced, last rows</td><td>Shows or hides a roster on the Builds dashboard and the Board. Doesn't stop its reminders — use Pause roster for that.</td><td>On</td></tr>
       </tbody>
     </table>
   </div>
+
+  <figure>
+    <img src="crops/settings-panel-standard-3.png" data-full="settings-panel-standard-3.png" alt="The end of the SMS section in Settings: SMS enabled and SMS test mode are the last two rows, with SMS enabled selected and its on/off switch in the right panel" class="screenshot crop" width="1234" height="417" loading="lazy" decoding="async">
+    <figcaption>Settings → SMS. <strong>SMS enabled</strong> and <strong>SMS test mode</strong> are the last two rows. Click one and flip the switch in the right panel, then click Save. The left panel always shows the current state (true or false), before you even click the row.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="crops/settings-email-test-mode.png" data-full="settings-email-test-mode.png" alt="The end of the Email Wording section in Settings, with Email test mode as the last row and its switch in the right panel" class="screenshot crop" width="1234" height="530" loading="lazy" decoding="async">
+    <figcaption>Settings → Email. <strong>Email test mode</strong> is the last row, below the email wording.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="crops/settings-app-push-test-mode.png" data-full="settings-app-news-address.png" alt="The end of the App Notifications section in Settings, with App push test mode as the last row" class="screenshot crop" width="740" height="281" loading="lazy" decoding="async">
+    <figcaption>Settings → App. <strong>App push test mode</strong> is the last row, below the app notification wording.</figcaption>
+  </figure>
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
@@ -4170,8 +4179,13 @@
   </div>
 
   <h2 class="section-title" id="f-advanced">Advanced Settings</h2>
-  <p>The Advanced section is collapsed by default and greyed out. It contains settings that the system needs to function but that coordinators rarely need to touch. Changing them incorrectly can cause roster builds to fail or SMS links to break.</p>
-  <p>To edit an advanced setting:</p>
+  <p>The Advanced section is the last one in Settings. Most of it is settings that the system needs to function but that coordinators rarely need to touch. Each of those has a small lock icon, and changing them incorrectly can cause roster builds to fail or SMS links to break.</p>
+  <p>Two kinds of row in Advanced have no lock and open straight away, like any other setting:</p>
+  <ul>
+    <li><strong>Volunteer database</strong> — the first row. It's where you choose Infoodle, Planning Center, your own Google Sheet or no database (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>).</li>
+    <li><strong>Roster active</strong> — the last rows, one switch per roster (for example <strong>Sunday roster active</strong>). Turn one off to hide that roster on the Builds dashboard and the Board for a while. Hiding a roster doesn't stop its reminders; to stop everything, use <strong>Pause roster</strong> (Builds → ⋯).</li>
+  </ul>
+  <p>To edit a locked advanced setting:</p>
   <ol class="steps">
     <li>Click the <strong>Advanced</strong> chip at the top of Settings.</li>
     <li>Click the setting's row.</li>
@@ -4181,8 +4195,13 @@
   </ol>
 
   <figure>
-    <img src="crops/settings-advanced.png" data-full="settings-advanced.png" alt="Settings advanced section expanded showing locked settings with lock icons on each row" class="screenshot crop" width="740" height="394" loading="lazy" decoding="async">
-    <figcaption>Advanced settings are collapsed by default and each row shows a lock icon. Click "Unlock to edit" in the right panel to make changes — only do this if you're confident about what you're changing.</figcaption>
+    <img src="crops/settings-advanced.png" data-full="settings-advanced.png" alt="The top of the Advanced section in Settings: Volunteer database first with no lock, then locked rows such as Web app URL, Licence key and Roster types, with Web app URL open and its Unlock to edit button" class="screenshot crop" width="1234" height="432" loading="lazy" decoding="async">
+    <figcaption>The top of Advanced. <strong>Volunteer database</strong> comes first and has no lock. The rows below it show a lock icon: click "Unlock to edit" in the right panel to change one — only do this if you're confident about what you're changing.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="crops/settings-advanced-roster-active.png" data-full="settings-advanced-roster-active.png" alt="The end of the Advanced section in Settings: Sunday, Music and Nourish roster active switches as the last rows, with no lock, and Sunday roster active open showing its on/off switch" class="screenshot crop" width="1234" height="608" loading="lazy" decoding="async">
+    <figcaption>The end of Advanced. One <strong>roster active</strong> switch per roster, with no lock. Turn one off and click Save to hide that roster for a while.</figcaption>
   </figure>
 
   <p>You'll rarely need the Advanced section. Only change the <strong>Web app URL</strong> if Rostas support asks you to — if it's wrong, the links in texts and emails stop working.</p>
@@ -4247,7 +4266,7 @@
   <h3 class="sub-title" id="f-no-sms-anyone">“Nobody is getting texts”</h3>
   <ol>
     <li><strong>Are you out of credits?</strong> System Status says “You're out of SMS credits”. Buy a pack; texts start again straight away. See <a href="#f-credits">SMS Credits</a>.</li>
-    <li><strong>Is SMS turned off, or SMS test mode on?</strong> Both show in System Status and in <a href="#f-quick-controls">Quick Controls</a>.</li>
+    <li><strong>Is SMS turned off, or SMS test mode on?</strong> Both show in System Status, and the switches are the last two rows of the <a href="#f-quick-controls">SMS section</a> in Settings.</li>
     <li><strong>Is it quiet hours?</strong> Texts resume when they end.</li>
     <li><strong>Is your subscription paid?</strong> If a payment has failed, texts pause until it's sorted. Emails and app notifications keep working throughout.</li>
   </ol>
@@ -4376,7 +4395,7 @@
         <tr><td><strong>Replacement</strong></td><td>Someone covering a slot for a volunteer who can't make it. Rostas finds one through the chain, or you choose one yourself. See <a href="#d-replace">Choosing a replacement yourself</a>.</td></tr>
         <tr><td><strong>Roster</strong></td><td>One kind of rota, such as Sunday Service or Welcome Team, with its own roles, dates and volunteers. Each appears as a row on the Builds dashboard and a tab on the Board.</td></tr>
         <tr><td><strong>Season</strong></td><td>The whole span of dates a roster runs for. <strong>Fixed term</strong> seasons have an end date; <strong>Perpetual</strong> ones roll forward with no end. Each build covers the next part of the season. See <a href="#c-frequency-season-type">Season type</a>.</td></tr>
-        <tr><td><strong>Test mode</strong></td><td>A switch (SMS, Email and App push each have one) that sends every message to you instead of to volunteers, so you can try things safely. See <a href="#f-quick-controls">Quick Controls</a>.</td></tr>
+        <tr><td><strong>Test mode</strong></td><td>A switch (SMS, Email and App push each have one) that sends every message to you instead of to volunteers, so you can try things safely. Each is the last row of its section in Settings. See <a href="#f-quick-controls">Test modes and on/off switches</a>.</td></tr>
         <tr><td><strong>Unfilled</strong></td><td>A red card: no one could be found for that slot. It needs you.</td></tr>
       </tbody>
     </table>
@@ -4391,7 +4410,7 @@
   </div>
 
   <h2 class="section-title" id="appendix-volunteer-database">Choosing your volunteer database</h2>
-  <p>Everything to do with connectors is in one place: <strong>Settings → Controls → Volunteer database</strong>. It is the last row in the Quick controls list. Click it and the panel opens on the right.</p>
+  <p>Everything to do with connectors is in one place: <strong>Settings → Advanced → Volunteer database</strong>. It is the first row of the Advanced section, and it isn't locked like the rows below it. Click it and the panel opens on the right.</p>
 
   <p>At the top of the panel, <strong>Get volunteers from</strong> has four choices:</p>
   <ul>
@@ -4404,7 +4423,7 @@
 
   <figure>
     <img src="settings-volunteer-database-none.png" alt="Volunteer database panel with No database chosen, explaining that volunteers are added by hand or from a CSV file" class="screenshot" width="637" height="602" loading="lazy" decoding="async">
-    <figcaption>Settings → Controls → Volunteer database with <strong>No database</strong> chosen. The line under the choice shows what is in use now.</figcaption>
+    <figcaption>Settings → Advanced → Volunteer database with <strong>No database</strong> chosen. The line under the choice shows what is in use now.</figcaption>
   </figure>
 
   <h3 class="sub-title" id="appendix-switching">Switching database</h3>
@@ -4448,7 +4467,7 @@
 
   <h3 class="sub-title" id="appendix-infoodle-setup">Connecting Infoodle</h3>
   <ol class="steps">
-    <li>Open <strong>Settings → Controls → Volunteer database</strong> and choose <strong>Infoodle</strong>.</li>
+    <li>Open <strong>Settings → Advanced → Volunteer database</strong> and choose <strong>Infoodle</strong>.</li>
     <li>Fill in <strong>Infoodle address</strong> (it must start with <code>https://</code>), <strong>Client ID</strong> and <strong>Client secret</strong>, using the details from <a href="#appendix-infoodle-details">Where to find your Infoodle details</a> above.</li>
     <li>Press <strong>Save and test connection</strong>. Rostas saves the details and signs in to Infoodle to check them. A green message confirms it worked; a red one says what went wrong.</li>
     <li>Press <strong>Use Infoodle for volunteers</strong> and confirm.</li>
@@ -4471,7 +4490,7 @@
 
   <h3 class="sub-title" id="appendix-pco-setup">Connecting Planning Center</h3>
   <ol class="steps">
-    <li>Open <strong>Settings → Controls → Volunteer database</strong> and choose <strong>Planning Center</strong>. The panel shows <em>Not connected yet</em>.</li>
+    <li>Open <strong>Settings → Advanced → Volunteer database</strong> and choose <strong>Planning Center</strong>. The panel shows <em>Not connected yet</em>.</li>
     <li>Press <strong>Connect Planning Center</strong>. The button changes to <strong>Open Planning Center sign-in</strong> — click it. Planning Center opens in a new tab.</li>
     <li>Sign in to Planning Center and approve the connection, then return to the Rostas tab. The panel says <em>Waiting for you to sign in…</em> and changes to <strong>Connected to</strong> your organisation's name as soon as you finish.</li>
     <li>Press <strong>Use Planning Center for volunteers</strong> and confirm.</li>
@@ -4509,7 +4528,7 @@
 
   <h3 class="sub-title" id="appendix-sheet-setup">Connecting your sheet</h3>
   <ol class="steps">
-    <li>Open <strong>Settings → Controls → Volunteer database</strong> and choose <strong>Google Sheet</strong>. The panel shows which Google account the sheet must be shared with.</li>
+    <li>Open <strong>Settings → Advanced → Volunteer database</strong> and choose <strong>Google Sheet</strong>. The panel shows which Google account the sheet must be shared with.</li>
     <li>In your sheet, press <strong>Share</strong>, add that account and choose <strong>Viewer</strong>. If you made the sheet with that same account, it's already shared and you can skip this step.</li>
     <li>Copy the sheet's address from your browser's address bar and paste it into <strong>Link to the sheet</strong>. Rostas reads the tab that was open when you copied the link. To use a different tab, type its name in <strong>Tab name</strong>.</li>
     <li>Press <strong>Save and test</strong>. Rostas reads the sheet and tells you which columns it found, how many people are listed, and what the next sync would change, for example <em>5 added, 0 updated, 1 listed twice (skipped)</em>. Nothing changes in Rostas yet. If something is wrong, the message in red says what to fix.</li>

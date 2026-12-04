@@ -25,8 +25,8 @@
     },
     "settings-main-chips": {
       "src": "settings-main.png",
-      "box": [0, 0, 1642, 196],
-      "highlights": [[24, 10, 1506, 58], [410, 80, 812, 130]]
+      "box": [0, 0, 1645, 142],
+      "highlights": [[76, 8, 1200, 62], [1163, 81, 1567, 133]]
     },
     "board-swap-armed": {
       "src": "board-swap-armed.png",
@@ -280,13 +280,13 @@
     },
     "settings-main-two-column": {
       "src": "settings-main.png",
-      "box": [0, 592, 1642, 968],
-      "highlights": [[2, 726, 984, 802], [988, 650, 1638, 964]]
+      "box": [0, 144, 1645, 700],
+      "highlights": [[2, 468, 984, 548], [990, 150, 1640, 694]]
     },
     "settings-panel-standard": {
       "src": "settings-panel-standard.png",
-      "box": [986, 592, 1642, 968],
-      "highlights": [[1010, 818, 1618, 950]]
+      "box": [987, 144, 1645, 700],
+      "highlights": [[1012, 376, 1622, 542]]
     },
     "settings-opens-on-status": {
       "src": "settings-opens-on-status.png",
@@ -305,8 +305,8 @@
     },
     "settings-app-news-address": {
       "src": "settings-app-news-address.png",
-      "box": [220, 296, 1396, 700],
-      "highlights": [[223, 342, 922, 466]]
+      "box": [275, 144, 1920, 560],
+      "highlights": [[278, 198, 1258, 356]]
     },
     "settings-coordinator-contacts": {
       "src": "settings-coordinator-contacts.png",
@@ -315,8 +315,8 @@
     },
     "settings-panel-sms": {
       "src": "settings-panel-sms.png",
-      "box": [1010, 294, 1522, 762],
-      "highlights": [[1360, 524, 1502, 544], [1032, 703, 1318, 722]]
+      "box": [1262, 144, 1920, 975],
+      "highlights": [[1758, 598, 1898, 624], [1286, 804, 1616, 826]]
     },
     "buy-credits": {
       "src": "buy-credits.png",
@@ -325,13 +325,28 @@
     },
     "settings-panel-standard-3": {
       "src": "settings-panel-standard-3.png",
-      "box": [303, 370, 1920, 781],
-      "highlights": [[303, 427, 1273, 516], [1302, 629, 1362, 664]]
+      "box": [275, 144, 1920, 700],
+      "highlights": [[278, 388, 1258, 466], [1286, 378, 1348, 412]]
     },
     "settings-advanced": {
       "src": "settings-advanced.png",
-      "box": [275, 464, 1262, 990],
-      "highlights": [[296, 478, 446, 503], [285, 526, 1250, 590]]
+      "box": [275, 144, 1920, 720],
+      "highlights": [[278, 200, 1258, 276], [1498, 608, 1695, 657]]
+    },
+    "settings-advanced-roster-active": {
+      "src": "settings-advanced-roster-active.png",
+      "box": [275, 164, 1920, 975],
+      "highlights": [[278, 734, 1258, 970], [1286, 346, 1348, 381]]
+    },
+    "settings-email-test-mode": {
+      "src": "settings-email-test-mode.png",
+      "box": [275, 144, 1920, 850],
+      "highlights": [[278, 744, 1258, 822], [1286, 378, 1348, 412]]
+    },
+    "settings-app-push-test-mode": {
+      "src": "settings-app-news-address.png",
+      "box": [275, 600, 1262, 975],
+      "highlights": [[278, 846, 1258, 922]]
     },
     "settings-checklist": {
       "src": "settings-checklist.png",

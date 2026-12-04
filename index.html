@@ -783,6 +783,15 @@
       <a class="toc-item toc-h2" href="#b-coord-link">Your coordinator link</a>
       <a class="toc-item toc-h2" href="#b-desktop-app">Put Rostas on your desktop</a>
     </div>
+    <div class="toc-parent" id="parent-b-tour">
+      <a class="toc-parent-link" href="#b-tour">Getting Acquainted</a>
+      <button class="toc-toggle" data-target="children-b-tour" aria-label="Toggle"><span class="arrow">›</span></button>
+    </div>
+    <div class="toc-children" id="children-b-tour">
+      <a class="toc-item toc-h2" href="#b-tour-build">1. Build the sample roster</a>
+      <a class="toc-item toc-h2" href="#b-tour-screens">2. A quick look around</a>
+      <a class="toc-item toc-h2" href="#b-tour-remove">3. Remove the sample</a>
+    </div>
     <a class="toc-item toc-h1" href="#b-whats-next">What's Next</a>
     <div class="toc-parent" id="parent-getting-started">
       <a class="toc-parent-link" href="#getting-started">Build New Roster</a>
@@ -1019,9 +1028,11 @@
   <p>The everyday jobs, each linked to its steps. Use the search box for anything else.</p>
   <div class="howdoi">
     <div class="howdoi-group">
-      <div class="howdoi-label">Getting started <span class="howdoi-count">5</span></div>
+      <div class="howdoi-label">Getting started <span class="howdoi-count">7</span></div>
       <ul>
         <li><a href="#b-start-jobs" data-job>Start the automatic jobs (reminders and nightly jobs)</a></li>
+        <li><a href="#b-tour" data-job>Try Rostas with the sample Music roster</a></li>
+        <li><a href="#b-tour-remove" data-job>Remove the sample roster</a></li>
         <li><a href="#getting-started-import" data-job>Get my volunteer list into Rostas</a></li>
         <li><a href="#getting-started-decide" data-job>Decide who sets roles and whether to ask for availability</a></li>
         <li><a href="#getting-started-profiles" data-job>Set up every profile before the first build</a></li>
@@ -1320,7 +1331,7 @@
   <div class="part-banner" id="part-b">
     <span class="part-label">Part B</span>
     <span class="part-title">Setting Up Rostas</span>
-    <span class="part-sub">Setting up your copy · First-run setup wizard · Your coordinator link · What's next · Build New Roster</span>
+    <span class="part-sub">Setting up your copy · First-run setup wizard · Your coordinator link · Getting acquainted · What's next · Build New Roster</span>
   </div>
 
   <!-- 13 Nov 2026: the whole getting-started journey on one map. Drawn from
@@ -1499,7 +1510,7 @@
 
   <p>From here you have two options:</p>
   <ul>
-    <li><strong>Go to Build →</strong> — takes you straight to the Builds dashboard, ready to start your first roster cycle. This is the right choice if your volunteers are already imported.</li>
+    <li><strong>Go to Build →</strong> — takes you straight to the Builds dashboard, where the sample Music roster is waiting. Start here: <a href="#b-tour">Getting Acquainted</a> walks you through a first build with it before you bring in your own volunteers.</li>
     <li><strong>Explore Settings</strong> — opens the Settings view if you want to review or customise anything before you import volunteers or do your first build.</li>
   </ul>
 
@@ -1534,6 +1545,8 @@
     <span class="callout-icon">💡</span>
     <strong>Don't see the Start automatic jobs menu?</strong> Reload the spreadsheet and wait a few seconds for the menus to appear. If you clicked it before finishing the wizard, Rostas asks you to finish the wizard first, then come back. The same item is also in the <strong>Rostas</strong> menu: use it if you ever change your timezone in Settings, so the daily jobs move to the new clock.
   </div>
+
+  <p><strong>Next:</strong> bookmark your coordinator link and put Rostas on your desktop (below), then take the <a href="#b-tour">Getting Acquainted</a> tour with the sample Music roster.</p>
 
   <h3 class="sub-title" id="b-coord-link">Your coordinator link</h3>
   <p>When set-up finishes, Rostas emails you a <strong>coordinator link</strong> (to the Organisation email, or your own email if that's blank). This link is how you open Rostas from now on — <strong>bookmark it</strong> on every computer you use. It works like a password for the coordinator screens, so don't forward it to volunteers or post it anywhere.</p>
@@ -1580,9 +1593,152 @@
     <strong>Always open Rostas from the icon.</strong> It always opens in your Church profile, so it works even while your normal Chrome is signed in to other Google accounts, and it keeps working after a restart. If you ever click a Rostas link elsewhere and see "Sorry, unable to open the file", close that tab and use the icon instead.
   </div>
 
+  <!-- 5 Dec 2026: Getting acquainted. Guy's clean install run ("Columba Test")
+       built the sample Music roster end to end before importing anyone; new
+       coordinators should do the same. Behaviour checked in template-gas
+       Phase21_SampleRoster.js (sample, removeSampleRoster, Settings card). -->
+  <h2 class="section-title" id="b-tour">Getting Acquainted: your first build with the sample Music roster</h2>
+  <p>Before you bring in your own volunteers, take Rostas for a test drive. Your new copy comes with a sample <strong>Music</strong> roster: six roles (Worship Lead, Guitar, Bass, Drums, Keys and Vocals) and <strong>21 made-up volunteers</strong>, with dates starting the Sunday after you finished the wizard. Building it once shows you every screen with real-looking data, and nothing you do can reach a real person. Allow about 20 minutes.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">🎵</span>
+    <strong>The sample people never get real texts or emails.</strong> Their phone numbers (+64 20 0000 01…) and email addresses (…@example.com) are made up, and Rostas never sends to them. While test mode is on, their messages come to you instead: texts to your phone and emails to your inbox. That's how you see what a volunteer would get.
+  </div>
+
+  <p>The sample is set up to show off what Rostas can do:</p>
+  <ul>
+    <li><strong>A role link:</strong> Tom Baker leads worship from the guitar, so when he's on Worship Lead he's on Guitar the same day.</li>
+    <li><strong>A couple who serve together:</strong> Hannah and Mark Reid are rostered on the same Sundays, in different roles.</li>
+    <li><strong>Different frequencies:</strong> people serve anywhere from every week (Ruth Campbell on Keys) to once every 4 weeks. Grace Liu has no setting, so she gets the 4-week default.</li>
+    <li><strong>Vocals needs 1–2 people</strong>; every other role needs exactly one.</li>
+  </ul>
+
+  <h3 class="sub-title" id="b-tour-build">1. Build the sample roster</h3>
+  <p>On the wizard's <strong>Rostas is ready</strong> screen, click <strong>Go to Build →</strong>. You land on the <strong>Build Dashboard</strong>, with one roster on it: <strong>Music</strong>, showing <em>No roster built yet</em>. Click its <strong>Season Confirmed</strong> button (it says <em>Click to start building</em> underneath). This opens the roster cycle: six steps, shown as circles across the top. Here's what each step is for, and what to do with the sample:</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Step</th><th>What it's for</th><th>With the sample</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Confirm Dates</strong></td><td>Choose which Sundays this build covers.</td><td>Try the date controls (below), then click <strong>Continue to Roles →</strong>.</td></tr>
+        <tr><td><strong>2. Roles</strong></td><td>Check each role's headcount (Min and Max) and start time.</td><td>Nothing to change. Click <strong>Continue to Role Prefs →</strong>.</td></tr>
+        <tr><td><strong>3. Role Prefs</strong></td><td>Ask volunteers which roles suit them.</td><td>Every sample volunteer already has roles. Choose <strong>Skip this step</strong>.</td></tr>
+        <tr><td><strong>4. Availability</strong></td><td>Ask volunteers which dates they can't do.</td><td>Choose <strong>Build with everyone available</strong> → <strong>Build roster</strong>. This builds straight away.</td></tr>
+        <tr><td><strong>5. Build &amp; Check</strong></td><td>Rostas fills the roster, then you check it on the Board.</td><td>The Board opens by itself when the build is done (a minute or two).</td></tr>
+        <tr><td><strong>6. Notify</strong></td><td>Tell everyone their dates.</td><td>Optional with the sample. See <a href="#b-tour-send">Send notifications</a> below.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Role Prefs and Availability are the two steps you can skip. Their circles then say <strong>Skipped</strong>. With your real volunteers you'll usually use them, at least for the first build. The full details of every step are in <a href="#c-rebuild">Run a roster cycle</a>.</p>
+
+  <p><strong>The Build Dates card (Confirm Dates).</strong> The dates are in two bands. <strong>This Build</strong> (green) is the dates this build will roster; <strong>Next Build</strong> (gold) is the dates after that, which volunteers can already give their availability for. While you're here, try:</p>
+  <ul>
+    <li><strong>Click a date</strong> to remove it from the build (it turns pink). Click it again to put it back.</li>
+    <li><strong>Click a blue arrow</strong> to make the build longer or shorter. The arrows move the boundary between This Build and Next Build.</li>
+    <li><strong>Add Date</strong> adds a one-off date: pick it, give it a name (for example "Good Friday") and click <strong>+ Add Date</strong>.</li>
+  </ul>
+  <p>The sample builds on holidays too: tags such as <em>School Holiday</em> and <em>Long weekend</em> are there to remind you, and those dates stay in unless you remove them. See <a href="#c-season">Choosing which dates to build</a> for more.</p>
+
+  <figure>
+    <img src="tour-build-dates.png" alt="Build Dates for Music: the step circles with Confirm Dates and Roles completed, a box saying clicking a date removes it and clicking the blue arrow changes the dates in the build, then This Build with 8 dates from 6 Dec 2026 to 24 Jan 2027 (several tagged School Holiday or Long weekend), a date box with a name box and Add Date button, and Next Build with 8 more dates. The gold Continue to Roles button is top right." class="screenshot" width="1610" height="821" loading="lazy" decoding="async">
+    <figcaption>Confirm Dates for the sample roster: 8 Sundays in This Build, 8 in Next Build. The blue arrows sit at the end of This Build and the start of Next Build.</figcaption>
+  </figure>
+
+  <p><strong>The Roster Board (Build &amp; Check).</strong> When the build finishes, the Music Roster Board opens, marked <strong>NOT SENT YET</strong>. Dates run down the left (the <em>7/7</em> under each date means all 7 places are filled) and the roles run across the top. What to look for:</p>
+  <ul>
+    <li><strong>Colours:</strong> green is <strong>Filled</strong>, amber is <strong>Pending</strong> (the volunteer said Not sure) and red is <strong>Unfilled</strong> (nobody could be found). The sample usually fills completely, so it's all green.</li>
+    <li><strong>Role links:</strong> on Tom Baker's Sundays, his Worship Lead card has the gold <strong>dominant link</strong> icon and his Guitar card the grey <strong>shadow link</strong> icon. The dominant role decides the date; the shadow role follows it.</li>
+    <li><strong>Paired:</strong> Hannah and Mark Reid's cards have the <strong>Paired</strong> icon, and they're always on together.</li>
+    <li><strong>Click any card</strong> to swap or replace someone. Try it: it's only sample data. See <a href="#d-actions">Changing a card on the Board</a>.</li>
+  </ul>
+
+  <figure>
+    <img src="tour-board.png" alt="The Music Roster Board, NOT SENT YET, with the colour key, role link and Relates to keys, and the six step circles: Confirm Dates and Roles completed, Role Prefs and Availability skipped, Build and Check completed, Notify pending. Below, the bar with Back to wizard, Step 5 of 6, Fewer dates, Refill roster, Rebuild roster and Send notifications, then the grid from Sun 6 Dec 2026 to Sun 3 Jan 2027, all green. Tom Baker is on Worship Lead and Guitar on 6 and 27 Dec, with link icons; Hannah and Mark Reid have paired icons." class="screenshot" width="1616" height="897" loading="lazy" decoding="async">
+    <figcaption>The sample roster on the Board. Role Prefs and Availability show <strong>Skipped</strong>. Tom Baker's link icons and the Reids' paired icons are on the cards.</figcaption>
+  </figure>
+
+  <p>The bar above the Board has the buttons you'll use every time you check a roster:</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Fewer dates</strong></td><td>Removes dates from the end of the roster, if it was built further ahead than you want.</td></tr>
+        <tr><td><strong>Refill roster</strong></td><td>Fills only the empty (red) places. Everyone already placed stays put.</td></tr>
+        <tr><td><strong>Rebuild roster</strong></td><td>Starts the roster again from scratch. Your swaps and replacements are lost.</td></tr>
+        <tr><td><strong>Send notifications →</strong></td><td>Tells each volunteer their dates (below).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>More in <a href="#c-rebuild-check">Checking the roster on the Board</a> and <a href="#d-reading">Reading the Board</a>.</p>
+
+  <p id="b-tour-send"><strong>Send notifications (Notify).</strong> Click <strong>Send notifications →</strong> and Rostas shows a box with how many people will be told, and how, before anything goes. The orange warnings in it say a test mode is on. With the sample, that's what you want: click <strong>Send notifications</strong> in the box. Each sample volunteer on the roster gets one message (by email, since none of them has the Rostas app), and <strong>while Email test mode is on every one of those emails comes to you</strong>, about one for each of the 21. Any texts go to your phone. Open one or two to see what your volunteers will get, with their dates and the confirm and decline links.</p>
+
+  <div class="callout callout-warn">
+    <span class="callout-icon">⚠️</span>
+    <strong>Once it's sent, the sample keeps sending to you.</strong> After a roster is sent, Rostas sends reminders before each date: a reminder email a few days before, and a day-before text to anyone who hasn't confirmed. Sample people never confirm, so while test mode is on those emails and texts come to you, every week. Test texts use your SMS credits. When you've had a look, <a href="#b-tour-remove">remove the sample roster</a>, ideally the same day. If you'd rather not get any of these, stop at the Board and don't send.
+  </div>
+
+  <h3 class="sub-title" id="b-tour-screens">2. A quick look around</h3>
+  <p>With the sample in place, every screen has something on it. Open each one from the menu on the left.</p>
+
+  <p><strong>Build Dashboard</strong> (the Build menu). This is home: one row per roster, with its state button telling you where its roster cycle is up to (for example <strong>Season Confirmed</strong>, then <strong>Click to start building</strong>), and the <strong>⋯</strong> menu for pausing, re-dating or deleting it. Across the top: <strong>Add New Roster</strong> sets up another roster type, and the <strong>Before Rebuilding</strong> buttons, <strong>Add, delete &amp; edit Profiles</strong> and <strong>Check your Roster Insights page</strong>, are the two places to look before each build. See <a href="#c-dashboard">The Builds Dashboard</a>.</p>
+
+  <figure>
+    <img src="tour-build-dashboard.png" alt="Build Dashboard: the navy bar with Add New Roster, Before Rebuilding, Add, delete and edit Profiles, and Check your Roster Insights page. Below it an amber banner, Running low on SMS credits (19 left), Tap to top up. Then the Music row: Sunday, No roster built yet, and a Season Confirmed button with Click to start building under it, and the three-dot menu." class="screenshot" width="1562" height="391" loading="lazy" decoding="async">
+    <figcaption>The Build Dashboard on a new copy, before the first build.</figcaption>
+  </figure>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">💬</span>
+    <strong>"Running low on SMS credits (19 left)" on a brand-new copy?</strong> That's normal. You start with 20 free credits and the wizard's test text used one. Texts are only for replacement asks and reminders; rosters and most messages go by app or email. Top up when you're ready to go live (tap the banner, or see <a href="#f-credits">SMS Credits</a>).
+  </div>
+
+  <p><strong>Profiles.</strong> Everyone Rostas knows about: the 21 sample volunteers, with their roster, phone, email, whether they have the app, and how they get notifications. Click a name to open their profile and see their roles, how often they serve and who they serve with (try Tom Baker or Hannah Reid). From here you'll later bring your own people in with <strong>Import Volunteers</strong> or <strong>Add Volunteer</strong>. <strong>Message Replies</strong> shows replies to messages you've sent, and the <strong>All</strong>, <strong>Active</strong> and <strong>Inactive</strong> buttons filter the list (inactive volunteers stay on file but aren't rostered). <em>No volunteer database connected</em> with a <strong>Set up</strong> button is for churches that keep their people in Infoodle, Planning Center or a Google Sheet. See <a href="#e-list">The profiles list</a>.</p>
+
+  <figure>
+    <img src="tour-profiles.png" alt="Profiles: the Music roster button, then No roles set, Role: All, Import Volunteers, Add Volunteer and a search box. A row with Message Replies, 21 volunteers, 21 active, No volunteer database connected with a Set up button, and the All 21, Active 21 and Inactive 0 buttons. The list shows Tom Baker, Ella Brown, Ruth Campbell, Emma Clarke and Ryan Cooper, each on Music with a +6420000001 number and an example address." class="screenshot" width="1623" height="835" loading="lazy" decoding="async">
+    <figcaption>Profiles with the 21 sample volunteers. Their numbers and example addresses never receive anything.</figcaption>
+  </figure>
+
+  <p><strong>Insights.</strong> Headed <strong>Fill your next roster</strong>, this tells you whether you have enough people for each role before you build. Each role's card shows how many volunteers do it as a regular role (<strong>4 primary</strong>), how many people it needs each week (<strong>needs 1/wk</strong>), and each person's pill shows how often they serve now (<strong>3wk current</strong> means once every 3 weeks). Rostas makes a full forecast overnight. On a new copy it says <em>No forecast yet</em>: click <strong>Recompute now</strong> for one straight away (about 3–4 minutes; you can leave the page). See <a href="#part-d-insights">Insights</a>.</p>
+
+  <figure>
+    <img src="tour-insights.png" alt="Insights headed Fill your next roster, with a Search roles or names box. A note says No forecast yet for Music; Rostas makes one automatically overnight; recomputing now takes about 3 to 4 minutes, with a Recompute now button. The navy role bar lists Worship Lead, Guitar, Bass, Drums, Keys and Vocals. The Worship Lead card shows 4 primary and needs 1/wk, with Tom Baker plus Guitar 3wk current, Grace Liu 4wk current, Hannah Reid with Mark 2wk current and Josh Turner 4wk current. The Guitar card shows 6 primary and needs 1/wk." class="screenshot" width="1605" height="835" loading="lazy" decoding="async">
+    <figcaption>Insights for the sample roster, before its first forecast. "+ Guitar" and "with Mark" show Tom's role link and the Reids' pairing.</figcaption>
+  </figure>
+
+  <p><strong>Roster Board.</strong> The built roster, as you saw at Build &amp; Check. Open it any time to change a card, find all of one person's dates with the volunteer search, or <strong>Print / save as PDF</strong> for the noticeboard. See <a href="#part-d">Using the Board</a>.</p>
+
+  <p><strong>Settings.</strong> The pills across the top jump to each group of settings: <strong>Org</strong> (your organisation), <strong>Coords</strong> (coordinator contacts), <strong>SMS</strong>, <strong>App</strong>, <strong>Email</strong>, <strong>Timing</strong>, <strong>Advanced</strong>, <strong>Comms</strong> (a preview of every message Rostas sends) and <strong>Status</strong> (is everything working). At the top, the <strong>Finish setting up Rostas</strong> checklist shows what's left before you go live; on a new copy the open ones are usually the two test modes. Under it is the <strong>Sample roster</strong> card. At the bottom, a yellow strip says <em>SMS test mode is on</em> and <em>Email test mode is on</em>, each with a <strong>Turn off test mode</strong> button. Leave those on for now. See <a href="#f-settings">The Settings View</a> and <a href="#f-checklist">Setup Checklist</a>.</p>
+
+  <figure>
+    <img src="tour-settings-sample.png" alt="Settings: the pills Org, Coords, SMS, App, Email, Timing, Advanced, Comms and Status, and a Search settings box. The Finish setting up Rostas checklist with Check SMS settings, Turn off SMS test mode and Turn off email test mode still open and the rest ticked. Below it the Sample roster card: The Music roster and its 21 volunteers are made up, so you can try Rostas. They never get real texts or emails. Remove them before you go live. A Remove the sample roster button." class="screenshot" width="1626" height="775" loading="lazy" decoding="async">
+    <figcaption>Settings → Org on a new copy: the setup checklist, then the Sample roster card.</figcaption>
+  </figure>
+
+  <h3 class="sub-title" id="b-tour-remove">3. Remove the sample and bring in your people</h3>
+  <p>When you've finished looking around, take the sample away:</p>
+  <div class="step-box">
+    <div class="step-label">How to remove the sample roster</div>
+    <ol class="steps">
+      <li>Open <strong>Settings</strong>, on the <strong>Org</strong> pill.</li>
+      <li>In the <strong>Sample roster</strong> card, click <strong>Remove the sample roster</strong>.</li>
+      <li>Rostas asks <em>Remove the Music roster and all 21 sample volunteers? This can't be undone.</em> Click <strong>Remove</strong>. It can take a minute; then it says <em>The sample roster and its 21 sample volunteers have been removed.</em></li>
+    </ol>
+  </div>
+  <p>This deletes the Music roster with everything built on it (its roles, dates and Board) and all 21 sample volunteers, with their roles and availability. Nothing of your own is touched. The card is gone the next time you open Settings. If you have already put some of your own volunteers on the Music roster, Rostas won't remove it in one go, so your people don't lose their roster: delete the sample volunteers one at a time from Profiles instead.</p>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">💡</span>
+    <strong>Want a Music roster of your own?</strong> Remove the sample first, then set up your own with <a href="#c-new-roster">Add New Roster</a>. Starting fresh is cleaner than reusing the sample's roles and dates.
+  </div>
+
+  <p>Then bring in your real volunteers. On <strong>Profiles</strong>, click <strong>Import Volunteers</strong> to bring them in from a spreadsheet or your phone's contacts (see <a href="#e-import">Importing your volunteers from a spreadsheet</a>), or set up your first real roster with <strong>Add New Roster</strong>, which gets your volunteers in as part of it (see <a href="#getting-started">Build New Roster</a>). Keep SMS and email test mode on while you set up and try your first real build. <strong>Turn them both off just before you send your first real roster</strong>, with the <strong>Turn off test mode</strong> buttons in Settings (see <a href="#f-quick-controls">Test modes and on/off switches</a>).</p>
+
 
   <h2 class="section-title" id="b-whats-next">What's Next</h2>
-  <p>Rostas is set up. Next, set up your first roster: <a href="#getting-started">Build New Roster</a>, just below, walks you through it. The New Roster wizard gets your volunteers in and takes you through each one's profile, then the roster cycle builds it. Allow 20–30 minutes.</p>
+  <p>Rostas is set up. If you haven't yet, try a build with the sample roster first (<a href="#b-tour">Getting Acquainted</a>) and remove it. Next, set up your first roster: <a href="#getting-started">Build New Roster</a>, just below, walks you through it. The New Roster wizard gets your volunteers in and takes you through each one's profile, then the roster cycle builds it. Allow 20–30 minutes.</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">📋</span>
@@ -1591,6 +1747,7 @@
       <li>✓ Organisation name set</li>
       <li>✓ Coordinator contact details set</li>
       <li>✓ SMS test confirmed working</li>
+      <li>Sample Music roster tried and removed (<a href="#b-tour">Getting Acquainted</a>)</li>
       <li>First roster set up with New Roster: volunteers in, and each one's profile set up</li>
       <li>SMS and Email test modes turned off, just before you send your first real roster</li>
     </ul>
@@ -1659,7 +1816,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>The sample roster.</strong> A new copy of Rostas comes with a sample Music roster and made-up volunteers, so you can try the Board before your own roster is ready. They're never offered in the New Roster wizard. Remove the sample roster in Settings when you're done with it.
+    <strong>The sample roster.</strong> A new copy of Rostas comes with a sample Music roster and made-up volunteers, so you can try the Board before your own roster is ready. They're never offered in the New Roster wizard. Remove the sample roster in Settings when you're done with it (see <a href="#b-tour-remove">Remove the sample</a>).
   </div>
 
   <h3 class="sub-title" id="getting-started-build">2. Build, check and send</h3>

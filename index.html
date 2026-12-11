@@ -2370,7 +2370,7 @@
   <ul>
     <li><strong>The Board.</strong> A small clock appears on the card. Hover over it to see "One week early to fill a gap", with the person's usual frequency. The Board's key lists it as <strong>EARLY TURN</strong>. If you swap that card with someone else, it becomes an ordinary card again.</li>
     <li><strong>Send notifications.</strong> Before anything is sent, the confirm box says how many gaps were filled by asking people one week early.</li>
-    <li><strong>Insights.</strong> A role's bar shows an <strong>N early</strong> pill when a build fills gaps that way. Hover over it for details (see <a href="#d-overview">The role bar</a>).</li>
+    <li><strong>Insights.</strong> A role's card shows an <strong>N early</strong> pill when a build fills gaps that way, and its <strong>Add volunteer</strong> hint still counts those slots. Hover over the pill for details (see <a href="#d-overview">The role bar</a>).</li>
   </ul>
 
   <figure>
@@ -2755,7 +2755,7 @@
   <p>Under the heading, a navy <strong>role bar</strong> lists the roster's roles in order. It stays pinned to the top of the page as you scroll, so you can always see which roles need help and jump between them:</p>
   <ul>
     <li><strong>Red outline, with a warning sign:</strong> not enough volunteers to fill every must-fill (Min) slot.</li>
-    <li><strong>Green outline, with a tick:</strong> enough volunteers for every must-fill slot.</li>
+    <li><strong>Green outline, with a tick:</strong> enough volunteers for every must-fill slot. If some of those slots are only filled by asking someone one week early, hovering over the role says how many.</li>
     <li><strong>White:</strong> no forecast yet for this roster.</li>
   </ul>
   <p>Click a role in the bar to jump to its card. The first button in the bar is the roster you're looking at; click it to go back to the top of the page and choose a different roster.</p>
@@ -2778,6 +2778,7 @@
         <tr><td><strong>N spots to fill</strong></td><td>How many slots the role has across the build window.</td></tr>
         <tr><td><strong>Min OK / Min short by N slots</strong></td><td>Whether the forecast reaches the fewest people the role needs to actually function, across the whole window: green "OK", or red "short by N slots".</td></tr>
         <tr><td><strong>Max OK / Max short by N slots</strong></td><td>The same for the full complement you'd like (the role's Max).</td></tr>
+        <tr><td><strong>N early</strong> (with a clock)</td><td>How many of the role's slots the forecast fills only by asking someone one week earlier than usual (see <a href="#e-detail-early">Early turns</a>). The Min and Max pills already count them as filled, but the role is still short of people, so the card keeps its <strong>Add volunteer</strong> hint.</td></tr>
         <tr><td><strong>On a small team, reactivating someone or recruiting…</strong></td><td>Shows on a role with fewer than 8 active volunteers. With so few people, asking them to serve more often rarely closes the gap. Bringing back someone inactive, or adding a new volunteer, usually does.</td></tr>
       </tbody>
     </table>
@@ -2812,7 +2813,7 @@
         <tr><td><strong>Yellow "Nwk · fills N"</strong></td><td>Changing this volunteer's limit to every N weeks would fill that many extra slots. Click the tip to make that change straight away, without leaving Insights. The page reloads on the same roster, with the statuses marked as estimates until you recompute.</td></tr>
         <tr><td><strong>Yellow "Nwk + Name · fills N"</strong></td><td>The same tip for someone who serves with a buddy or household partner. Clicking it changes both people's limits together, so they keep serving on the same dates.</td></tr>
         <tr><td><strong>Yellow "Reactivating fills N spot(s)"</strong></td><td>Shown on an inactive volunteer (red row) — bringing them back would fill that many slots.</td></tr>
-        <tr><td><strong>Yellow "Add volunteer · fills about N slot(s)"</strong></td><td>Shown when the current list can't close the gap on its own — recruiting one new person to the role would probably fill about that many.</td></tr>
+        <tr><td><strong>Yellow "Add volunteer · fills about N slot(s)"</strong></td><td>Shown when the current list can't close the gap on its own — recruiting one new person to the role would probably fill about that many. Slots filled only by asking someone one week early count as part of the gap.</td></tr>
         <tr><td><em>No tip</em></td><td>Correct, not a gap — that volunteer genuinely can't take on more of this role right now.</td></tr>
       </tbody>
     </table>
@@ -2828,7 +2829,7 @@
   </figure>
 
   <h2 class="section-title" id="d-reorder">Reordering roles</h2>
-  <p>Some shortfalls aren't about headcount at all — they're about <strong>fill order</strong>. Rostas fills roles top-to-bottom in the order they're listed on <a href="#c-manage-roles">Adding and changing roles</a>: once a volunteer is placed in one role for a date, they're not considered for any role further down the list that same date. A role near the bottom can end up short simply because every volunteer who could have filled it was claimed by an earlier role first.</p>
+  <p>Some shortfalls aren't about headcount at all — they're about <strong>fill order</strong>. On each date, Rostas first fills every role up to its minimum, top to bottom in the order they're listed on <a href="#c-manage-roles">Adding and changing roles</a>, then goes round again topping roles up towards their maximum. Once a volunteer is placed in one role for a date, they're not considered for any other role that same date. A role near the bottom can end up short simply because every volunteer who could have filled it was claimed by an earlier role first.</p>
 
   <p>Where moving a short role earlier in that order would help, its card shows a distinct suggestion:</p>
 
@@ -3562,7 +3563,7 @@
   </div>
 
   <h3 class="sub-title" id="c-manage-roles-fillorder">Fill order — which role gets first pick</h3>
-  <p>Rostas fills roles <strong>top-to-bottom</strong> in the order they're listed here — locking each one in fully before moving to the next. If a volunteer is capable of more than one role on a roster, whichever role sits higher in this list gets first claim on them for that date.</p>
+  <p>Rostas fills roles <strong>top-to-bottom</strong> in the order they're listed here. On each date it first fills every role up to its minimum, then goes round again topping roles up towards their maximum, so a role lower down still gets its minimum before a role above it gets extra people. If a volunteer is capable of more than one role on a roster, whichever role sits higher in this list gets first claim on them for that date.</p>
 
   <p>Use the <strong>Fill Order</strong> control on any role — <strong>Move to top / Move up / Move down / Move to bottom</strong> — to change where it sits. This matters most for a role with a thin, shared bench: putting it higher gives it first pick of your multi-capable volunteers instead of leftovers.</p>
 

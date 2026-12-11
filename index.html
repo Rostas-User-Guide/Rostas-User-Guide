@@ -6,7 +6,7 @@
 <title>Rostas Coordinator Guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
+<script src="minisearch.min.js" defer></script>
 <link rel="icon" href="favicon.png">
 <style>
   :root {
@@ -620,6 +620,9 @@
 
   #search-empty { padding: 0.8rem 1rem; font-size: 12px; color: #55657a; text-align: center; }
 
+  .search-flash { animation: search-flash 2.6s ease-out; border-radius: 4px; }
+  @keyframes search-flash { 0%, 35% { background-color: #fdf3d9; box-shadow: 0 0 0 6px #fdf3d9; } 100% { background-color: transparent; box-shadow: 0 0 0 6px transparent; } }
+  ::highlight(search-hit) { background-color: #f5d77a; color: inherit; }
   #search-hint { font-size: 10px; color: #5a6a7e; text-align: center; padding: 0 1.2rem 0.4rem; letter-spacing: 0.03em; }
 
   #return-btn {
@@ -4816,6 +4819,192 @@
   <img id="lightbox-img" alt="">
 </div>
 
+<!-- Search phrases: extra words people might type for each section, keyed by heading id.
+     Searched by the guide's search box only; never shown. Edit freely (keep it valid JSON). -->
+<script type="application/json" id="search-phrases">
+{
+"a-intro": ["what does Rostas do","overview","why use Rostas","save time on rosters"],
+"how-do-i": ["common tasks","quick help","everyday jobs","where do I start"],
+"a-how-it-works": ["roster cycle explained","how it all fits together","six steps","what happens each round"],
+"a-key-concepts": ["main ideas","terms explained","basics"],
+"a-availability": ["ask people when they're free","availability email","dates volunteers can do","away dates"],
+"a-engine": ["how Rostas picks people","who gets rostered","fairness","matching volunteers to roles","preferences"],
+"a-board": ["see the roster","colours on the roster","roster at a glance","traffic light colours"],
+"a-sms": ["automatic cover","find a replacement automatically","someone pulls out","texts to find a sub"],
+"a-volunteers": ["avoid burnout","look after volunteers","not overloading people","volunteer wellbeing"],
+"a-who-does-what": ["my job as coordinator","what volunteers do","what is automatic","responsibilities"],
+"a-next-steps": ["where to start","which part to read","guide contents","new to Rostas"],
+"b-copy": ["install Rostas","first time setup","get started","set up my own copy","Google account setup"],
+"b-copy-make": ["make a copy","copy the spreadsheet","welcome page link","create my copy"],
+"b-copy-share": ["share with Rostas","get updates and fixes","editor access","let Rostas update my copy"],
+"b-copy-script": ["open apps script","extensions menu","script editor"],
+"b-copy-deploy": ["deploy","new deployment","web app settings","execute as me","anyone access"],
+"b-copy-warning": ["google says unverified","app not verified","unsafe warning","advanced go to Rostas","is it safe"],
+"b-copy-select-all": ["permissions screen","allow access","select all","what Rostas can access"],
+"b-copy-url": ["web app url","copy the link","deployment id","which link do I copy"],
+"b-copy-open": ["open Rostas first time","bookmark Rostas","paste the link"],
+"b-wizard": ["setup wizard","first setup steps","getting set up"],
+"b-licence": ["licence key","license key","RSTS key","activate","where is my key"],
+"b-step1": ["church name","organisation name","logo","time zone","country"],
+"b-step2": ["my contact details","coordinator phone","coordinator email"],
+"b-step3": ["test text","sms test","check texts work","test message to my phone"],
+"b-step4": ["setup finished","Rostas is ready","done with setup"],
+"b-start-jobs": ["reminders not sending","turn on automatic jobs","nightly jobs","triggers","start jobs"],
+"b-coord-link": ["coordinator link","how to open Rostas","lost my link","my login link"],
+"b-desktop-app": ["desktop shortcut","two Google accounts","open as app","install on computer"],
+"b-tour": ["try it out","sample roster","practice","test drive","demo music roster"],
+"b-tour-build": ["build the sample","first practice build","try a build"],
+"b-tour-screens": ["look around","tour of screens","what each screen does","menu"],
+"b-tour-remove": ["remove sample","delete demo roster","get rid of the music sample","start with my real people"],
+"b-whats-next": ["after setup","next steps","what now"],
+"getting-started": ["first roster","build new roster","set up properly","first roster looks wrong"],
+"getting-started-setup": ["set up a roster step by step","roster setup checklist","first roster setup"],
+"getting-started-build": ["build and send first roster","first build","check and send"],
+"e-import": ["upload a spreadsheet","import CSV","bring in people from Excel","add lots of volunteers","copy our list in"],
+"e-import-phone": ["import from phone contacts","vcard","contacts app","from my iPhone","from Android contacts"],
+"e-add": ["add a person","new volunteer","add one volunteer","someone new joined"],
+"e-list": ["list of volunteers","everyone in Rostas","profiles page","find a volunteer"],
+"e-bulk": ["select many people","tick several","do it for a group"],
+"e-bulk-add": ["add a group to a roster","put several people on a roster","bulk add"],
+"e-bulk-delete": ["delete many volunteers","remove people who left","bulk delete","clean up old volunteers"],
+"e-no-roles": ["volunteers with no roles","not being rostered","missing roles","left out of builds"],
+"e-message": ["message volunteers","send a group text","email everyone","announcement","contact a team"],
+"e-message-write": ["write a message","message length","characters","greeting"],
+"e-message-replies": ["yes no question","thumbs up","ask who can help","quick reply"],
+"e-message-poll": ["poll","find a date that works","vote on a time","best day for a meeting"],
+"e-message-check": ["check before sending","cost of the message","who it goes to"],
+"e-message-box": ["see replies","who answered","message replies","poll results"],
+"e-detail": ["volunteer profile","edit a volunteer","change someone's details"],
+"e-detail-contact": ["change phone number","change email","active toggle","always text","turn off SMS for someone"],
+"e-detail-new-link": ["new link","link was shared","lost phone","reset link","someone else has their link"],
+"e-detail-roles": ["set roles for a person","does this fills in","what someone does","change someone's role"],
+"e-detail-role-linking": ["two roles together","leader also plays guitar","link roles","roles that go together"],
+"e-detail-frequency": ["rostered too often","only once a month","how often someone is on","fewer turns for one person","stop overusing a volunteer"],
+"e-detail-early": ["asked a week early","early turn","strict","rostered sooner than usual"],
+"e-detail-on-call": ["on call only","only when needed","backup person","never rostered but can fill in"],
+"e-detail-relational": ["serve together","buddy","household","keep family together","never together","couple same Sunday"],
+"e-detail-availability": ["see someone's availability","their away dates","availability grid"],
+"e-detail-add-roster": ["add to another roster","joining music team","serves on two rosters"],
+"e-detail-remove-roster": ["take off a roster","stopped serving","remove from team","no longer on the roster"],
+"e-volunteer-facing": ["what volunteers see","volunteer view","volunteer emails","what my people get"],
+"e-volunteer-old-links": ["old link","roster has changed message","tapped an old email"],
+"e-volunteer-app": ["phone app","volunteer app","mobile app","progressive web app"],
+"e-volunteer-app-settings": ["app settings","app notifications","turn off app notifications"],
+"e-volunteer-app-install": ["install app","add to home screen","get the app","iPhone install","Android install"],
+"e-send-app-link": ["send app link","text them the app","invite to app"],
+"d-overview": ["insights","roles short of people","not enough volunteers","role shortfall","recruit"],
+"d-recompute": ["forecast out of date","recompute","insights not updated"],
+"d-role-detail": ["role short","minimum short","who could do this role","role card"],
+"d-reorder": ["order of roles","which role filled first","move a role up"],
+"c-dashboard": ["builds page","home screen","all my rosters","dashboard"],
+"c-dashboard-state": ["state button","where is my roster up to","continue the cycle","what does the button mean"],
+"c-dashboard-dates": ["date chips","colours of dates","dates strip"],
+"c-new-roster": ["new roster","add a roster","create a team roster","start a new rota","hospitality roster"],
+"c-new-step1": ["roster name","roster icon","name the roster"],
+"c-new-step2": ["roles for new roster","add roles","start from existing roster"],
+"c-new-past-roster": ["photo of old roster","use last year's roster","upload old roster","from Word or Excel"],
+"c-new-step3": ["season dates","which day of the week","start and end date","how often it runs"],
+"c-new-step4": ["add volunteers to new roster","who is on this roster","bring people in"],
+"c-new-step5": ["set up volunteers' roles","progress bar","volunteers not set up"],
+"c-new-step6": ["review new roster","confirm and create","summary"],
+"c-rebuild": ["next roster","start the next roster","run the cycle","new round of dates","rebuild"],
+"c-rebuild-nav": ["go back a step","circles at top","skip a step","wizard navigation"],
+"c-rebuild-step1": ["confirm dates","choose dates for this build","build dates"],
+"c-rebuild-step2": ["min and max","how many people per role","change role numbers","start time"],
+"c-rebuild-step3": ["role preferences","ask what roles people want","role prefs email"],
+"c-rebuild-step4": ["ask when people are free","availability poll","nudge","chase replies","send availability request"],
+"c-rebuild-step5": ["build the roster","build as is","ready to build"],
+"c-rebuild-check": ["check the roster","fill empty slots","refill","send roster","rebuild roster"],
+"c-rebuild-fewer": ["fewer dates","built too far ahead","cut back dates","too many weeks"],
+"c-rebuild-step6": ["notify volunteers","send notifications","roster sent","sending progress"],
+"c-menu": ["roster menu","three dots","change roster settings","pause or delete"],
+"c-menu-pause": ["stop a roster for summer","put roster on hold","turn off a roster for a while","holiday break","resume roster"],
+"c-season": ["choose dates","which dates are built","this build next build"],
+"c-season-remove": ["skip a date","no service that week","exclude a date","cancel a date"],
+"c-season-shift": ["move boundary","pull a date in","build one more week"],
+"c-season-add": ["add Christmas Eve","extra service","Good Friday","special event date","one-off date","Easter"],
+"c-manage-roles": ["add a role","rename role","change roles","retire a role","new role"],
+"c-manage-roles-pause": ["role not needed over summer","pause a role","no morning tea for a few weeks"],
+"c-manage-roles-pause-fill": ["fill a paused slot","need the role one week","paused card"],
+"c-manage-roles-fillorder": ["fill order","first pick","role priority"],
+"c-frequency": ["roster frequency","how often roster runs"],
+"c-frequency-cadence": ["fortnightly","monthly roster","first and third Sunday","every week or every other week"],
+"c-frequency-season-type": ["fixed term","perpetual","ongoing roster","end date"],
+"c-frequency-cap": ["max times per month","frequency cap","once every few weeks","used every week"],
+"c-reset": ["clear test data","reset roster","start over","wipe practice build"],
+"c-delete": ["delete roster","remove roster for good","get rid of a roster"],
+"d-reading": ["read the board","what colours mean","board columns"],
+"d-legend": ["colour key","legend","blue purple red green","frequency on board"],
+"d-print": ["print","pdf of roster","noticeboard","paper copy"],
+"d-actions": ["change a card","click a card","action bar"],
+"d-connected": ["connected cards","linked cards","same household highlight"],
+"d-decline": ["someone can't come Sunday","volunteer sick","pulled out last minute","need a sub","find cover","volunteer cancelled","can't make it"],
+"d-empty": ["leave slot empty","take someone off","remove without replacement"],
+"d-live": ["board updates","refresh","someone else changed the roster"],
+"d-swap": ["two people want to trade dates","swap Sunday with someone","switch volunteers","change places","exchange dates"],
+"d-replace": ["choose replacement","pick who covers","assign someone","put someone in an empty slot"],
+"d-replace-search": ["search for a name","find person to cover"],
+"d-cross-roster": ["someone from another team","borrow a volunteer","music person cover Sunday"],
+"d-two-roles": ["two roles same day","double up","cover two jobs"],
+"d-sms-chain": ["replacement chain","who gets asked to cover","texts asking for cover","chain order"],
+"d-search": ["one person's dates","when am I on","highlight a volunteer","find someone on the board"],
+"f-settings": ["settings","change settings","configuration"],
+"f-navigation": ["find a setting","settings chips","settings categories strip"],
+"f-layout": ["settings layout","left and right panel"],
+"f-editing": ["edit a setting","save setting","change a value"],
+"f-system-status": ["system status","is everything working","warnings","health check"],
+"f-status-fix": ["fix a warning","warning button"],
+"f-status-refresh": ["status not updated","refresh status"],
+"f-status-rhythm": ["charts","patterns","rhythm"],
+"f-categories": ["settings list","org settings","what each setting section is"],
+"f-app-content": ["news sheet in app","podcasts","sermons in app","Sunday messages"],
+"f-holidays": ["public holidays","school holidays","holiday dates"],
+"f-holidays-nz": ["anniversary day","regional holiday","New Zealand region","Canterbury","Auckland anniversary"],
+"f-holidays-au": ["Australian state","Australian holidays","NSW","Victoria"],
+"f-roster-coordinator": ["different coordinator","music director runs roster","second coordinator","someone else manages a roster"],
+"f-sms-templates": ["text wording","sms settings","turn off texts"],
+"f-reminder-mode": ["day before reminder","who gets reminders","reminder texts"],
+"f-wording": ["change message wording","edit text template","customise messages"],
+"f-placeholders": ["placeholders","square brackets","name in message"],
+"f-credits": ["buy text credits","out of credits","how much do texts cost","top up SMS","free credits"],
+"f-quick-controls": ["test mode","on off switches","send all texts to me","email test mode","turn off emails"],
+"f-advanced": ["advanced settings","quiet hours","locked settings"],
+"f-checklist": ["setup checklist","what is left to set up"],
+"f-troubleshooting": ["something is wrong","problems","not working","help"],
+"f-no-sms": ["didn't get a text","volunteer missed the message","text not received","SMS not arriving","why no text"],
+"f-no-sms-anyone": ["no texts going out","all texts stopped","texts not working at all"],
+"f-text-reply": ["replied to the text","texted back","reply ignored"],
+"f-message-closed": ["poll link not working","reply link closed","replies have closed"],
+"f-no-email": ["didn't get email","roster email missing","spam folder","junk"],
+"f-link-broken": ["link not working","roster has changed message","someone already stepped in"],
+"f-wrong-date": ["rostered when away","put on a date I can't do","availability ignored"],
+"f-all-red": ["everything red","roster empty after build","nobody placed"],
+"f-unfilled": ["gaps after build","empty slots","red slots","not enough people"],
+"f-replacement-stuck": ["in chain for ages","chain not moving","nobody covering"],
+"f-not-asked": ["why wasn't someone asked","volunteer not asked to cover","skipped in chain"],
+"f-unable-to-open": ["unable to open the file","Google error","can't open Rostas","two accounts"],
+"f-contact": ["contact support","get help","tech support"],
+"appendix-glossary": ["glossary","what does this word mean","definitions"],
+"appendix-connectors-intro": ["connect church database","sync volunteers","connectors"],
+"appendix-volunteer-database": ["volunteer database","choose database","where my volunteers come from"],
+"appendix-switching": ["switch database","change connector"],
+"appendix-sync-status": ["sync status","sync now","last synced"],
+"appendix-infoodle": ["infoodle","Infoodle sync"],
+"appendix-infoodle-details": ["client id","client secret","infoodle address"],
+"appendix-infoodle-setup": ["connect infoodle","set up infoodle"],
+"appendix-infoodle-groups": ["infoodle groups","which people sync","roster group"],
+"appendix-planning-center": ["planning center","PCO"],
+"appendix-pco-setup": ["connect planning center","sign in to planning center"],
+"appendix-pco-groups": ["planning center groups","who syncs from PCO"],
+"appendix-pco-reconnect": ["reconnect planning center","disconnect PCO","connection expired"],
+"appendix-google-sheet": ["google sheet sync","keep our spreadsheet","sync a spreadsheet"],
+"appendix-sheet-layout": ["sheet columns","spreadsheet layout","headings row"],
+"appendix-sheet-setup": ["connect google sheet","share the sheet"],
+"appendix-sheet-sync": ["what syncs from the sheet","new rows","changed rows"],
+"appendix-more-connectors": ["Elvanto","other databases","future connectors"]
+}
+</script>
+
 <script>
   // Click any screenshot to open the full-size original (crops point at it via data-full)
   (function() {
@@ -4900,143 +5089,457 @@
   window.addEventListener('scroll', setActive, {passive: true});
   setActive();
 
-  // Search
+  // Search: MiniSearch (minisearch.min.js, hosted next to this page).
+  // The index is built in the browser the first time the search box gets
+  // focus, or when the page goes idle, so page load does no search work and
+  // the index always matches the page (including in-page editor changes).
+  // Each section is split into paragraph-sized chunks, picture alt text
+  // included, so a match jumps to the paragraph or figure itself.
+  // Extra search phrases for each section live in the JSON block
+  // #search-phrases near the end of the page, keyed by heading id.
   (function() {
-    var sections = [];
-    var mainEl = document.getElementById('main-inner');
-    var headings = Array.from(mainEl.querySelectorAll('h2[id], h3[id]'));
-
-    headings.forEach(function(h, idx) {
-      var textNodes = [];
-      var sibling = h.nextSibling;
-      var nextH = headings[idx + 1];
-      while (sibling && sibling !== nextH) {
-        if (sibling.nodeType === 3) {
-          textNodes.push(sibling.textContent);
-        } else if (sibling.nodeType === 1 && !sibling.matches('h2,h3')) {
-          textNodes.push(sibling.textContent || sibling.innerText || '');
-        }
-        sibling = sibling.nextSibling;
-      }
-      var body = textNodes.join(' ').replace(/\s+/g, ' ').trim();
-
-      var partLabel = '';
-      var prev = h;
-      while (prev) {
-        prev = prev.previousElementSibling;
-        if (prev && prev.classList && prev.classList.contains('part-banner')) {
-          partLabel = (prev.querySelector('.part-title') || {}).textContent || '';
-          break;
-        }
-      }
-
-      sections.push({ id: h.id, title: h.textContent.trim(), part: partLabel, body: body.slice(0, 400), fullBody: body });
-    });
-
-    // The "How do I…?" jobs are searchable too, so "swap" or "can't make it"
-    // offers the job and jumps straight to its steps.
-    Array.prototype.forEach.call(document.querySelectorAll('a[data-job]'), function(a) {
-      var id = a.getAttribute('href').slice(1);
-      var target = document.getElementById(id);
-      var goesTo = 'Steps: ' + (target ? target.textContent.trim() : '');
-      sections.push({ id: id, title: a.textContent.trim(), part: 'How do I…?', body: goesTo, fullBody: goesTo });
-    });
-
-    var fuse = new Fuse(sections, {
-      keys: [{ name: 'title', weight: 0.55 }, { name: 'body', weight: 0.35 }, { name: 'part', weight: 0.10 }],
-      threshold: 0.38, includeScore: true, includeMatches: true, minMatchCharLength: 2, ignoreLocation: true
-    });
-
     var input     = document.getElementById('search-input');
     var clearBtn  = document.getElementById('search-clear');
     var resultsEl = document.getElementById('search-results');
     var hintEl    = document.getElementById('search-hint');
+    var mainEl    = document.getElementById('main-inner');
     var activeIdx = -1;
     var currentResults = [];
+    var engine = null;
+    var building = null;
 
-    function escHtml(t) { return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-    function escRe(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+    // Off until approved: set to the logging endpoint to record searches
+    // that find nothing (query text only; no cookie, user or IP is kept).
+    var MISS_LOG_URL = '';
 
-    // Highlight only the words actually typed (whole query, else each word of 2+ letters).
-    function highlightSnippet(text, query) {
-      var q = (query || '').trim();
-      var terms = q.split(/\s+/).filter(function(w) { return w.length >= 2; });
-      var lower = text.toLowerCase();
-      var firstIdx = lower.indexOf(q.toLowerCase());
-      if (firstIdx < 0) {
-        terms.forEach(function(w) {
-          var i = lower.indexOf(w.toLowerCase());
-          if (i > -1 && (firstIdx < 0 || i < firstIdx)) firstIdx = i;
-        });
+    input.setAttribute('role', 'combobox');
+    input.setAttribute('aria-controls', 'search-results');
+    input.setAttribute('aria-autocomplete', 'list');
+    input.setAttribute('aria-expanded', 'false');
+
+    // ── Words ──────────────────────────────────────────────────────────
+    var STOP = {};
+    ('a an the and or but of to in on at by for from with into onto about as is are was were be been being ' +
+     'do does did done doing i im me my mine we our us you your yours it its this that these those there their they them ' +
+     'how what when where why which who whom can could would should will shall may might must ' +
+     'if so not no t s d ll re ve m get gets got just some any all one also only then than too very ' +
+     'please want need help have has had am up out').split(' ').forEach(function(w) { STOP[w] = 1; });
+
+    // NZ spelling is the house style; US spellings are folded into it.
+    var SPELL = {
+      organization: 'organisation', organizations: 'organisations', organize: 'organise', organized: 'organised',
+      color: 'colour', colors: 'colours', center: 'centre', centers: 'centres', canceled: 'cancelled', canceling: 'cancelling',
+      cancellation: 'cancel', license: 'licence', licenses: 'licences', personalize: 'personalise', personalized: 'personalised',
+      favorite: 'favourite', favorites: 'favourites', recognize: 'recognise', customize: 'customise', customized: 'customised',
+      program: 'programme', catalog: 'catalogue', gray: 'grey', judgment: 'judgement', enrollment: 'enrolment', enroll: 'enrol',
+      apologize: 'apologise', prioritize: 'prioritise', prioritized: 'prioritised', synchronize: 'synchronise', sync: 'sync',
+      email: 'email', 'e-mail': 'email', rota: 'roster', rotas: 'rosters', cellphone: 'mobile', cell: 'mobile'
+    };
+
+    // A light stemmer, so roster / rosters / rostered / rostering match.
+    function stem(w) {
+      if (w.length <= 3 || /\d/.test(w)) return w;
+      if (w === 'news' || w === 'status' || w === 'always' || w === 'sms' || w === 'pls') return w;
+      if (/ies$/.test(w) && w.length > 4) w = w.slice(0, -3) + 'y';
+      else if (/ied$/.test(w) && w.length > 4) w = w.slice(0, -3) + 'y';
+      else if (/(xes|shes|ches|sses|zes)$/.test(w)) w = w.slice(0, -2);
+      else if (/[^su]s$/.test(w)) w = w.slice(0, -1);
+      if (/ing$/.test(w) && w.length > 5 && /[aeiouy]/.test(w.slice(0, -3))) {
+        w = w.slice(0, -3);
+        if (/([^aeiouls])\1$/.test(w)) w = w.slice(0, -1);
+      } else if (/ed$/.test(w) && w.length > 4 && /[aeiouy]/.test(w.slice(0, -2)) && !/eed$/.test(w)) {
+        w = w.slice(0, -2);
+        if (/([^aeiouls])\1$/.test(w)) w = w.slice(0, -1);
       }
-      if (firstIdx < 0) return escHtml(text.slice(0, 100)) + (text.length > 100 ? '…' : '');
-      var start = Math.max(0, firstIdx - 18);
-      var end = Math.min(text.length, firstIdx + 100);
-      var body = escHtml(text.slice(start, end));
-      var pattern = [q].concat(terms).filter(Boolean).sort(function(x, y) { return y.length - x.length; }).map(function(t) { return escRe(escHtml(t)); }).join('|');
-      body = body.replace(new RegExp('(' + pattern + ')', 'gi'), '<mark>$1</mark>');
-      return (start > 0 ? '…' : '') + body + (end < text.length ? '…' : '');
+      if (/e$/.test(w) && w.length > 4) w = w.slice(0, -1);
+      return w;
+    }
+
+    function normWord(w) {
+      w = w.toLowerCase().replace(/[’']/g, '');
+      if (SPELL[w]) w = SPELL[w];
+      return w;
+    }
+
+    function processTerm(term) {
+      var w = normWord(term);
+      if (!w || STOP[w]) return null;
+      return stem(w);
+    }
+
+    var WORD_RE = /[\p{L}\p{N}][\p{L}\p{N}'’]*/gu;
+    function tokenize(text) { return (text || '').match(WORD_RE) || []; }
+
+    // ── Synonyms ───────────────────────────────────────────────────────
+    // Each group: any word finds the others (at a lower weight than the
+    // words actually typed). One-way entries use "word>other other".
+    var SYN_GROUPS = [
+      'swap switch trade exchange', 'swap replace',
+      'decline unavailable cancel away sub cover replacement', 'sub substitute cover replacement',
+      'text sms message', 'phone mobile', 'delete remove', 'skip exclude remove',
+      'volunteer person people member', 'roster schedule', 'coordinator admin leader',
+      'credit balance topup', 'pause hold break suspend', 'import upload spreadsheet csv excel',
+      'print paper pdf', 'link url', 'app notification push', 'reminder remind', 'wording template',
+      'holiday vacation', 'frequency often', 'together pair couple spouse husband wife family',
+      'available availability free', 'role job position ministry team', 'install download',
+      'warning unsafe unverified', 'red unfilled empty', 'stuck chain'
+    ];
+    var SYN_ONEWAY = [
+      'sick>replacement sub decline unavailable', 'ill>replacement sub decline unavailable', 'unwell>replacement sub decline',
+      'sunday>date service', 'service>date', 'week>date', 'cost>price credit', 'price>credit cost',
+      'easter>date extra', 'christmas>date extra', 'login>link sign', 'password>link',
+      'everyone>volunteer group', 'everybody>volunteer group', 'all>volunteer'
+    ];
+    // Phrases rewritten before searching (typed text, lower-cased).
+    var PHRASES = [
+      [/\b(can'?t|cannot|can not|couldn'?t|unable to)\s+(make|come|do|go|attend|be there)/, 'decline unavailable sub'],
+      [/\bpull(ed|s|ing)?\s+out\b/, 'decline sub'],
+      [/\bdrop(ped|s|ping)?\s+out\b/, 'decline sub'],
+      [/\b(not|never|didn'?t|did not|hasn'?t|haven'?t)\s+(get|got|receive|received|getting)\b/, 'never got'],
+      [/\bfill(ing)?\s+in\b/, 'cover sub'],
+      [/\btop\s*up\b/, 'credit buy'],
+      [/\bon hold\b/, 'pause'],
+      [/\bsign(ed)?\s+(in|up)\b/, 'link'],
+      [/\bsuits everyone\b/, 'poll'],
+      [/\bhow much\b/, 'cost price']
+    ];
+
+    var SYN = {};
+    function addSyn(from, to) {
+      var f = processTerm(from), t = processTerm(to);
+      if (!f || !t || f === t) return;
+      (SYN[f] = SYN[f] || {})[t] = 1;
+    }
+    SYN_GROUPS.forEach(function(g) {
+      var ws = g.split(' ');
+      ws.forEach(function(a) { ws.forEach(function(b) { addSyn(a, b); }); });
+    });
+    SYN_ONEWAY.forEach(function(rule) {
+      var p = rule.split('>');
+      p[1].split(' ').forEach(function(b) { addSyn(p[0], b); });
+    });
+
+    // Returns { text, extra } where extra maps processed synonym terms to true.
+    function expandQuery(q) {
+      var lower = q.toLowerCase().replace(/’/g, "'");
+      var typed = {};
+      tokenize(lower).forEach(function(w) { var t = processTerm(w); if (t) typed[t] = 1; });
+      var extraWords = [];
+      PHRASES.forEach(function(p) { if (p[0].test(lower)) extraWords = extraWords.concat(p[1].split(' ')); });
+      Object.keys(typed).forEach(function(t) { if (SYN[t]) extraWords = extraWords.concat(Object.keys(SYN[t])); });
+      var extra = {};
+      extraWords.forEach(function(w) { var t = processTerm(w) || w; if (!typed[t]) extra[t] = 1; });
+      return { text: Object.keys(typed).concat(Object.keys(extra)).join(' '), typed: typed, extra: extra };
+    }
+
+    // ── Index ──────────────────────────────────────────────────────────
+    var CHUNK_SEL = 'p,li,tr,dt,dd,figcaption,blockquote,pre,h4,h5,.callout,.tl-card,.step-label';
+    var ALL_SEL = '.part-banner,h2[id],h3[id],img[alt],' + CHUNK_SEL;
+
+    function cleanText(t) { return (t || '').replace(/\s+/g, ' ').trim(); }
+
+    // Like textContent, but table cells, list items and other blocks are
+    // kept apart, so "Push" in one cell and "has" in the next stay two words.
+    var SPACED = { TD: 1, TH: 1, TR: 1, LI: 1, P: 1, DIV: 1, BR: 1, DT: 1, DD: 1, UL: 1, OL: 1, TABLE: 1, FIGCAPTION: 1, H4: 1, H5: 1 };
+    function blockText(el) {
+      var out = [];
+      (function walk(n) {
+        for (var c = n.firstChild; c; c = c.nextSibling) {
+          if (c.nodeType === 3) out.push(c.nodeValue);
+          else if (c.nodeType === 1) {
+            if (SPACED[c.tagName]) { out.push(' '); walk(c); out.push(' '); } else walk(c);
+          }
+        }
+      })(el);
+      return cleanText(out.join(''));
+    }
+
+    function loadPhrases() {
+      var el = document.getElementById('search-phrases');
+      if (!el) return {};
+      try { return JSON.parse(el.textContent); } catch (e) { return {}; }
+    }
+
+    // Collects the chunks (a few ms), then indexes them in small batches so
+    // the page never stalls. Returns a promise of the engine.
+    function buildEngine() {
+      if (building) return building;
+      if (typeof MiniSearch === 'undefined') return null;
+      var phrases = loadPhrases();
+      var docs = [];
+      var part = '';
+      var sec = null;
+
+      function add(doc) { doc.id = docs.length; docs.push(doc); }
+
+      Array.prototype.forEach.call(mainEl.querySelectorAll(ALL_SEL), function(el) {
+        if (el.classList.contains('part-banner')) {
+          part = cleanText((el.querySelector('.part-title') || el).textContent);
+          return;
+        }
+        if (el.closest('.part-banner') || el.closest('.howdoi')) return;
+        var tag = el.tagName;
+        if ((tag === 'H2' || tag === 'H3') && el.id) {
+          var title = cleanText(el.textContent);
+          sec = { id: el.id, title: title, part: part, el: el };
+          add({ kind: 'head', sec: sec, el: el, title: title, part: part, body: '',
+                kw: (phrases[el.id] || []).join(' · ') });
+          return;
+        }
+        if (!sec) return;
+        if (tag === 'IMG') {
+          var alt = cleanText(el.getAttribute('alt'));
+          if (alt.length < 3) return;
+          add({ kind: 'img', sec: sec, el: el.closest('figure') || el, title: '', part: sec.part,
+                body: alt, kw: '', label: 'Picture: ' });
+          return;
+        }
+        // Skip text already covered by an enclosing chunk.
+        var up = el.parentElement && el.parentElement.closest(CHUNK_SEL);
+        if (up && mainEl.contains(up)) return;
+        var text = blockText(el);
+        if (text.length < 2) return;
+        add({ kind: 'text', sec: sec, el: el, title: '', part: sec.part, body: text, kw: '' });
+      });
+
+      // The "How do I…?" jobs: searchable by their own wording, and they
+      // jump straight to the steps.
+      Array.prototype.forEach.call(document.querySelectorAll('a[data-job]'), function(a) {
+        var id = a.getAttribute('href').slice(1);
+        var target = document.getElementById(id);
+        if (!target) return;
+        var t = cleanText(a.textContent);
+        add({ kind: 'job', sec: { id: id, title: cleanText(target.textContent), part: 'How do I…?', el: target },
+              el: target, title: t, part: 'How do I…?', body: '', kw: '' });
+      });
+
+      var ms = new MiniSearch({
+        fields: ['title', 'body', 'part', 'kw'],
+        tokenize: function(text) { return tokenize(text); },
+        processTerm: processTerm,
+        searchOptions: {
+          boost: { title: 3, kw: 1.6, body: 1, part: 0.4 },
+          prefix: function(term) { return term.length >= 3; },
+          fuzzy: function(term) { return term.length >= 5 ? 0.2 : false; },
+          weights: { fuzzy: 0.35, prefix: 0.6 }
+        }
+      });
+      building = ms.addAllAsync(docs.map(function(d) { return { id: d.id, title: d.title, body: d.body, part: d.part, kw: d.kw }; }), { chunkSize: 120 })
+        .then(function() {
+          engine = { ms: ms, docs: docs };
+          var q = input.value.trim();
+          if (q.length >= 2 && document.activeElement === input) renderResults(q);
+          return engine;
+        });
+      return building;
+    }
+
+    // Groups chunk hits by section; a section's score is its best chunk
+    // plus a little for every further chunk that matches.
+    // Returns null while the index is still being built.
+    function searchGuide(q) {
+      var eng = engine;
+      if (!eng) { buildEngine(); return null; }
+      var ex = expandQuery(q);
+      if (!ex.text) return [];
+      var hits = eng.ms.search(ex.text, {
+        boostTerm: function(term) { return ex.extra[term] ? 0.45 : 1; }
+      });
+      var groups = {}, list = [];
+      hits.forEach(function(h) {
+        var d = eng.docs[h.id];
+        var key = d.sec.id;
+        var g = groups[key];
+        if (!g) { g = groups[key] = { sec: d.sec, best: d, hit: h, textHit: null, score: 0, n: 0 }; list.push(g); }
+        g.score += h.score * Math.pow(0.3, g.n);
+        g.n++;
+        if (!g.textHit && (d.kind === 'text' || d.kind === 'img')) g.textHit = { doc: d, hit: h };
+      });
+      list.sort(function(a, b) { return b.score - a.score; });
+      return list.map(function(g) {
+        var terms = {};
+        (g.hit.terms || []).concat(g.textHit ? g.textHit.hit.terms : []).forEach(function(t) { terms[t] = 1; });
+        var jumpDoc = (g.best.kind === 'text' || g.best.kind === 'img') ? g.best : null;
+        var snipDoc = g.textHit ? g.textHit.doc : null;
+        return {
+          id: g.sec.id,
+          title: g.best.kind === 'job' ? g.best.title : g.sec.title,
+          part: g.best.kind === 'job' ? 'How do I…?' : g.sec.part,
+          target: jumpDoc ? jumpDoc.el : g.sec.el,
+          snippetDoc: snipDoc,
+          terms: terms,
+          score: g.score
+        };
+      });
+    }
+
+    // ── Rendering ──────────────────────────────────────────────────────
+    function escHtml(t) { return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+    function termMatches(word, terms) {
+      var t = processTerm(word);
+      if (!t) return false;
+      if (terms[t]) return true;
+      for (var k in terms) { if (k.length >= 3 && t.indexOf(k) === 0) return true; }
+      return false;
+    }
+
+    function wordRanges(text, terms) {
+      var out = [], m;
+      WORD_RE.lastIndex = 0;
+      while ((m = WORD_RE.exec(text))) {
+        if (termMatches(m[0], terms)) out.push([m.index, m.index + m[0].length]);
+      }
+      return out;
+    }
+
+    function snippetHtml(r) {
+      var d = r.snippetDoc;
+      var text = d ? d.body : (r.target && r.target.nextElementSibling ? cleanText(r.target.nextElementSibling.textContent) : '');
+      var label = d && d.label ? d.label : '';
+      var ranges = wordRanges(text, r.terms);
+      var start = 0;
+      if (ranges.length) start = Math.max(0, ranges[0][0] - 30);
+      if (start > 0) { var sp = text.indexOf(' ', start); if (sp > -1 && sp < ranges[0][0]) start = sp + 1; }
+      var end = Math.min(text.length, start + 130);
+      var html = '', pos = start;
+      ranges.forEach(function(rg) {
+        if (rg[0] < start || rg[1] > end) return;
+        html += escHtml(text.slice(pos, rg[0])) + '<mark>' + escHtml(text.slice(rg[0], rg[1])) + '</mark>';
+        pos = rg[1];
+      });
+      html += escHtml(text.slice(pos, end));
+      return escHtml(label) + (start > 0 ? '…' : '') + html + (end < text.length ? '…' : '');
+    }
+
+    function setExpanded(open) {
+      resultsEl.classList.toggle('open', open);
+      input.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open) input.removeAttribute('aria-activedescendant');
+    }
+
+    var missTimer = null;
+    function logMiss(query) {
+      clearTimeout(missTimer);
+      if (!MISS_LOG_URL || !navigator.sendBeacon) return;
+      missTimer = setTimeout(function() {
+        if (input.value.trim() !== query) return;
+        navigator.sendBeacon(MISS_LOG_URL, new Blob([query.slice(0, 100)], { type: 'text/plain' }));
+      }, 2000);
     }
 
     function renderResults(query) {
       resultsEl.innerHTML = '';
       activeIdx = -1;
+      input.removeAttribute('aria-activedescendant');
       if (!query || query.length < 2) {
-        resultsEl.classList.remove('open');
+        setExpanded(false);
         clearBtn.style.display = 'none';
         hintEl.style.display = 'block';
         currentResults = [];
         return;
       }
       clearBtn.style.display = 'block';
-      currentResults = fuse.search(query).slice(0, 8);
-      if (currentResults.length === 0) {
-        resultsEl.innerHTML = '<div id="search-empty">No results for <strong>' + query.replace(/</g,'&lt;') + '</strong></div>';
-        resultsEl.classList.add('open');
+      var found = searchGuide(query);
+      if (found === null) {
+        currentResults = [];
+        resultsEl.innerHTML = '<div id="search-empty" role="status">Searching…</div>';
+        setExpanded(true);
         hintEl.style.display = 'none';
         return;
       }
-      currentResults.forEach(function(result, i) {
-        var sec = result.item;
-        var snippet = highlightSnippet(sec.fullBody, query);
+      currentResults = found.slice(0, 8);
+      if (currentResults.length === 0) {
+        resultsEl.innerHTML = '<div id="search-empty" role="status">No results for <strong>' + escHtml(query) + '</strong></div>';
+        setExpanded(true);
+        hintEl.style.display = 'none';
+        logMiss(query);
+        return;
+      }
+      clearTimeout(missTimer);
+      currentResults.forEach(function(r, i) {
         var div = document.createElement('div');
         div.className = 'sr-item';
+        div.id = 'sr-opt-' + i;
         div.setAttribute('role', 'option');
+        div.setAttribute('aria-selected', 'false');
         div.setAttribute('data-idx', i);
-        div.innerHTML = (sec.part ? '<div class="sr-section">' + sec.part + '</div>' : '') +
-          '<div class="sr-title">' + sec.title.replace(/</g,'&lt;') + '</div>' +
-          '<div class="sr-snippet">' + snippet + '</div>';
+        div.innerHTML = (r.part ? '<div class="sr-section">' + escHtml(r.part) + '</div>' : '') +
+          '<div class="sr-title">' + escHtml(r.title) + '</div>' +
+          '<div class="sr-snippet">' + snippetHtml(r) + '</div>';
         div.addEventListener('mousedown', function(e) { e.preventDefault(); jumpTo(i); });
         resultsEl.appendChild(div);
       });
-      resultsEl.classList.add('open');
+      setExpanded(true);
       hintEl.style.display = 'none';
     }
 
-    function jumpTo(idx) {
-      var result = currentResults[idx];
-      if (!result) return;
-      var target = document.getElementById(result.item.id);
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        target.style.transition = 'color 0.2s';
-        target.style.color = 'var(--gold)';
-        setTimeout(function() { target.style.color = ''; }, 1200);
+    // Briefly mark the matched words (CSS Custom Highlight API, which does
+    // not touch the page's HTML) and flash the paragraph or figure.
+    var flashTimer = null;
+    function flash(el, terms) {
+      clearTimeout(flashTimer);
+      document.querySelectorAll('.search-flash').forEach(function(x) { x.classList.remove('search-flash'); });
+      el.classList.add('search-flash');
+      if (window.CSS && CSS.highlights && window.Highlight) {
+        var ranges = [];
+        var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        var node;
+        while ((node = walker.nextNode())) {
+          wordRanges(node.nodeValue, terms).forEach(function(rg) {
+            var range = document.createRange();
+            range.setStart(node, rg[0]); range.setEnd(node, rg[1]);
+            ranges.push(range);
+          });
+        }
+        CSS.highlights.set('search-hit', new Highlight(...ranges));
       }
+      flashTimer = setTimeout(function() {
+        el.classList.remove('search-flash');
+        if (window.CSS && CSS.highlights) CSS.highlights.delete('search-hit');
+      }, 2600);
+    }
+
+    function jumpTo(idx) {
+      var r = currentResults[idx];
+      if (!r) return;
+      var target = r.target;
+      if (target) {
+        // Content inside a closed <details> would not be visible.
+        var det = target.closest && target.closest('details');
+        if (det && !det.open) det.open = true;
+        target.scrollIntoView({ behavior: 'smooth', block: target === r.target && /^H[23]$/.test(target.tagName) ? 'start' : 'center' });
+        flash(target, r.terms);
+      }
+      // A shareable link to the section (no extra jump).
+      if (history.replaceState) history.replaceState(null, '', '#' + r.id);
       closeResults();
     }
 
     function closeResults() {
-      resultsEl.classList.remove('open');
+      setExpanded(false);
       hintEl.style.display = 'block';
       activeIdx = -1;
     }
 
     function setActiveItem(idx) {
       var items = resultsEl.querySelectorAll('.sr-item');
-      items.forEach(function(el) { el.classList.remove('sr-active'); });
+      if (!items.length) return;
+      items.forEach(function(el) { el.classList.remove('sr-active'); el.setAttribute('aria-selected', 'false'); });
       activeIdx = ((idx % items.length) + items.length) % items.length;
-      if (items[activeIdx]) { items[activeIdx].classList.add('sr-active'); items[activeIdx].scrollIntoView({ block: 'nearest' }); }
+      var cur = items[activeIdx];
+      cur.classList.add('sr-active');
+      cur.setAttribute('aria-selected', 'true');
+      input.setAttribute('aria-activedescendant', cur.id);
+      cur.scrollIntoView({ block: 'nearest' });
+    }
+
+    // Build the index on first focus, or once the page is idle.
+    input.addEventListener('focus', buildEngine);
+    if ('requestIdleCallback' in window) {
+      window.addEventListener('load', function() { requestIdleCallback(buildEngine, { timeout: 4000 }); });
+    } else {
+      window.addEventListener('load', function() { setTimeout(buildEngine, 1500); });
     }
 
     input.addEventListener('input', function() { renderResults(input.value.trim()); });
@@ -5051,8 +5554,11 @@
     clearBtn.addEventListener('click', function() { input.value = ''; closeResults(); clearBtn.style.display = 'none'; input.focus(); });
     document.addEventListener('mousedown', function(e) { if (!document.getElementById('search-wrap').contains(e.target)) closeResults(); });
     document.addEventListener('keydown', function(e) {
-      if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') { e.preventDefault(); input.focus(); input.select(); }
+      if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA' && !document.activeElement.isContentEditable) { e.preventDefault(); input.focus(); input.select(); }
     });
+
+    // For the guide's search test page.
+    window.RostasGuideSearch = { search: searchGuide, ready: buildEngine, expand: expandQuery };
   })();
 
   function openEditor() {

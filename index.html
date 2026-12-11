@@ -822,6 +822,7 @@
       <a class="toc-item toc-h2" href="#e-detail-roles">Roles</a>
       <a class="toc-item toc-h2" href="#e-detail-role-linking">Linking roles</a>
       <a class="toc-item toc-h2" href="#e-detail-frequency">Frequency</a>
+      <a class="toc-item toc-h2" href="#e-detail-early">Early turns &amp; Strict</a>
       <a class="toc-item toc-h2" href="#e-detail-on-call">On call only</a>
       <a class="toc-item toc-h2" href="#e-detail-relational">Relational rostering</a>
       <a class="toc-item toc-h2" href="#e-detail-availability">Next roster availability</a>
@@ -1040,7 +1041,7 @@
       </ul>
     </div>
     <div class="howdoi-group">
-      <div class="howdoi-label">Volunteers <span class="howdoi-count">15</span></div>
+      <div class="howdoi-label">Volunteers <span class="howdoi-count">16</span></div>
       <ul>
         <li><a href="#e-add" data-job>Add one new volunteer</a></li>
         <li><a href="#e-import" data-job>Import a list of volunteers</a></li>
@@ -1053,6 +1054,7 @@
         <li><a href="#e-message-poll" data-job>Find a date that suits everyone (poll)</a></li>
         <li><a href="#e-message-box" data-job>See who has replied to a message</a></li>
         <li><a href="#e-detail-frequency" data-job>Change how often someone serves</a></li>
+        <li><a href="#e-detail-early" data-job>Stop someone being asked a week early</a></li>
         <li><a href="#e-detail-relational" data-job>Make two people serve together (or never together)</a></li>
         <li><a href="#e-detail-on-call" data-job>Keep someone off builds but on call</a></li>
         <li><a href="#e-send-app-link" data-job>Send a volunteer their app link</a></li>
@@ -2211,7 +2213,7 @@
   <p>Click any volunteer in the list to open their profile. This is where you manage everything about that person — their contact details, which rosters they serve in, the roles they do, how often they serve, who they serve alongside, and their availability. The left panel holds their contact details and a tab pill per roster type; the right panel holds the settings for whichever roster tab is selected, so each roster a volunteer serves in has its own independent setup.</p>
 
   <figure>
-    <img src="vol-detail-overview.png" alt="Fiona Walsh's profile on the Sunday roster: her photo, contact details and switches on the left, including Cover requests; on the right her Roles, Frequency set to once every 2 weeks with the On call only box underneath, Relational Rostering, and Next Roster Availability" class="screenshot" width="1184" height="811" loading="lazy" decoding="async">
+    <img src="vol-detail-overview.png" alt="Hugo Cross's profile on the Sunday roster: his photo, contact details and switches on the left; on the right his Roles, Frequency set to once every 6 weeks with the Strict and On call only boxes underneath, Relational Rostering with Connect Family on and Gus Cross linked, and Next Roster Availability" class="screenshot" width="1202" height="645" loading="lazy" decoding="async">
     <figcaption>A volunteer's profile. Their photo appears once they add one in the Rostas app (or you upload one from the Profiles list's ⋯ menu); until then you'll see their initials.</figcaption>
   </figure>
 
@@ -2336,7 +2338,7 @@
   <p>The Frequency control — labelled <strong>ONCE EVERY</strong> — caps how often this volunteer is rostered in this roster, so nobody is over-used even when they're always available. Tap a pill: once every <strong>1wk</strong>, <strong>2wk</strong>, and so on up to <strong>12wk</strong>. If none is set, Rostas uses once every 4 weeks.</p>
 
   <figure>
-    <img src="profile-roster-frequency.png" alt="Frequency ONCE EVERY control showing 1wk, 2wk, 3wk, 4wk, 5wk, 6wk, 8wk and 12wk pills, with 2wk selected" class="screenshot" width="458" height="224" loading="lazy" decoding="async">
+    <img src="crops/profile-frequency.png" data-full="vol-detail-overview.png" alt="The Frequency ONCE EVERY card with 1wk, 2wk, 3wk, 4wk, 5wk, 6wk, 8wk and 12wk pills, 6wk selected, and the Strict: never relax set frequency and On call only boxes underneath" class="screenshot crop" width="323" height="218" loading="lazy" decoding="async">
     <figcaption>The Frequency control. "1wk" means they can be rostered every week; "4wk" means at most once every four weeks, and so on.</figcaption>
   </figure>
 
@@ -2345,12 +2347,48 @@
     <strong>The cap counts distinct dates, not roles.</strong> A volunteer rostered to two roles on the same day counts as one date — so serving twice in one Sunday doesn't use up two of their allocation.
   </div>
 
+  <h3 class="sub-title" id="e-detail-early">Early turns — and the Strict tick</h3>
+  <p>Sometimes, after a build has used everyone who is due, a role on a date is still below its minimum. Rather than leave that gap, Rostas may ask someone <strong>one week earlier than usual</strong>. For example, someone on once every 4 weeks is put on after 3 weeks. This is called an <strong>early turn</strong>.</p>
+  <p>Early turns are kept rare and fair:</p>
+  <ul>
+    <li><strong>Only people on once every 4 weeks or more.</strong> People on every week, every 2 weeks or every 3 weeks are never asked early.</li>
+    <li><strong>One week early, once per build.</strong> Nobody is asked two weeks early, or early twice in the same build.</li>
+    <li><strong>Only to reach the minimum.</strong> An early turn never tops a role up towards its maximum.</li>
+    <li><strong>Households and buddies go early together or not at all.</strong> If either person is on every 2 or 3 weeks, or has Strict ticked, neither is asked. The exception is when the partner is already on that date anyway.</li>
+    <li><strong>Turns are shared out.</strong> When several people could go early, Rostas asks the person with the fewest early turns in the last 6 months first, then whoever is closest to due.</li>
+  </ul>
+  <p>The volunteer's message is the same as for any other date. Their usual frequency doesn't change, and their next turns simply follow on from the early one.</p>
+
+  <p><strong>The Strict tick.</strong> Under the <strong>ONCE EVERY</strong> pills on each profile is a box labelled <strong>Strict: never relax set frequency</strong>. Tick it for anyone who must never serve more often than their setting, so they're never asked early. For people on every week, every 2 or every 3 weeks the box shows ticked and greyed out, because they're never asked early anyway.</p>
+
+  <figure>
+    <img src="crops/profile-strict.png" data-full="vol-detail-overview.png" alt="The Frequency card on Hugo Cross's Sunday tab, set to once every 6 weeks, with the Strict: never relax set frequency box under the pills circled" class="screenshot crop" width="323" height="218" loading="lazy" decoding="async">
+    <figcaption>The Strict box, under the frequency pills. Hugo is on every 6 weeks, so the box can be ticked.</figcaption>
+  </figure>
+
+  <p><strong>Where you'll see early turns:</strong></p>
+  <ul>
+    <li><strong>The Board.</strong> A small clock appears on the card. Hover over it to see "One week early to fill a gap", with the person's usual frequency. The Board's key lists it as <strong>EARLY TURN</strong>. If you swap that card with someone else, it becomes an ordinary card again.</li>
+    <li><strong>Send notifications.</strong> Before anything is sent, the confirm box says how many gaps were filled by asking people one week early.</li>
+    <li><strong>Insights.</strong> A role's bar shows an <strong>N early</strong> pill when a build fills gaps that way. Hover over it for details (see <a href="#d-overview">The role bar</a>).</li>
+  </ul>
+
+  <figure>
+    <img src="board-early-turn-clock.png" alt="Part of the Roster Board: on Sunday 25 April, Jonah Parata's Barista Coffee card has a small clock in its corner, and the Prayer Ministry slot next to it is still empty" class="screenshot crop" width="451" height="227" loading="lazy" decoding="async">
+    <figcaption>Jonah Parata is on Barista one week early to fill a gap. The clock marks it.</figcaption>
+  </figure>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">💡</span>
+    <strong>Seeing lots of clocks on one role?</strong> That role is short of people. Early turns are a stopgap, not a fix: recruiting one or two more people for that role is the real answer. Early turns are on for every roster. To turn them off for one roster, contact Rostas support.
+  </div>
+
   <h3 class="sub-title" id="e-detail-on-call">On call only — people you put on yourself</h3>
   <p>Some people should never be rostered by a build but are happy to step in when you ask them, such as a coordinator who covers last-minute gaps. Tick <strong>On call only</strong> under the Frequency pills on their roster tab. It's set per roster, so someone can be on call for Sunday and rostered as normal on another roster.</p>
 
   <figure>
-    <img src="crops/profile-on-call.png" data-full="profile-on-call.png" alt="The Frequency card on Fiona Walsh's Sunday tab, with the box ticked under the frequency pills: On call only: never rostered automatically" class="screenshot crop" width="315" height="181" loading="lazy" decoding="async">
-    <figcaption>On call only, ticked on the Sunday tab.</figcaption>
+    <img src="crops/profile-on-call.png" data-full="vol-detail-overview.png" alt="The Frequency card on Hugo Cross's Sunday tab, with the On call only: never rostered automatically box under the frequency pills circled" class="screenshot crop" width="323" height="218" loading="lazy" decoding="async">
+    <figcaption>The On call only box, under the frequency pills on the Sunday tab.</figcaption>
   </figure>
 
   <p>While it's ticked:</p>
@@ -3615,6 +3653,8 @@
     <span class="callout-icon">💡</span>
     <strong>The cap counts distinct dates</strong>, not individual roles. A volunteer in two roles on the same date counts as one date — so serving twice on one Sunday doesn't use two of their allocation.
   </div>
+
+  <p>When a role would otherwise be left below its minimum, a build may ask someone on once every 4 weeks or more to come one week early. See <a href="#e-detail-early">Early turns — and the Strict tick</a>.</p>
 
   <!-- ══ REBUILD WIZARD ══ -->
   <!-- ══ RESETTING ROSTER DATA ══ -->

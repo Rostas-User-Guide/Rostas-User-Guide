@@ -435,9 +435,19 @@
       "highlights": [[234, 520, 559, 572]]
     },
     "profile-on-call": {
-      "src": "profile-on-call.png",
-      "box": [650, 325, 1070, 566],
-      "highlights": [[668, 518, 1012, 552]]
+      "src": "vol-detail-overview.png",
+      "box": [362, 312, 792, 602],
+      "highlights": [[392, 549, 727, 574]]
+    },
+    "profile-frequency": {
+      "src": "vol-detail-overview.png",
+      "box": [362, 312, 792, 602],
+      "highlights": []
+    },
+    "profile-strict": {
+      "src": "vol-detail-overview.png",
+      "box": [362, 312, 792, 602],
+      "highlights": [[392, 517, 672, 544]]
     },
     "wizard-build-reach": {
       "src": "wizard-build-reach.png",

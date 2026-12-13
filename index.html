@@ -837,6 +837,7 @@
       <button class="toc-toggle" data-target="children-e-volunteer-facing" aria-label="Toggle"><span class="arrow">›</span></button>
     </div>
     <div class="toc-children" id="children-e-volunteer-facing">
+      <a class="toc-item toc-h2" href="#e-volunteer-found">When a volunteer has found their own replacement</a>
       <a class="toc-item toc-h2" href="#e-volunteer-old-links">When an old link no longer applies</a>
     </div>
     <div class="toc-parent" id="parent-e-volunteer-app">
@@ -917,6 +918,7 @@
     <div class="toc-children" id="children-d-actions">
       <a class="toc-item toc-h2" href="#d-connected">Seeing connected cards</a>
       <a class="toc-item toc-h2" href="#d-decline">Finding a sub</a>
+      <a class="toc-item toc-h2" href="#d-found-replacement">When a volunteer finds their own replacement</a>
       <a class="toc-item toc-h2" href="#d-empty">Emptying a slot</a>
       <a class="toc-item toc-h2" href="#d-live">When the roster changes</a>
     </div>
@@ -1229,7 +1231,7 @@
   </div>
 
   <h3 class="sub-title" id="a-sms">The Automated SMS Replacement Chain</h3>
-  <p>When a rostered volunteer can't make it, they tap <strong>Can't make it</strong> in their roster email, their reminder, or the app. Rostas immediately starts working through the backup list — no coordinator involvement needed.</p>
+  <p>When a rostered volunteer can't make it, they tap <strong>Can't make it</strong> in their roster email, their reminder, or the app. Rostas immediately starts working through the backup list — no coordinator involvement needed. If they've already arranged for someone on their team to cover, they can tap <strong>I've found a replacement</strong> instead and Rostas books that person in (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>).</p>
 
   <figure>
     <img src="Rostas_Intelligent_Roster_Assistant-3.jpg" alt="When Life Happens the System Adapts — Can't make it page" class="screenshot" width="1800" height="1012" loading="lazy" decoding="async">
@@ -2553,6 +2555,39 @@
     <strong>All volunteer pages are mobile-optimised.</strong> Most volunteers will open them on their phone directly from an email or SMS, whether or not they've installed the app.
   </div>
 
+  <h3 class="sub-title" id="e-volunteer-found">When a volunteer has found their own replacement</h3>
+  <p>Often a volunteer who can't make it has already asked someone on their team, and that person has said yes. Instead of having Rostas ask around, the volunteer can tell Rostas who's covering, and that person is booked in straight away. It works in the app and on the page a "Can't make it" link opens.</p>
+  <ol class="steps">
+    <li>The volunteer taps <strong>Can't make it</strong>. Rostas asks if they're sure and offers three choices: <strong>Yes, please find a replacement</strong>, <strong>Actually, I can make it!</strong> and <strong>I've found a replacement</strong>.
+      <figure>
+        <img src="decline-page-three-options.png" alt="Can't make it? page asking Hana if she's sure she can't make Morning Tea After Church on Sunday, 4 October 2026, with three buttons: Yes, please find a replacement; Actually, I can make it!; and I've found a replacement" class="screenshot-mid screenshot-app" width="768" height="999" loading="lazy" decoding="async">
+        <figcaption>The "Are you sure?" step, with the new third choice at the bottom.</figcaption>
+      </figure>
+    </li>
+    <li>They tap <strong>I've found a replacement</strong> and choose the person from the <strong>Who's covering</strong> list.</li>
+    <li>They tick <strong>I've checked with them and they've said yes</strong>. <strong>Book them in</strong> stays greyed out until a name is chosen and the box is ticked.
+      <figure>
+        <img src="decline-page-found-form.png" alt="Who's covering for you? page: Ivy Irwin chosen in the Who's covering list, a note that only people who do this role and are free that day are listed, the box I've checked with them and they've said yes ticked, and a green Book them in button above Back" class="screenshot-mid screenshot-app" width="768" height="1438" loading="lazy" decoding="async">
+        <figcaption>Choosing who's covering. Only people who do the role and are free that day are in the list.</figcaption>
+      </figure>
+    </li>
+    <li>They tap <strong>Book them in</strong>. The person covering is rostered straight away and gets the usual "you're on" message (an app notification, or a text and email). The volunteer sees <strong>All sorted, thank you!</strong>
+      <figure>
+        <img src="decline-page-found-done.png" alt="All sorted, thank you! Thanks Hana. Ivy Irwin is now rostered for Morning Tea After Church on Sunday, 4 October 2026, and we've let them know." class="screenshot-mid screenshot-app" width="768" height="650" loading="lazy" decoding="async">
+        <figcaption>Done: the person covering is on the roster and has been told.</figcaption>
+      </figure>
+    </li>
+  </ol>
+
+  <p><strong>Who's in the list.</strong> People who do that role and are free that day. Rostas uses the same rules as the <a href="#d-sms-chain">replacement chain</a>, with two differences, because the volunteer has already spoken to the person: someone who was asked to cover in the last 7 days is still listed, and so is someone who has turned off <a href="#e-volunteer-app-settings">Requests to cover for others</a>. People marked <a href="#e-detail-on-call">On call only</a> aren't listed. Nor is anyone already rostered that day, marked unavailable, or who has said they can't make that day.</p>
+  <p><strong>If there's nobody to choose.</strong> In the app the volunteer is told there's nobody else Rostas can book, and asked to tap <strong>Back</strong>, then <strong>Yes, please find a replacement</strong>, so Rostas asks around for them. On the web page the <strong>I've found a replacement</strong> button doesn't appear at all.</p>
+  <p><strong>If the person can't be booked any more</strong>, for example because they've been rostered or marked themselves away since the list opened, nothing is changed. The volunteer is asked to choose someone else or let Rostas find a replacement.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">ℹ️</span>
+    <strong>The person covering isn't asked first.</strong> Rostas takes the volunteer's word (the tick). If there's been a mix-up, the "you're on" message has its own <strong>Can't make it</strong>, which starts the normal replacement chain. To see what you'll see on the Board, go to <a href="#d-found-replacement">When a volunteer finds their own replacement</a>.
+  </div>
+
   <h3 class="sub-title" id="e-volunteer-old-links">When an old link no longer applies</h3>
   <p>Volunteers sometimes tap a link in an older email or text after things have moved on: you've replaced them on the Board, or they've already said they can't make it. Rostas checks every answer against the roster as it is now, so an old link can never undo a change you've made or put back someone who has been replaced. Instead of changing anything, the volunteer sees a plain explanation:</p>
 
@@ -2588,7 +2623,7 @@
       </thead>
       <tbody>
         <tr><td><strong>Home</strong></td><td>A greeting; their latest notification shown as a message bubble with a one-tap <strong>Respond</strong> when it's a replacement request awaiting their answer (a message from you that asks for a reply shows <strong>Yes</strong> and <strong>No</strong> buttons, and a poll opens to be filled in; see <a href="#e-message">Messaging volunteers</a>); their next assignments under <strong>My Roster</strong>, each with a one-tap <strong>Can't make it</strong>; and a <strong>Future availability</strong> strip of upcoming weeks to scroll through.</td></tr>
-        <tr><td><strong>Your Roster</strong></td><td>Upcoming assignments. A pending assignment shows an amber <strong>Confirm</strong> pill (tap for a Yes/No sheet); any assignment can be released with the red <strong>Can't make it</strong> pill.</td></tr>
+        <tr><td><strong>Your Roster</strong></td><td>Upcoming assignments. A pending assignment shows an amber <strong>Confirm</strong> pill (tap for a Yes/No sheet); any assignment can be released with the red <strong>Can't make it</strong> pill. The sheet that opens also offers <strong>I've found a replacement</strong> (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>).</td></tr>
         <tr><td><strong>Your availability</strong></td><td>The same date-picker as the emailed availability form. Volunteers serving on more than one roster type see a pill per roster and set each independently.</td></tr>
         <tr><td><strong>News</strong> (Menu)</td><td>This week's church news sheet, with the date it's for. The <em>In this Update</em> links at the top jump down the sheet; outside links open in the phone's browser.</td></tr>
         <tr><td><strong>Podcasts</strong> (Menu)</td><td><em>Sunday messages</em>: your latest recorded sermons, newest first, each with its title, speaker, date, approximate file size and a <strong>Play</strong> button. One plays at a time, with play and pause on the lock screen; leaving the Podcasts screen stops it. Nothing downloads until Play is tapped, and each file is large, so Wi-Fi is best.</td></tr>
@@ -3848,6 +3883,15 @@
     <li>Rostas then starts the <a href="#d-sms-chain">replacement chain</a> to find someone to cover, and the card turns blue (Subs Chain). If the chain runs out of people to ask, the card turns purple (Subs exhausted). If the roster is paused, the card waits for you instead.</li>
   </ul>
 
+  <h3 class="sub-title" id="d-found-replacement">When a volunteer finds their own replacement</h3>
+  <p>A volunteer who can't make it can tap <strong>I've found a replacement</strong> and name someone who has agreed to cover (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>). That person is booked straight away, as if they'd said Yes to a replacement request, and gets the usual "you're on" message. No replacement chain runs and you don't get an email. You can see what happened here:</p>
+  <ul>
+    <li><strong>On the Board</strong> the card shows the person covering, in green. Click it and the action bar says who arranged it, for example <em>Found by Sarah, 13 Dec (was Sarah)</em>: Sarah couldn't come and arranged the cover on 13 December.</li>
+    <li><strong>In Message Logs</strong> (see <a href="#f-status-rhythm">Understanding your roster's rhythm</a>) the "you're on" message to the person covering is listed like any other.</li>
+    <li><strong>In the spreadsheet</strong>, if you ever look there, the Replacements tab shows the original volunteer as Declined with the note "found a replacement", and the Audit_Log tab records the booking.</li>
+  </ul>
+  <p>If it isn't what you wanted, change the card as usual: <strong>Replace</strong>, <strong>Find sub</strong> or <strong>Empty</strong>. If the person covering finds they can't make it after all, they tap <strong>Can't make it</strong> in their message and the normal replacement chain starts.</p>
+
   <h3 class="sub-title" id="d-empty">Emptying a slot</h3>
   <p>Sometimes you want someone off a card but don't want Rostas to start texting people to cover it, and you don't know yet who should do it instead. For example, the service format is changing that week, or you'll sort it out in person on Sunday. <strong>Empty</strong> takes the person off and leaves the slot Unfilled, ready for you to fill later.</p>
   <ol class="steps">
@@ -4005,8 +4049,8 @@
   </figure>
 
   <figure>
-    <img src="comms-confirm-decline-prompt.png" alt="Web page shown after tapping I Can't Make It, with two options" class="screenshot-mid" width="702" height="737" loading="lazy" decoding="async">
-    <figcaption>The page a volunteer reaches after tapping "Can't make it" — two clear options. If they changed their mind they can reinstate themselves on the spot.</figcaption>
+    <img src="decline-page-three-options.png" alt="Can't make it? page with three buttons: Yes, please find a replacement; Actually, I can make it!; and I've found a replacement" class="screenshot-mid screenshot-app" width="768" height="999" loading="lazy" decoding="async">
+    <figcaption>The page a volunteer reaches after tapping "Can't make it". <strong>Yes, please find a replacement</strong> starts the chain. If they've changed their mind they can stay on with <strong>Actually, I can make it!</strong>, and if they've already arranged cover they can name the person with <strong>I've found a replacement</strong> (see <a href="#d-found-replacement">When a volunteer finds their own replacement</a>).</figcaption>
   </figure>
 
   <div class="callout callout-info">
@@ -4887,6 +4931,7 @@
 "e-detail-add-roster": ["add to another roster","joining music team","serves on two rosters"],
 "e-detail-remove-roster": ["take off a roster","stopped serving","remove from team","no longer on the roster"],
 "e-volunteer-facing": ["what volunteers see","volunteer view","volunteer emails","what my people get"],
+"e-volunteer-found": ["found a replacement","found my own replacement","friend is covering","arranged cover","who's covering","book them in","swap with a friend"],
 "e-volunteer-old-links": ["old link","roster has changed message","tapped an old email"],
 "e-volunteer-app": ["phone app","volunteer app","mobile app","progressive web app"],
 "e-volunteer-app-settings": ["app settings","app notifications","turn off app notifications"],
@@ -4938,6 +4983,7 @@
 "d-print": ["print","pdf of roster","noticeboard","paper copy"],
 "d-actions": ["change a card","click a card","action bar"],
 "d-connected": ["connected cards","linked cards","same household highlight"],
+"d-found-replacement": ["found by","volunteer found their own sub","found a replacement","arranged their own cover","original decliner"],
 "d-decline": ["someone can't come Sunday","volunteer sick","pulled out last minute","need a sub","find cover","volunteer cancelled","can't make it"],
 "d-empty": ["leave slot empty","take someone off","remove without replacement"],
 "d-live": ["board updates","refresh","someone else changed the roster"],

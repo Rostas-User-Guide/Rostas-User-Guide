@@ -26,7 +26,7 @@ const cheerio = require('cheerio');
 const {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell,
   ImageRun, Footer, AlignmentType, LevelFormat, ExternalHyperlink,
-  TableOfContents, HeadingLevel, BorderStyle, WidthType, ShadingType,
+  TableOfContents, HeadingLevel, BorderStyle, WidthType, ShadingType, VerticalAlign,
   PageNumber, PageBreak, UnderlineType, Tab,
   TabStopType, LeaderType,
   Bookmark, InternalHyperlink,
@@ -57,8 +57,13 @@ const C = {
   tipBg:    'E8F5E9', tipBar:   '4CAF50',
   stepBg:   'F3F0FF', stepBar:  '7C4DFF',
   footer:   '999999', link:     '0563C1',
+  tblHead:  '1B3A5C', tblLine: 'D5DCE4', tblAlt:  'F7F9FB',
   tocH1:    '1B3A5C', tocH2:    '444455',
   tocDot:   'AAAAAA',
+  cards: {   // status cards: [bar, background]
+    green:  ['2D7A4F', 'E8F5EE'], amber: ['D97706', 'FEF3C7'], red: ['C0392B', 'FDECEA'],
+    blue:   ['4A7CD4', 'E8F0FB'], purple: ['7B5CC4', 'EFE9FB'],
+  },
 };
 
 // docx-js ImageRun.transformation takes pixels (96dpi). 1 inch = 1440 DXA = 96px.
@@ -170,6 +175,16 @@ async function loadImage(src, localMap) {
   } catch { return null; }
 }
 
+// Coloured labels in table cells (<span style="background:#…;color:#…">)
+function badgeStyle(css) {
+  const bg = /background:\s*#([0-9a-f]{6})/i.exec(css || '');
+  if (!bg) return {};
+  const fg = /(?:^|;)\s*color:\s*#([0-9a-f]{6}|[0-9a-f]{3})\b/i.exec(css);
+  const st = { shading: { fill: bg[1], type: ShadingType.CLEAR } };
+  if (fg) st.color = fg[1].length === 3 ? fg[1].replace(/./g, '$&$&') : fg[1];
+  return st;
+}
+
 // ─── Inline text runs ─────────────────────────────────────────────────────────
 function inlineRuns($, node, style = {}) {
   const runs = [];
@@ -196,17 +211,17 @@ function inlineRuns($, node, style = {}) {
         const href = $(n).attr('href') || '';
         if (href.startsWith('http')) {
           runs.push(new ExternalHyperlink({ link: href,
-            children: [new TextRun({ text: $(n).text(), style: 'Hyperlink' })] }));
+            children: [new TextRun({ text: $(n).text(), style: 'Hyperlink', size: s.size })] }));
         } else if (href.startsWith('#') && href.length > 1 && $('[id="' + href.slice(1) + '"]').is('h2,h3')) {
           // In-guide link to a heading: jump to its bookmark in Word too
           runs.push(new InternalHyperlink({ anchor: bookmarkName(href.slice(1)),
-            children: [new TextRun({ text: $(n).text(), style: 'Hyperlink' })] }));
+            children: [new TextRun({ text: $(n).text(), style: 'Hyperlink', size: s.size })] }));
         } else ch.forEach(c => walk(c, s));
         break;
       }
       case 'span':
         if ($(n).hasClass('callout-icon')) break;
-        ch.forEach(c => walk(c, s)); break;
+        ch.forEach(c => walk(c, { ...s, ...badgeStyle($(n).attr('style')) })); break;
       default: ch.forEach(c => walk(c, s));
     }
   }
@@ -239,6 +254,79 @@ function calloutBox(paras, barCol, bgCol) {
         children: paras,
       }),
     ]})],
+  });
+}
+
+// Column widths from the text in them: a wordier column gets more room, and
+// none is narrower than its longest word.
+function tableColWidths($, rows, cols) {
+  const want = Array(cols).fill(0), least = Array(cols).fill(900);
+  for (const row of rows) for (const cell of row) {
+    if (cell.span > 1) continue;
+    const txt = $(cell.el).text().trim().replace(/\s+/g, ' ');
+    const word = Math.max(0, ...txt.split(/[\s/]+/).map(w => w.length));
+    want[cell.col] += txt.length / rows.length;   // average, so one long cell doesn't rule
+    least[cell.col] = Math.max(least[cell.col], Math.min(word * 125 + 260, 2600));
+  }
+  const weight = want.map(n => Math.pow(Math.max(n, 8), 0.8));
+  const spare  = CONTENT_W - least.reduce((a, b) => a + b, 0);
+  const total  = weight.reduce((a, b) => a + b, 0);
+  const widths = spare > 0
+    ? least.map((n, i) => Math.floor(n + spare * weight[i] / total))
+    : least.map(n => Math.floor(n * CONTENT_W / (CONTENT_W - spare)));
+  widths[cols - 1] += CONTENT_W - widths.reduce((a, b) => a + b, 0);
+  return widths;
+}
+
+// HTML table → Word table. Heading row repeats on each page; rows don't split.
+function htmlTable($, el) {
+  // Place each cell in its column, allowing for rowspan / colspan above it.
+  const taken = [], rows = [];
+  let cols = 0;
+  $(el).find('tr').toArray().forEach((tr, r) => {
+    taken[r] = taken[r] || [];
+    let c = 0;
+    rows.push($(tr).children('th,td').toArray().map(cell => {
+      while (taken[r][c]) c++;
+      const span = +$(cell).attr('colspan') || 1, down = +$(cell).attr('rowspan') || 1;
+      for (let y = r; y < r + down; y++) {
+        taken[y] = taken[y] || [];
+        for (let x = c; x < c + span; x++) taken[y][x] = true;
+      }
+      const placed = { el: cell, col: c, span, down };
+      c += span;
+      cols = Math.max(cols, c);
+      return placed;
+    }));
+  });
+  if (!cols) return null;
+
+  const widths = tableColWidths($, rows, cols);
+  const line = { style: BorderStyle.SINGLE, size: 4, color: C.tblLine };
+  let body = 0;
+  return new Table({
+    width: { size: CONTENT_W, type: WidthType.DXA },
+    columnWidths: widths,
+    rows: rows.map((cells, r) => {
+      const head = cells.length > 0 && cells.every(c => c.el.name === 'th');
+      const fill = head ? C.tblHead : (body++ % 2 ? C.tblAlt : 'FFFFFF');
+      return new TableRow({
+        tableHeader: head && r === 0,
+        cantSplit: true,
+        children: cells.map(c => new TableCell({
+          width: { size: widths.slice(c.col, c.col + c.span).reduce((a, b) => a + b, 0), type: WidthType.DXA },
+          columnSpan: c.span,
+          rowSpan: c.down,
+          shading: { fill, type: ShadingType.CLEAR },
+          borders: { top: line, bottom: line, left: line, right: line },
+          margins: { top: 70, bottom: 70, left: 110, right: 110 },
+          verticalAlign: VerticalAlign.TOP,
+          children: [new Paragraph({
+            children: inlineRuns($, c.el, head ? { size: 20, bold: true, color: 'FFFFFF' } : { size: 20 }),
+          })],
+        })),
+      });
+    }),
   });
 }
 
@@ -448,6 +536,27 @@ async function buildContent($, imgs) {
       return;
     }
 
+    // Table
+    if (tag === 'table') {
+      const table = htmlTable($, el);
+      if (table) out.push(spacer(60), table, spacer(80));
+      return;
+    }
+
+    // Status card (Available, Not sure, Filled…): coloured label, then its text
+    if (tag === 'div' && $el.hasClass('tl-card')) {
+      const kind = ($el.attr('class').match(/tl-(green|amber|red|blue|purple)/) || [])[1];
+      const [bar, bg] = C.cards[kind] || [C.infoBar, C.infoBg];
+      const $text = $el.clone();
+      $text.find('.tl-label').remove();
+      out.push(calloutBox([
+        new Paragraph({ children: [new TextRun({ text: $el.find('.tl-label').text().trim(), bold: true })], spacing: { after: 40 } }),
+        new Paragraph({ children: [new TextRun({ text: $text.text().trim().replace(/\s+/g, ' ') })] }),
+      ], bar, bg));
+      out.push(spacer(40));
+      return;
+    }
+
     // Step box
     if (tag === 'div' && $el.hasClass('step-box')) {
       const label = $el.find('.step-label').first().text().trim();
@@ -485,12 +594,12 @@ async function buildContent($, imgs) {
       const instance = ++olInstance;
       for (const li of $el.children('li').toArray()) {
         const $text = $(li).clone();
-        $text.find('figure').remove();
+        $text.find('figure,table').remove();
         out.push(new Paragraph({
           numbering: { reference: 'numbers', level: 0, instance },
           children: inlineRuns($, $text[0]), spacing: { before: 40, after: 40 },
         }));
-        for (const fig of $(li).children('figure').toArray()) await processEl(fig);
+        for (const fig of $(li).children('figure,.tbl-wrap').toArray()) await processEl(fig);
       }
       return;
     }

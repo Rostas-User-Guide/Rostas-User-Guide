@@ -1387,7 +1387,7 @@
   <p>If your church uses Google Workspace and you see “This app is blocked” instead, your Workspace administrator needs to allow it, or you can set Rostas up with an ordinary Gmail account.</p>
 
   <h3 class="sub-title" id="b-copy-select-all">6. Choose what to share with Rostas</h3>
-  <p>A sign-in screen appears. Click <strong>Continue</strong>. The next screen lists what your copy of Rostas needs. Tick <strong>Select all</strong> at the top of the list, scroll to the bottom and click <strong>Continue</strong>. If you skip Select all, parts of Rostas will not work later.</p>
+  <p>A sign-in screen appears. Click <strong>Continue</strong>. The next screen lists what your copy of Rostas needs. Tick <strong>Select all</strong> at the top of the list, scroll to the bottom and click <strong>Continue</strong>. If you skip Select all, parts of Rostas will not work later. The calendar permissions let Rostas make a calendar for each volunteer who <a href="#e-volunteer-calendar">asks for one</a>.</p>
   <p>“Send email on your behalf” is how Rostas sends roster reminders from your account. It can't read your email. Your rosters and volunteer list stay in your own Google Sheet (see the <a href="https://rostas.app/privacy" target="_blank" rel="noopener">privacy policy</a>).</p>
   <figure>
     <img src="setup-google-select-all.png" alt="Google's list of what Rostas can access, with the Select all tick box at the top ringed" class="screenshot-mid" width="620" height="630" loading="lazy" decoding="async">
@@ -2281,7 +2281,7 @@
   <ul>
     <li>Their <strong>old links stop working</strong>, including links in earlier emails and texts. Anyone who opens one sees "This link has been replaced — please use the link in your latest email or text."</li>
     <li>The <strong>app signs out</strong> on every phone it was set up on, and app notifications stop until they set it up again.</li>
-    <li>If they <a href="#e-volunteer-calendar">added their roster dates to their own calendar</a>, <strong>that calendar empties</strong> the next time it checks for changes. They can remove the empty calendar and add the new one from their new link.</li>
+    <li>If they <a href="#e-volunteer-calendar">added their roster dates to their own calendar</a>, <strong>a Google calendar is removed</strong>. Any other calendar empties the next time it checks for changes, and they can delete it. Either way, they can set it up again from their new link.</li>
     <li>Their <strong>next email or text carries the new link</strong>. They set the app up again from that link, just as the first time (see <a href="#e-volunteer-app-install">How volunteers install it</a>).</li>
   </ul>
 
@@ -2591,32 +2591,48 @@
   </div>
 
   <h3 class="sub-title" id="e-volunteer-calendar">Roster dates in a volunteer's own calendar</h3>
-  <p>Volunteers can have their roster dates show in the calendar they already use, such as Google Calendar, Apple Calendar or Outlook. They set it up once. New dates then appear by themselves, and changes follow. It's optional, and there's nothing for you to turn on.</p>
+  <p>Volunteers can have their roster dates show in the calendar they already use, such as Google Calendar, Apple Calendar or Outlook. They set it up once, on their phone. New dates then appear by themselves, and changes follow. It's optional.</p>
   <ol class="steps">
-    <li>The volunteer taps <strong>Add my dates to my calendar</strong>. It's near the bottom of their roster email, and at the bottom of <strong>Your Roster</strong> in the app.</li>
-    <li>A page opens with a button for each kind of calendar.
+    <li>The volunteer taps <strong>Add my dates to my calendar</strong>. It's near the bottom of their roster email, and at the bottom of <strong>Your Roster</strong> in the app. In the app's <a href="#e-volunteer-app-settings">Settings</a> there's also an <strong>Add to my calendar</strong> button.</li>
+    <li>A page opens with the choices for their phone.
       <figure>
-        <img src="calendar-add-page.png" alt="Add my dates to my calendar page for Riverside Community Church, with an iPhone, iPad or Mac button, a Google Calendar button, and a link to copy for Outlook or another calendar" class="screenshot-mid screenshot-app" width="1000" height="1224" loading="lazy" decoding="async">
-        <figcaption>The page a volunteer sees. They choose the calendar they use.</figcaption>
+        <img src="calendar-add-page.png" alt="Add my dates to my calendar page for Riverside Community Church, with a Google Calendar part asking for a Google address, an Add to Apple Calendar button for iPhone, iPad or Mac, and a line for Outlook or another calendar" class="screenshot-mid screenshot-app" width="1000" height="1294" loading="lazy" decoding="async">
+        <figcaption>The page on a computer, with every choice. An Android phone leaves out the Apple part, and an iPhone shows it first.</figcaption>
       </figure>
     </li>
     <li>They choose theirs:
       <ul>
-        <li><strong>iPhone, iPad or Mac:</strong> tap the button, then <strong>Subscribe</strong> when the Calendar app asks.</li>
-        <li><strong>Google Calendar:</strong> do this part on a computer. Click the button, then <strong>Add</strong>. The dates then show in Google Calendar on their phone too.</li>
-        <li><strong>Outlook or another calendar:</strong> tap <strong>Copy link</strong>, then paste it where their calendar says "Subscribe" or "From URL".</li>
+        <li><strong>Google Calendar:</strong> check the Google address, or type the right one, and tap <strong>Continue</strong>. Then tap <strong>Open Google Calendar</strong> and choose that account. The address must be the Google account they use for their calendar.</li>
+        <li><strong>iPhone, iPad or Mac:</strong> tap <strong>Add to Apple Calendar</strong>, then <strong>Subscribe</strong> when the Calendar app asks.</li>
+        <li><strong>Outlook or another calendar:</strong> open that line, tap <strong>Copy link</strong>, then paste it where their calendar says "Subscribe" or "From URL".</li>
       </ul>
     </li>
   </ol>
 
   <p><strong>What shows.</strong> Only their own upcoming dates, and only once you've sent that roster out. Each entry has the role, the church and the roster. A date they haven't answered yet says <em>(please reply)</em>. If they can't make a date, or you replace them, it comes off their calendar. Past dates drop off too.</p>
   <p><strong>What time it shows.</strong> The role's own start time if it has one (see <a href="#c-manage-roles">Adding and changing roles</a>), otherwise the roster's <strong>first rostered role starts at</strong> time in Settings → Timing &amp; behaviour. Rostas doesn't know when a role finishes, so each entry is one hour long. If neither time is set, the date shows as an all-day entry.</p>
-  <p><strong>How quickly it changes.</strong> The calendar decides when to check for changes, and Google can take up to a day. Rostas can't hurry it, so for a last-minute change volunteers should go by their Rostas messages or Your Roster.</p>
+  <p><strong>How quickly it changes.</strong> For Google Calendar, Rostas sends changes about every 5 minutes. The phone then decides when to show them, and a date that's been removed can stay until they refresh the calendar. Other calendars decide for themselves when to check, which can take hours. For a last-minute change, volunteers should go by their Rostas messages or Your Roster.</p>
   <p><strong>It's for looking, not answering.</strong> Deleting an entry from the calendar doesn't tell Rostas anything. A volunteer who can't come still needs to tap <strong>Can't make it</strong>. Rostas can't see anything else in their calendar, so they still need to fill in their availability.</p>
+  <p><strong>How a volunteer removes it.</strong> For Google Calendar, they open the same page and tap <strong>Stop and remove my calendar</strong>. In the app, the Settings button says <strong>Remove from my calendar</strong> and opens that page. On an iPhone or in Outlook, they remove it in their calendar app, the same way as any other calendar.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">📅</span>
+    <strong>Where the Google calendars live.</strong> Rostas makes a small calendar for each volunteer who asks, in the Google account that runs Rostas. Apart from that account, only that volunteer can see it, and they can't change it. Rostas hides these calendars from your own calendar list. Please don't delete or share them yourself.
+  </div>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">💡</span>
+    <strong>If Google Calendar was set up on a computer before,</strong> the volunteer should remove that older calendar when they add the new one. Otherwise they'll see each date twice.
+  </div>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">💡</span>
+    <strong>If a volunteer is told to use a computer,</strong> there are two possible reasons. Your church may not have approved the Google calendar permissions yet. Or Rostas has already made 90 Google calendars, which is the most it will make for one church. When someone removes theirs, a place comes free.
+  </div>
 
   <div class="callout callout-info">
     <span class="callout-icon">🔒</span>
-    <strong>Each calendar link is personal.</strong> Volunteers shouldn't pass theirs on. If one does get shared, <a href="#e-detail-new-link">issue the volunteer a new link</a>: the old calendar empties, and they add the new one from their new link. The entries never show other volunteers' names, so it's fine for a volunteer to share their calendar with family.
+    <strong>Each calendar link is personal.</strong> Volunteers shouldn't pass theirs on. If one does get shared, <a href="#e-detail-new-link">issue the volunteer a new link</a>. Their Google calendar is removed, or their other calendar empties, and they can set it up again from the new link. The entries never show other volunteers' names.
   </div>
 
   <h3 class="sub-title" id="e-volunteer-old-links">When an old link no longer applies</h3>
@@ -2658,7 +2674,7 @@
         <tr><td><strong>Your availability</strong></td><td>The same date-picker as the emailed availability form. Volunteers serving on more than one roster type see a pill per roster and set each independently.</td></tr>
         <tr><td><strong>News</strong> (Menu)</td><td>This week's church news sheet, with the date it's for. The <em>In this Update</em> links at the top jump down the sheet; outside links open in the phone's browser.</td></tr>
         <tr><td><strong>Podcasts</strong> (Menu)</td><td><em>Sunday messages</em>: your latest recorded sermons, newest first, each with its title, speaker, date, approximate file size and a <strong>Play</strong> button. One plays at a time, with play and pause on the lock screen; leaving the Podcasts screen stops it. Nothing downloads until Play is tapped, and each file is large, so Wi-Fi is best.</td></tr>
-        <tr><td><strong>Settings</strong> (Menu)</td><td>Push notifications on or off, <strong>Requests to cover for others</strong>, their photo, the app version with <strong>Check for updates</strong>, and how to remove the app. See <a href="#e-volunteer-app-settings">App Settings</a>.</td></tr>
+        <tr><td><strong>Settings</strong> (Menu)</td><td>Push notifications on or off, <strong>Requests to cover for others</strong>, their photo, their calendar, the app version with <strong>Check for updates</strong>, and how to remove the app. See <a href="#e-volunteer-app-settings">App Settings</a>.</td></tr>
       </tbody>
     </table>
   </div>
@@ -2697,7 +2713,7 @@
   <p>Volunteers open <strong>Settings</strong> from the <strong>Menu</strong> button (top right). It holds everything they can change about the app on their own phone:</p>
 
   <figure>
-    <img src="app-settings.png" alt="Rostas app Settings sheet showing Push notifications switched on, Requests to cover for others switched on, a Your photo row with an Add photo button, an App row with Check for updates and App version v134, and Remove app instructions" class="screenshot-mid screenshot-app" width="336" height="631" loading="lazy" decoding="async">
+    <img src="app-settings.png" alt="Rostas app Settings sheet showing Requests to cover for others switched on, a Your photo row with an Add photo button, a Your calendar row with an Add to my calendar button, an App row with Check for updates and App version v161, Push notifications switched on, Remove app instructions, and a link to the privacy policy" class="screenshot-mid screenshot-app" width="720" height="1868" loading="lazy" decoding="async">
     <figcaption>The app's Settings. Both switches are on: this volunteer gets notifications, and may be asked to cover for others.</figcaption>
   </figure>
 
@@ -2710,6 +2726,7 @@
         <tr><td><strong>Push notifications</strong></td><td>Alerts on this phone when they're rostered on, when a reminder is due, or when someone needs cover. If they switch it off, Rostas sends the same messages by text instead, so nothing is missed, but each text costs your church. For the next two times they open the app, a bar reminds them: <em>"Notifications are off, so you'll get texts instead."</em> with <strong>Turn on</strong> and <strong>Keep off</strong>.</td></tr>
         <tr><td><strong>Requests to cover for others</strong></td><td>On: they may be asked to cover when someone else can't make it. Off: the automatic replacement requests never ask them, on any roster. They are still rostered as normal and still get their own reminders, and you can still ask them directly from the <a href="#a-board">Roster Board</a>. You can see and change this on their profile too (the <strong>Cover requests</strong> switch).</td></tr>
         <tr><td><strong>Your photo</strong></td><td>Optional. A small round picture of themselves, so coordinators can put a face to a name.</td></tr>
+        <tr><td><strong>Your calendar</strong></td><td>Adds their roster dates to their own calendar, or removes them from Google Calendar (see <a href="#e-volunteer-calendar">Roster dates in a volunteer's own calendar</a>).</td></tr>
         <tr><td><strong>App</strong></td><td>Whether the app is installed on this phone, the app version, and <strong>Check for updates</strong> to get the newest version straight away.</td></tr>
         <tr><td><strong>Remove app</strong></td><td>How to uninstall Rostas from this phone.</td></tr>
       </tbody>

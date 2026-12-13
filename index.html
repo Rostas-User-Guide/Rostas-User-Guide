@@ -931,7 +931,13 @@
       <a class="toc-item toc-h2" href="#d-replace-search">Finding someone by name</a>
       <a class="toc-item toc-h2" href="#d-cross-roster">Asking a volunteer from another roster</a>
     </div>
-    <a class="toc-item toc-h1" href="#d-sms-chain">The SMS Replacement Chain</a>
+    <div class="toc-parent" id="parent-d-sms-chain">
+      <a class="toc-parent-link" href="#d-sms-chain">The SMS Replacement Chain</a>
+      <button class="toc-toggle" data-target="children-d-sms-chain" aria-label="Toggle"><span class="arrow">›</span></button>
+    </div>
+    <div class="toc-children" id="children-d-sms-chain">
+      <a class="toc-item toc-h2" href="#d-late-yes">When someone says yes late</a>
+    </div>
     <a class="toc-item toc-h1" href="#d-search">Seeing all of a volunteer's dates</a>
     <a class="toc-item toc-h1" href="#d-print">Printing the roster</a>
 
@@ -2535,7 +2541,7 @@
       <tbody>
         <tr><td><strong>Availability form</strong></td><td>When you run Step 4 (Availability) of the roster cycle</td><td>Mark which dates they're available, not sure, or can't make it. In the app, volunteers on more than one roster type see a pill for each and set availability independently.</td></tr>
         <tr><td><strong>Roster notification</strong></td><td>When you send notifications in Step 6</td><td>View their assignments, confirm a pending slot, tap "Can't make it", print their roster, or <a href="#e-volunteer-calendar">add their dates to their own calendar</a>. In the app this opens the native Your Roster screen instead of a browser tab.</td></tr>
-        <tr><td><strong>Replacement request</strong></td><td>Automatically during the SMS replacement chain, Manual Replace, or a Cross-Roster Ask</td><td>Accept or decline a slot — with the app installed, a push notification opens an in-app Yes/No screen; otherwise a direct link by SMS</td></tr>
+        <tr><td><strong>Replacement request</strong></td><td>Automatically during the SMS replacement chain, Manual Replace, or a Cross-Roster Ask</td><td>Accept or decline a slot — with the app installed, a push notification opens an in-app Yes/No screen; otherwise a direct link by SMS. If they miss their turn, they can still <a href="#d-late-yes">say yes later</a> while the slot is open</td></tr>
         <tr><td><strong>Reminder</strong></td><td>Automatically before each date they're rostered for</td><td>An email a few days before (3 by default), then on the day before an app notification or, depending on your settings, a text. Tap “Yes, I'll be there” or “Sorry, I can't make it”.</td></tr>
         <tr><td><strong>Role preferences</strong></td><td>When you send them in Step 3 (Role Prefs) of the roster cycle (optional)</td><td>Choose, for each role, “Yes, I do this”, “Happy to fill in” or “Not for me”.</td></tr>
       </tbody>
@@ -3819,7 +3825,7 @@
         <tr><td><span style="background:#fef3c7;border:1px solid #d97706;padding:2px 10px;border-radius:4px;font-size:12px;">Amber</span></td><td><strong>Pending</strong></td><td>Volunteer marked Not sure — provisionally assigned, awaiting confirmation.</td></tr>
         <tr><td><span style="background:#fdecea;border:1px solid #c0392b;padding:2px 10px;border-radius:4px;font-size:12px;">Red</span></td><td><strong>Unfilled</strong></td><td>No volunteer assigned. Needs attention.</td></tr>
         <tr><td><span style="background:#e8f0fb;border:1px solid #4a7cd4;padding:2px 10px;border-radius:4px;font-size:12px;">Blue</span></td><td><strong>Subs Chain</strong></td><td>Replacement chain active — Rostas is asking backup volunteers automatically (app notification, or a text).</td></tr>
-        <tr><td><span style="background:#efe9fb;border:1px solid #7b5cc4;padding:2px 10px;border-radius:4px;font-size:12px;">Purple</span></td><td><strong>Subs exhausted</strong></td><td>The replacement chain ran out of people to ask, so nobody is being asked any more. Choose a replacement yourself, or keep the person on. See <a href="#d-actions">Changing a card on the Board</a>.</td></tr>
+        <tr><td><span style="background:#efe9fb;border:1px solid #7b5cc4;padding:2px 10px;border-radius:4px;font-size:12px;">Purple</span></td><td><strong>Subs exhausted</strong></td><td>The replacement chain ran out of people to ask, so nobody is being asked any more. Choose a replacement yourself, or keep the person on. Until you do, someone who was asked can still <a href="#d-late-yes">say yes late</a>. See <a href="#d-actions">Changing a card on the Board</a>.</td></tr>
         <tr><td><span style="background:#ffffff;border:1px solid #d0d0d0;padding:2px 10px;border-radius:4px;font-size:12px;">White</span></td><td><strong>Excluded</strong></td><td>Date was excluded from this roster during confirmation. Not a gap to fill — nothing needs doing.</td></tr>
       </tbody>
     </table>
@@ -4085,6 +4091,7 @@
         <tr><td>If they accept — slot is filled, original volunteer released</td><td>As soon as they reply</td></tr>
         <tr><td>If they decline or don't respond — next volunteer is contacted</td><td>After 2 hours (normal), 30 min (urgent, within 24 hours of the first rostered role) or 10 min (within 2 hours) — counted from when the request went out, and measured against the roster's start time (Settings → Timing &amp; behaviour → <em>Roster</em> — first rostered role starts at)</td></tr>
         <tr><td>If no one accepts — Rostas emails that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank. On the Board the card turns purple (<strong>Subs exhausted</strong>).</td><td>After list is exhausted</td></tr>
+        <tr><td>If someone who was asked says yes late — they're rostered in, as long as the slot is still open (see <a href="#d-late-yes">When someone says yes late</a>)</td><td>Any time until the day has passed</td></tr>
       </tbody>
     </table>
   </div>
@@ -4104,6 +4111,21 @@
   <div class="callout callout-info">
     <span class="callout-icon">🌙</span>
     <strong>Quiet hours apply to the SMS chain.</strong> Messages are never sent during your quiet hours (set in Settings → Timing &amp; behaviour, default 9pm–8am). If the chain reaches a volunteer inside that window it pauses automatically and resumes once quiet hours end. You can monitor progress on the board — cards with a chain running show blue (<strong>Subs Chain</strong>), and purple (<strong>Subs exhausted</strong>) once it has run out of people to ask.
+  </div>
+
+  <h3 class="sub-title" id="d-late-yes">When someone says yes late</h3>
+  <p>A volunteer can still take the slot after their turn has passed, even if the chain has finished and you've had the "no replacement found" email. They open the same request again and tap <strong>Yes, I can help</strong>. It's the link in their text or, in the app, the <strong>Respond</strong> button on the request under <strong>Notifications</strong>. If nobody has the slot yet, they're rostered in straight away.</p>
+  <ul>
+    <li><strong>Who can do this:</strong> anyone the chain asked for that slot. Someone who said no from the link in their text can open it again and change their answer. In the app, <strong>Respond</strong> goes once they've said no, so they need to tell you instead. Volunteers who weren't asked have no link to use.</li>
+    <li><strong>First yes gets it.</strong> If the chain is still running, it stops. Anyone who answers yes after that is thanked and told someone else has already stepped in.</li>
+    <li><strong>How long it lasts:</strong> until the slot is filled or the day has passed. The card must still be blue (<strong>Subs Chain</strong>) or purple (<strong>Subs exhausted</strong>). If you choose someone yourself, keep the original person on, or click <strong>Empty</strong>, a late yes no longer counts.</li>
+    <li><strong>You get an email</strong> saying who is now covering. It goes to the same address as the "no replacement found" email. If you've already arranged someone else, let one of them know.</li>
+  </ul>
+  <p>A late yes isn't taken from someone who is already rostered that day, or from <a href="#e-detail-relational">two linked people</a> who were asked to cover together.</p>
+
+  <div class="callout callout-tip">
+    <span class="callout-icon">💡</span>
+    <strong>Still stuck after the "no replacement found" email?</strong> Rostas doesn't message anyone again once the chain has finished. If you know someone who was asked and may now be free, suggest they open their request again and tap <strong>Yes, I can help</strong>. Texting "yes" back doesn't work, because Rostas can't read text replies.
   </div>
 
   <h2 class="section-title" id="d-search">Seeing all of a volunteer's dates</h2>
@@ -4659,7 +4681,7 @@
     <li><strong>Is it quiet hours?</strong> The chain waits overnight and carries on in the morning.</li>
     <li><strong>Is the roster paused, or SMS turned off?</strong> Check Builds → ⋯ and System Status.</li>
     <li><strong>Has the hourly text limit been reached?</strong> Rostas sends up to 300 texts an hour. If a busy hour reaches that, the chain waits and asks the same person once the hour opens up, rather than skipping them. Message Logs shows <em>Hourly text limit reached</em>.</li>
-    <li><strong>Has everyone been asked?</strong> When the list runs out, Rostas emails that roster's coordinator (or your Organisation email). Check your inbox.</li>
+    <li><strong>Has everyone been asked?</strong> When the list runs out, Rostas emails that roster's coordinator (or your Organisation email). Check your inbox. Someone who was asked can still <a href="#d-late-yes">say yes late</a> while the slot is open.</li>
     <li>Don't wait: click the card and choose <strong>Pick replacement</strong> (see <a href="#d-replace">Choosing a replacement yourself</a>). Once the slot is filled, the chain stops. If the original volunteer can come after all, choose <strong>Keep … stop requests</strong> (it shows their name).</li>
   </ol>
 
@@ -5041,6 +5063,7 @@
 "d-replace-search": ["search for a name","find person to cover"],
 "d-cross-roster": ["someone from another team","borrow a volunteer","music person cover Sunday"],
 "d-two-roles": ["two roles same day","double up","cover two jobs"],
+"d-late-yes": ["late yes","late reply","changed their mind","claim an open slot","open slot sign-up","link after the chain finished","is covering email","someone else has already stepped in","texted yes back"],
 "d-sms-chain": ["replacement chain","who gets asked to cover","texts asking for cover","chain order"],
 "d-search": ["one person's dates","when am I on","highlight a volunteer","find someone on the board"],
 "f-settings": ["settings","change settings","configuration"],

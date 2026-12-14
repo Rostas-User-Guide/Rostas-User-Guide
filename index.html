@@ -936,6 +936,7 @@
       <button class="toc-toggle" data-target="children-d-sms-chain" aria-label="Toggle"><span class="arrow">›</span></button>
     </div>
     <div class="toc-children" id="children-d-sms-chain">
+      <a class="toc-item toc-h2" href="#d-still-needed">When nobody says yes</a>
       <a class="toc-item toc-h2" href="#d-late-yes">When someone says yes late</a>
     </div>
     <a class="toc-item toc-h1" href="#d-search">Seeing all of a volunteer's dates</a>
@@ -948,7 +949,16 @@
     <a class="toc-item toc-h1" href="#f-categories">Settings Categories</a>
     <a class="toc-item toc-h1" href="#f-app-content">News and podcasts in the app</a>
     <a class="toc-item toc-h1" href="#f-holidays">Holidays by region</a>
-    <a class="toc-item toc-h1" href="#f-roster-coordinator">A different coordinator for one roster</a>
+    <div class="toc-parent" id="parent-f-roster-coordinator">
+      <a class="toc-parent-link" href="#f-roster-coordinator">A different coordinator for one roster</a>
+      <button class="toc-toggle" data-target="children-f-roster-coordinator" aria-label="Toggle"><span class="arrow">›</span></button>
+    </div>
+    <div class="toc-children" id="children-f-roster-coordinator">
+      <a class="toc-item toc-h2" href="#f-coord-link">Giving them their own link</a>
+      <a class="toc-item toc-h2" href="#f-coord-can">What they can and can't do</a>
+      <a class="toc-item toc-h2" href="#f-new-main-link">Making a new main link</a>
+    </div>
+    <a class="toc-item toc-h1" href="#f-roster-settings">Settings for each roster</a>
     <a class="toc-item toc-h1" href="#f-sms-templates">Texts and their wording</a>
     <a class="toc-item toc-h1" href="#f-credits">SMS Credits</a>
     <a class="toc-item toc-h1" href="#f-quick-controls">Test modes and on/off switches</a>
@@ -1007,7 +1017,7 @@
   <div id="cover">
     <div class="eyebrow">Rostas Coordinator Guide · September 2026</div>
     <h1>Rostas Coordinator Guide</h1>
-    <p class="subtitle">Fair, automatic, kind rostering for churches and volunteer organisations.</p>
+    <p class="subtitle">Fair, automatic, kind rostering for churches and other volunteer organisations.</p>
   </div>
 
  <div id="video-placeholder">
@@ -1101,11 +1111,13 @@
       </ul>
     </div>
     <div class="howdoi-group">
-      <div class="howdoi-label">Set-up and settings <span class="howdoi-count">3</span></div>
+      <div class="howdoi-label">Set-up and settings <span class="howdoi-count">6</span></div>
       <ul>
         <li><a href="#c-new-roster" data-job>Set up a new roster</a></li>
         <li><a href="#c-new-past-roster" data-job>Set up a new roster from a past roster</a></li>
         <li><a href="#c-manage-roles" data-job>Add or change a role</a></li>
+        <li><a href="#f-coord-link" data-job>Let someone look after just one roster</a></li>
+        <li><a href="#f-roster-settings" data-job>Give one roster its own settings or email wording</a></li>
         <li><a href="#f-credits" data-job>Buy more text credits</a></li>
       </ul>
     </div>
@@ -1233,7 +1245,7 @@
     </div>
     <div class="tl-card tl-purple">
       <div class="tl-label">🟣 Subs exhausted</div>
-      The replacement chain ran out of people to ask. Nobody is being asked now, so choose a replacement yourself.
+      The replacement chain ran out of people to ask. The people who didn't reply in time get one "still needed" email; nobody else is being asked, so choose a replacement yourself.
     </div>
   </div>
 
@@ -1309,6 +1321,7 @@
       </thead>
       <tbody>
         <tr><td><strong>You — the coordinator</strong></td><td>Run the 6-step wizard each cycle, review the built roster, handle exceptions, manage volunteers and settings</td></tr>
+        <tr><td><strong>Roster coordinators</strong> (if you have any)</td><td>Do the same for just the rosters you give them, with their own link. See <a href="#f-coord-link">Giving them their own link</a>.</td></tr>
         <tr><td><strong>Your volunteers</strong></td><td>Respond to availability emails, set role preferences, accept or decline replacement requests by tapping the link in a text or email, or answering in the app.</td></tr>
         <tr><td><strong>Rostas</strong></td><td>Everything in between — building the roster, sending notifications, chasing replacements, sending reminders, enforcing frequency caps</td></tr>
       </tbody>
@@ -1365,7 +1378,7 @@
   <p>Click <strong>Make your copy of Rostas</strong> on your welcome page (or in the video guide), then <strong>Make a copy</strong>. Your own copy of the spreadsheet opens in a new tab.</p>
 
   <h3 class="sub-title" id="b-copy-share">2. Let Rostas keep your copy up to date (optional)</h3>
-  <p>In your new sheet, click <strong>Share</strong> (top right). Type <strong>rostasapp@gmail.com</strong>, choose <strong>Editor</strong>, and click <strong>Send</strong>. This lets Rostas send your copy fixes and new features, the same as every other church. Your copy then finishes setting each update up by itself, so once setup is done you never need to open the script editor.</p>
+  <p>In your new sheet, click <strong>Share</strong> (top right). Type <strong>rostasapp@gmail.com</strong>, choose <strong>Editor</strong>, and click <strong>Send</strong>. This lets Rostas send your copy fixes and new features, the same as every other organisation. Your copy then finishes setting each update up by itself, so once setup is done you never need to open the script editor.</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
@@ -1390,7 +1403,7 @@
     <img src="setup-google-warning-go-to.png" alt="The same warning screen after clicking Advanced, with the Go to link at the bottom ringed" class="screenshot-mid" width="840" height="540" loading="lazy" decoding="async">
     <figcaption>The link names your copy and ends in “(unsafe)”.</figcaption>
   </figure>
-  <p>If your church uses Google Workspace and you see “This app is blocked” instead, your Workspace administrator needs to allow it, or you can set Rostas up with an ordinary Gmail account.</p>
+  <p>If your organisation uses Google Workspace and you see “This app is blocked” instead, your Workspace administrator needs to allow it, or you can set Rostas up with an ordinary Gmail account.</p>
 
   <h3 class="sub-title" id="b-copy-select-all">6. Choose what to share with Rostas</h3>
   <p>A sign-in screen appears. Click <strong>Continue</strong>. The next screen lists what your copy of Rostas needs. Tick <strong>Select all</strong> at the top of the list, scroll to the bottom and click <strong>Continue</strong>. If you skip Select all, parts of Rostas will not work later. The calendar permissions let Rostas make a calendar for each volunteer who <a href="#e-volunteer-calendar">asks for one</a>.</p>
@@ -1423,7 +1436,7 @@
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <strong>Signed in to more than one Google account?</strong> If your browser is signed in to two Google accounts at once (for example your personal Gmail and the church account), the setup page won't open: you'll see <strong>"Sorry, unable to open the file at this time"</strong>. This is a Google limitation, not a fault in your copy. The simplest fix is to make a <strong>Church</strong> browser profile with only the church account in it, and do the setup there. It takes two minutes. See <a href="#b-desktop-app">Put Rostas on your desktop</a>. For a quick one-off, you can also open the setup link in a private window (Chrome: <strong>Ctrl+Shift+N</strong> on Windows, <strong>⌘+Shift+N</strong> on a Mac).
+    <strong>Signed in to more than one Google account?</strong> If your browser is signed in to two Google accounts at once (for example your personal Gmail and your organisation's account), the setup page won't open: you'll see <strong>"Sorry, unable to open the file at this time"</strong>. This is a Google limitation, not a fault in your copy. The simplest fix is to make a <strong>Rostas</strong> browser profile with only your organisation's account in it, and do the setup there. It takes two minutes. See <a href="#b-desktop-app">Put Rostas on your desktop</a>. For a quick one-off, you can also open the setup link in a private window (Chrome: <strong>Ctrl+Shift+N</strong> on Windows, <strong>⌘+Shift+N</strong> on a Mac).
   </div>
 
   <h2 class="section-title" id="b-wizard">The Setup Wizard</h2>
@@ -1451,9 +1464,9 @@
         <tr><th>Field</th><th>What to enter</th><th>Required?</th></tr>
       </thead>
       <tbody>
-        <tr><td><strong>Organisation name</strong></td><td>Your organisation's full name as you want it to appear to volunteers — e.g. "Riverside Community Church". Maximum 40 characters.</td><td>Yes</td></tr>
+        <tr><td><strong>Organisation name</strong></td><td>Your organisation's full name as you want it to appear to volunteers — e.g. "Riverside Community Centre". Maximum 40 characters.</td><td>Yes</td></tr>
         <tr><td><strong>Country</strong></td><td>New Zealand or Australia. This sets the calling code used to format volunteer phone numbers for texts (+64 or +61) and the country for public holidays.</td><td>Yes</td></tr>
-        <tr><td><strong>Region</strong> (NZ) or <strong>State or territory</strong> (Australia)</td><td>Where your church is. This adds your region's own public holidays, like your anniversary day or your state's Labour Day. See <a href="#f-holidays">Holidays by region</a>.</td><td>Yes</td></tr>
+        <tr><td><strong>Region</strong> (NZ) or <strong>State or territory</strong> (Australia)</td><td>Where your organisation is. This adds your region's own public holidays, like your anniversary day or your state's Labour Day. See <a href="#f-holidays">Holidays by region</a>.</td><td>Yes</td></tr>
         <tr><td><strong>Timezone</strong></td><td>Filled in for you from your country and region (for example, Queensland gives Brisbane). Change it if it's wrong. This controls all scheduling and quiet hours.</td><td>Yes</td></tr>
         <tr><td><strong>Website</strong></td><td>Optional. Your organisation's website URL — must start with https://</td><td>No</td></tr>
       </tbody>
@@ -1565,26 +1578,27 @@
   <h3 class="sub-title" id="b-coord-link">Your coordinator link</h3>
   <p>When set-up finishes, Rostas emails you a <strong>coordinator link</strong> (to the Organisation email, or your own email if that's blank). This link is how you open Rostas from now on — <strong>bookmark it</strong> on every computer you use. It works like a password for the coordinator screens, so don't forward it to volunteers or post it anywhere.</p>
   <p>If you open Rostas without it, you'll see a <strong>Coordinator sign-in</strong> box: paste your coordinator link there, or click <strong>Email me the coordinator link</strong> to have it sent again. A device you've signed in on remembers you, so this is usually only needed once per device.</p>
+  <p><strong>This is the main link, and it opens everything.</strong> If someone looks after only one or two rosters, don't share it with them: give them <a href="#f-coord-link">their own link</a> instead.</p>
 
   <h3 class="sub-title" id="b-desktop-app">Put Rostas on your desktop</h3>
-  <p>Most coordinators use Rostas on a computer that's also signed in to their personal Google account. Google can't open Rostas when a browser has two Google accounts signed in, so the best setup is a separate <strong>Church</strong> profile in Chrome with only the church account in it, and a Rostas icon that always opens there. You do this once, and from then on you just click the icon.</p>
+  <p>Most coordinators use Rostas on a computer that's also signed in to their personal Google account. Google can't open Rostas when a browser has two Google accounts signed in, so the best setup is a separate <strong>Rostas</strong> profile in Chrome with only your organisation's account in it, and a Rostas icon that always opens there. You do this once, and from then on you just click the icon.</p>
 
   <div class="step-box">
-    <div class="step-label">Part 1 — Make a Church profile in Chrome</div>
+    <div class="step-label">Part 1 — Make a Rostas profile in Chrome</div>
     <ol class="steps">
       <li>Open Chrome as normal.</li>
       <li>Click your <strong>profile picture</strong> at the top right, just left of the three dots (if you have no picture, it's a small round person outline).</li>
       <li>Click <strong>Add</strong> (some versions say <strong>Add Chrome profile</strong>).</li>
-      <li>In the new window, click <strong>Sign in</strong> and sign in with the <strong>church Google account only</strong>, the one that owns your copy of Rostas. Don't add any other accounts to this profile.</li>
+      <li>In the new window, click <strong>Sign in</strong> and sign in with the <strong>organisation's Google account only</strong>, the one that owns your copy of Rostas. Don't add any other accounts to this profile.</li>
       <li>If Chrome asks <strong>"Turn on sync?"</strong>, either answer is fine.</li>
-      <li>Name the profile <strong>Church</strong> and pick a different colour, so you can tell its windows apart, then click <strong>Done</strong>.</li>
+      <li>Name the profile <strong>Rostas</strong> and pick a different colour, so you can tell its windows apart, then click <strong>Done</strong>.</li>
     </ol>
   </div>
 
   <div class="step-box">
     <div class="step-label">Part 2 — Install Rostas as an app</div>
     <ol class="steps">
-      <li>In the <strong>Church</strong> window (check the name and colour at the top right), open your coordinator link and wait for Rostas to load.</li>
+      <li>In the <strong>Rostas</strong> window (check the name and colour at the top right), open your coordinator link and wait for Rostas to load.</li>
       <li>Click the <strong>three dots</strong> (top right) → <strong>Cast, save and share</strong> → <strong>Install page as app…</strong></li>
       <li>Name it <strong>Rostas</strong> and click <strong>Install</strong>. Rostas opens in its own window, with the Rostas <strong>R</strong> as its icon.</li>
     </ol>
@@ -1604,7 +1618,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Always open Rostas from the icon.</strong> It always opens in your Church profile, so it works even while your normal Chrome is signed in to other Google accounts, and it keeps working after a restart. If you ever click a Rostas link elsewhere and see "Sorry, unable to open the file", close that tab and use the icon instead.
+    <strong>Always open Rostas from the icon.</strong> It always opens in your Rostas profile, so it works even while your normal Chrome is signed in to other Google accounts, and it keeps working after a restart. If you ever click a Rostas link elsewhere and see "Sorry, unable to open the file", close that tab and use the icon instead.
   </div>
 
   <!-- 5 Dec 2026: Getting acquainted. Guy's clean install run ("Columba Test")
@@ -1743,7 +1757,7 @@
     <strong>"Running low on SMS credits (19 left)" on a brand-new copy?</strong> That's normal. You start with 20 free credits and the wizard's test text used one. Texts are only for replacement asks and reminders; rosters and most messages go by app or email. Top up when you're ready to go live (tap the banner, or see <a href="#f-credits">SMS Credits</a>).
   </div>
 
-  <p><strong>Profiles.</strong> Everyone Rostas knows about: the 21 sample volunteers, with their roster, phone, email, whether they have the app, and how they get notifications. Click a name to open their profile and see their roles, how often they serve and who they serve with (try Tom Baker or Hannah Reid). From here you'll later bring your own people in with <strong>Import Volunteers</strong> or <strong>Add Volunteer</strong>. <strong>Message Replies</strong> shows replies to messages you've sent, and the <strong>All</strong>, <strong>Active</strong> and <strong>Inactive</strong> buttons filter the list (inactive volunteers stay on file but aren't rostered). <em>No volunteer database connected</em> with a <strong>Set up</strong> button is for churches that keep their people in Infoodle, Planning Center or a Google Sheet. See <a href="#e-list">The profiles list</a>.</p>
+  <p><strong>Profiles.</strong> Everyone Rostas knows about: the 21 sample volunteers, with their roster, phone, email, whether they have the app, and how they get notifications. Click a name to open their profile and see their roles, how often they serve and who they serve with (try Tom Baker or Hannah Reid). From here you'll later bring your own people in with <strong>Import Volunteers</strong> or <strong>Add Volunteer</strong>. <strong>Message Replies</strong> shows replies to messages you've sent, and the <strong>All</strong>, <strong>Active</strong> and <strong>Inactive</strong> buttons filter the list (inactive volunteers stay on file but aren't rostered). <em>No volunteer database connected</em> with a <strong>Set up</strong> button is for organisations that keep their people in Infoodle, Planning Center or a Google Sheet. See <a href="#e-list">The profiles list</a>.</p>
 
   <figure>
     <img src="tour-profiles.png" alt="Profiles: the Music roster button, then No roles set, Role: All, Import Volunteers, Add Volunteer and a search box. A row with Message Replies, 21 volunteers, 21 active, No volunteer database connected with a Set up button, and the All 21, Active 21 and Inactive 0 buttons. The list shows Tom Baker, Ella Brown, Ruth Campbell, Emma Clarke and Ryan Cooper, each on Music with a +6420000001 number and an example address." class="screenshot" width="1623" height="835" loading="lazy" decoding="async">
@@ -1898,7 +1912,7 @@
   <p>The Profiles section is where you manage everyone who serves in your organisation. Access it by clicking <strong>Profiles</strong> in the sidebar. From here you can view all volunteers, add new ones, edit details, view role lists, and manage per-roster settings like role preferences, frequency caps, and availability.</p>
 
   <h2 class="section-title" id="e-import">Importing your volunteers from a spreadsheet</h2>
-  <p>The quickest way to get your volunteers into Rostas is to import a spreadsheet — from a previous roster system, a church database, or even a simple contact list. This is how most organisations start. If your volunteers already live in another system, or in a Google Sheet you keep up to date, you can sync them automatically instead — see the <a href="#appendix-connectors">Connector Appendix</a>.</p>
+  <p>The quickest way to get your volunteers into Rostas is to import a spreadsheet — from a previous roster system, another database, or even a simple contact list. This is how most organisations start. If your volunteers already live in another system, or in a Google Sheet you keep up to date, you can sync them automatically instead — see the <a href="#appendix-connectors">Connector Appendix</a>.</p>
   <ol class="steps">
     <li>Open <strong>Profiles</strong> and click <strong>Import Volunteers</strong> on the toolbar.</li>
     <li>Click <strong>Choose a file</strong> and pick your spreadsheet, or drag the file onto the page.
@@ -2017,7 +2031,7 @@
   <h3 class="sub-title" id="e-bulk-add">Adding a group to a roster</h3>
   <ol class="steps">
     <li>Tick the volunteers, then click <strong>Add to roster</strong>.</li>
-    <li>A box lists every roster your church runs. Tick one or more: you can add the whole group to several rosters at once.</li>
+    <li>A box lists every roster your organisation runs. Tick one or more: you can add the whole group to several rosters at once.</li>
     <li>Click <strong>Add</strong>. The list reloads, and the new roster types show in each person's Roster types column.</li>
   </ol>
 
@@ -2176,7 +2190,7 @@
     <li><strong>Rosters</strong>: All, each roster, and <em>General</em> (sent with no roster pill selected).</li>
     <li><strong>Type</strong>: Polls, Thumbs, or No reply messages.</li>
     <li><strong>Show</strong>: All, <em>Needs a look</em> (open polls and anything with new answers), Open, Closed or Archived.</li>
-    <li><strong>Sent by</strong>: Everyone, or just Me when several coordinators share the church.</li>
+    <li><strong>Sent by</strong>: Everyone, or just Me when several coordinators share Rostas.</li>
   </ul>
   <p>On a phone these become a search box and rows of chips across the top.</p>
 
@@ -2381,6 +2395,8 @@
     <figcaption>The Strict box, under the frequency pills. Hugo is on every 6 weeks, so the box can be ticked.</figcaption>
   </figure>
 
+  <p>To stop early turns for a whole roster, turn off <strong>Ask people a week early to fill a gap</strong> for it (see <a href="#f-roster-settings">Settings for each roster</a>).</p>
+
   <p><strong>Where you'll see early turns:</strong></p>
   <ul>
     <li><strong>The Board.</strong> A small clock appears on the card. Hover over it to see "One week early to fill a gap", with the person's usual frequency. The Board's key lists it as <strong>EARLY TURN</strong>. If you swap that card with someone else, it becomes an ordinary card again.</li>
@@ -2544,7 +2560,8 @@
         <tr><td><strong>Availability form</strong></td><td>When you run Step 4 (Availability) of the roster cycle</td><td>Mark which dates they're available, not sure, or can't make it. In the app, volunteers on more than one roster type see a pill for each, showing that roster's dates. If two rosters share a date, one answer covers both.</td></tr>
         <tr><td><strong>Roster notification</strong></td><td>When you send notifications in Step 6</td><td>View their assignments, confirm a pending slot, tap "Can't make it", print their roster, or <a href="#e-volunteer-calendar">add their dates to their own calendar</a>. In the app this opens the native Your Roster screen instead of a browser tab.</td></tr>
         <tr><td><strong>Replacement request</strong></td><td>Automatically during the SMS replacement chain, Manual Replace, or a Cross-Roster Ask</td><td>Accept or decline a slot — with the app installed, a push notification opens an in-app Yes/No screen; otherwise a direct link by SMS. If they miss their turn, they can still <a href="#d-late-yes">say yes later</a> while the slot is open</td></tr>
-        <tr><td><strong>Reminder</strong></td><td>Automatically before each date they're rostered for</td><td>An email a few days before (3 by default), then on the day before an app notification or, depending on your settings, a text. Tap “Yes, I'll be there” or “Sorry, I can't make it”.</td></tr>
+        <tr><td><strong>Still needed email</strong></td><td>Once, when a replacement chain runs out with nobody saying yes</td><td>Sent only to people the chain asked who didn't reply in time. Tap <strong>Yes, I can help</strong> to take the slot: the first yes gets it. See <a href="#d-still-needed">When nobody says yes</a>.</td></tr>
+        <tr><td><strong>Reminder</strong></td><td>Automatically before each date they're rostered for</td><td>An email 3 days before, then on the day before an app notification or, depending on your settings, a text. Tap “Yes, I'll be there” or “Sorry, I can't make it”.</td></tr>
         <tr><td><strong>Role preferences</strong></td><td>When you send them in Step 3 (Role Prefs) of the roster cycle (optional)</td><td>Choose, for each role, “Yes, I do this”, “Happy to fill in” or “Not for me”.</td></tr>
       </tbody>
     </table>
@@ -2617,7 +2634,7 @@
     </li>
   </ol>
 
-  <p><strong>What shows.</strong> Only their own upcoming dates, and only once you've sent that roster out. Each entry has the role, the church and the roster. A date they haven't answered yet says <em>(please reply)</em>. If they can't make a date, or you replace them, it comes off their calendar. Past dates drop off too.</p>
+  <p><strong>What shows.</strong> Only their own upcoming dates, and only once you've sent that roster out. Each entry has the role, your organisation's name and the roster. A date they haven't answered yet says <em>(please reply)</em>. If they can't make a date, or you replace them, it comes off their calendar. Past dates drop off too.</p>
   <p><strong>What time it shows.</strong> The role's own start time if it has one (see <a href="#c-manage-roles">Adding and changing roles</a>), otherwise the roster's <strong>first rostered role starts at</strong> time in Settings → Timing &amp; behaviour. Rostas doesn't know when a role finishes, so each entry is one hour long. If neither time is set, the date shows as an all-day entry.</p>
   <p><strong>How quickly it changes.</strong> For Google Calendar, Rostas sends changes about every 5 minutes. The phone then decides when to show them, and a date that's been removed can stay until they refresh the calendar. Other calendars decide for themselves when to check, which can take hours. For a last-minute change, volunteers should go by their Rostas messages or Your Roster.</p>
   <p><strong>It's for looking, not answering.</strong> Deleting an entry from the calendar doesn't tell Rostas anything. A volunteer who can't come still needs to tap <strong>Can't make it</strong>. Rostas can't see anything else in their calendar, so they still need to fill in their availability.</p>
@@ -2635,7 +2652,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>If a volunteer is told to use a computer,</strong> there are two possible reasons. Your church may not have approved the Google calendar permissions yet. Or Rostas has already made 90 Google calendars, which is the most it will make for one church. When someone removes theirs, a place comes free.
+    <strong>If a volunteer is told to use a computer,</strong> there are two possible reasons. Your organisation may not have approved the Google calendar permissions yet. Or Rostas has already made 90 Google calendars, which is the most it will make for one organisation. When someone removes theirs, a place comes free.
   </div>
 
   <div class="callout callout-info">
@@ -2669,7 +2686,7 @@
 
   <h2 class="section-title" id="e-volunteer-app">The Rostas App</h2>
   <p>Rostas has an installable app — technically a "Progressive Web App", not something from an app store — at <b>mobile.rostas.app</b>. It's a front end for exactly the same data volunteers already see by link: nothing changes about what Rostas does, only how it's reached.</p>
-  <p>Across the top of every screen is a navy header: the <strong>R</strong> button (tap it from anywhere to go back to Home), your <strong>church name</strong>, and a three-line <strong>Menu</strong> button on the right. The Menu holds <strong>News</strong>, <strong>Podcasts</strong> and <strong>Settings</strong>; News and Podcasts only appear once your church has filled in their addresses (see <a href="#f-app-content">News and podcasts in the app</a>).</p>
+  <p>Across the top of every screen is a navy header: the <strong>R</strong> button (tap it from anywhere to go back to Home), your <strong>organisation's name</strong>, and a three-line <strong>Menu</strong> button on the right. The Menu holds <strong>News</strong>, <strong>Podcasts</strong> and <strong>Settings</strong>; News and Podcasts only appear once your organisation has filled in their addresses (see <a href="#f-app-content">News and podcasts in the app</a>).</p>
 
   <div class="tbl-wrap">
     <table>
@@ -2680,7 +2697,7 @@
         <tr><td><strong>Home</strong></td><td>A greeting; their latest notification shown as a message bubble with a one-tap <strong>Respond</strong> when it's a replacement request awaiting their answer (a message from you that asks for a reply shows <strong>Yes</strong> and <strong>No</strong> buttons, and a poll opens to be filled in; see <a href="#e-message">Messaging volunteers</a>); their next assignments under <strong>My Roster</strong>, each with a one-tap <strong>Can't make it</strong>; and a <strong>Future availability</strong> strip of upcoming weeks to scroll through.</td></tr>
         <tr><td><strong>Your Roster</strong></td><td>Upcoming assignments. A pending assignment shows an amber <strong>Confirm</strong> pill (tap for a Yes/No sheet); any assignment can be released with the red <strong>Can't make it</strong> pill. The sheet that opens also offers <strong>I've found a replacement</strong> (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>). At the bottom, <strong>Add my dates to my calendar</strong> puts their dates in their own calendar (see <a href="#e-volunteer-calendar">Roster dates in a volunteer's own calendar</a>).</td></tr>
         <tr><td><strong>Your availability</strong></td><td>The same date-picker as the emailed availability form. Volunteers serving on more than one roster type see a pill per roster, showing that roster's dates. If two rosters share a date, one answer covers both.</td></tr>
-        <tr><td><strong>News</strong> (Menu)</td><td>This week's church news sheet, with the date it's for. The <em>In this Update</em> links at the top jump down the sheet; outside links open in the phone's browser.</td></tr>
+        <tr><td><strong>News</strong> (Menu)</td><td>This week's news sheet, with the date it's for. The <em>In this Update</em> links at the top jump down the sheet; outside links open in the phone's browser.</td></tr>
         <tr><td><strong>Podcasts</strong> (Menu)</td><td><em>Sunday messages</em>: your latest recorded sermons, newest first, each with its title, speaker, date, approximate file size and a <strong>Play</strong> button. One plays at a time, with play and pause on the lock screen; leaving the Podcasts screen stops it. Nothing downloads until Play is tapped, and each file is large, so Wi-Fi is best.</td></tr>
         <tr><td><strong>Settings</strong> (Menu)</td><td>Push notifications on or off, <strong>Requests to cover for others</strong>, their photo, their calendar, the app version with <strong>Check for updates</strong>, and how to remove the app. See <a href="#e-volunteer-app-settings">App Settings</a>.</td></tr>
       </tbody>
@@ -2731,7 +2748,7 @@
         <tr><th>Row</th><th>What it does</th></tr>
       </thead>
       <tbody>
-        <tr><td><strong>Push notifications</strong></td><td>Alerts on this phone when they're rostered on, when a reminder is due, or when someone needs cover. If they switch it off, Rostas sends the same messages by text instead, so nothing is missed, but each text costs your church. For the next two times they open the app, a bar reminds them: <em>"Notifications are off, so you'll get texts instead."</em> with <strong>Turn on</strong> and <strong>Keep off</strong>.</td></tr>
+        <tr><td><strong>Push notifications</strong></td><td>Alerts on this phone when they're rostered on, when a reminder is due, or when someone needs cover. If they switch it off, Rostas sends the same messages by text instead, so nothing is missed, but each text costs your organisation money. For the next two times they open the app, a bar reminds them: <em>"Notifications are off, so you'll get texts instead."</em> with <strong>Turn on</strong> and <strong>Keep off</strong>.</td></tr>
         <tr><td><strong>Requests to cover for others</strong></td><td>On: they may be asked to cover when someone else can't make it. Off: the automatic replacement requests never ask them, on any roster. They are still rostered as normal and still get their own reminders, and you can still ask them directly from the <a href="#a-board">Roster Board</a>. You can see and change this on their profile too (the <strong>Cover requests</strong> switch).</td></tr>
         <tr><td><strong>Your photo</strong></td><td>Optional. A small round picture of themselves, so coordinators can put a face to a name.</td></tr>
         <tr><td><strong>Your calendar</strong></td><td>Adds their roster dates to their own calendar, or removes them from Google Calendar (see <a href="#e-volunteer-calendar">Roster dates in a volunteer's own calendar</a>).</td></tr>
@@ -2743,7 +2760,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>"Too many messages?"</strong> When a volunteer switches Push notifications off while Requests to cover for others is still on, the app first offers <strong>Stop cover requests</strong>. Most of the messages people find too many are requests to cover, and stopping just those keeps their own roster and reminders in the app, so your church doesn't pay for texts instead. They can still choose <strong>Turn off all notifications</strong>.
+    <strong>"Too many messages?"</strong> When a volunteer switches Push notifications off while Requests to cover for others is still on, the app first offers <strong>Stop cover requests</strong>. Most of the messages people find too many are requests to cover, and stopping just those keeps their own roster and reminders in the app, so your organisation doesn't pay for texts instead. They can still choose <strong>Turn off all notifications</strong>.
   </div>
 
   <h3 class="sub-title" id="e-volunteer-app-install">How volunteers install it</h3>
@@ -2755,7 +2772,7 @@
         <tr><th>Platform</th><th>How they install</th><th>What they get</th></tr>
       </thead>
       <tbody>
-        <tr><td><strong>Android</strong></td><td>They tap their link, then tap the <strong>Install Rostas</strong> card on the app's Home screen (or Chrome's <strong>⋮</strong> menu → <strong>Install app</strong>). The new icon opens already set up.</td><td>Full value — once a notification is confirmed delivered, no text is sent, saving your church a text every time one would otherwise go.</td></tr>
+        <tr><td><strong>Android</strong></td><td>They tap their link, then tap the <strong>Install Rostas</strong> card on the app's Home screen (or Chrome's <strong>⋮</strong> menu → <strong>Install app</strong>). The new icon opens already set up.</td><td>Full value — once a notification is confirmed delivered, no text is sent, saving your organisation a text every time one would otherwise go.</td></tr>
         <tr><td><strong>iPhone</strong></td><td>They tap their link. Rostas opens in Safari on a <strong>"First, put Rostas on your Home Screen"</strong> page with a <strong>Show me how</strong> button, which walks them through Safari's five taps one picture at a time: <strong>⋯</strong> → <strong>Share</strong> → <strong>View More</strong> → <strong>Add to Home Screen</strong> → <strong>Add</strong>. The new icon opens already set up — nothing to copy or paste.</td><td>Day-before reminders arrive as a notification only, with no text, unless the notification fails. Replacement requests arrive the same way: a notification, with no text unless the notification fails — the same as Android.</td></tr>
         <tr><td><strong>iPad</strong></td><td>Safari's <strong>Share</strong> button (top of the screen) → <strong>Add to Home Screen</strong> → <strong>Add</strong>. The app shows these steps in one line; the picture guide is iPhone only.</td><td>Same as iPhone.</td></tr>
       </tbody>
@@ -2821,7 +2838,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Running an app table after a service.</strong> Some churches find it easiest to set up a table where volunteers who are comfortable with phones help others. Look the person up with the search box on the Profiles page, choose <strong>Install App TXT</strong>, and ask them to open the text on their own phone. The helper never needs a password, because there isn't one — the link does the work. For iPhones, see <em>Helping someone set up an iPhone</em> in the section above.
+    <strong>Running an app table after a service or event.</strong> Some organisations find it easiest to set up a table where volunteers who are comfortable with phones help others. Look the person up with the search box on the Profiles page, choose <strong>Install App TXT</strong>, and ask them to open the text on their own phone. The helper never needs a password, because there isn't one — the link does the work. For iPhones, see <em>Helping someone set up an iPhone</em> in the section above.
   </div>
 
   <div class="callout callout-info">
@@ -3085,7 +3102,7 @@
 
   <figure>
     <img src="crops/new-roster-match-names.png" data-full="new-roster-match-names.png" alt="Match names: 5 of 7 matched automatically, 2 still to choose. Red cards ask Who is Mere Tane? and Who is Sophie?, each with volunteer names, Someone else, Add them in your Sheet then re-match and Not a person; Check these (5 matched) below" class="screenshot crop" width="680" height="562" loading="lazy" decoding="async">
-    <figcaption>Two names to choose: "Sophie" (two volunteers share the name) and "Mere Tane", who isn't in this church's Google Sheet yet.</figcaption>
+    <figcaption>Two names to choose: "Sophie" (two volunteers share the name) and "Mere Tane", who isn't in this organisation's Google Sheet yet.</figcaption>
   </figure>
 
   <p id="c-new-past-roster-profiles"><strong>Checking what was filled in</strong></p>
@@ -3166,7 +3183,7 @@
 
   <figure>
     <img src="crops/new-roster-step4-sources.png" data-full="new-roster-step4-sources.png" alt="Where is your volunteer list now? Three cards: Your volunteers come from Google Sheet, last synced, with Sync now and Change connection buttons; A spreadsheet, CSV or your phone's contacts, with Import Volunteers; Just a few people, with Add one at a time" class="screenshot crop" width="600" height="424" loading="lazy" decoding="async">
-    <figcaption>The three ways to bring people in. This church is already connected to a Google Sheet, so its card offers <strong>Sync now</strong>.</figcaption>
+    <figcaption>The three ways to bring people in. This organisation is already connected to a Google Sheet, so its card offers <strong>Sync now</strong>.</figcaption>
   </figure>
 
   <figure>
@@ -3468,7 +3485,7 @@
     <span class="callout-icon">📬</span>
     <strong>What happens automatically after Step 6:</strong>
     <ul style="margin:0.5rem 0 0 0;padding-left:1.2rem;">
-      <li>Reminder email sent 3 days before each rostered date (change this in Settings → Timing &amp; behaviour → Reminder days before rostered date)</li>
+      <li>Reminder email sent 3 days before each rostered date</li>
       <li>The day before, an app notification or a text, depending on Settings → Timing &amp; behaviour → Day-before reminders</li>
       <li>If a volunteer taps "Can't make it", the SMS replacement chain starts automatically</li>
     </ul>
@@ -3727,7 +3744,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Perpetual seasons roll forward on their own</strong> — the end date is maintained by Rostas, so you never have to extend them. Most ongoing church rosters (Sunday service, welcome team) suit Perpetual. If you later need a perpetual roster to stop on a set date, switch it to Fixed-term and give it an end date.
+    <strong>Perpetual seasons roll forward on their own</strong> — the end date is maintained by Rostas, so you never have to extend them. Most ongoing rosters (Sunday service, welcome team, weekly canteen) suit Perpetual. If you later need a perpetual roster to stop on a set date, switch it to Fixed-term and give it an end date.
   </div>
 
   <h3 class="sub-title" id="c-frequency-cap">Volunteer frequency cap — how often a person serves</h3>
@@ -3828,7 +3845,7 @@
         <tr><td><span style="background:#fef3c7;border:1px solid #d97706;padding:2px 10px;border-radius:4px;font-size:12px;">Amber</span></td><td><strong>Pending</strong></td><td>Volunteer marked Not sure — provisionally assigned, awaiting confirmation.</td></tr>
         <tr><td><span style="background:#fdecea;border:1px solid #c0392b;padding:2px 10px;border-radius:4px;font-size:12px;">Red</span></td><td><strong>Unfilled</strong></td><td>No volunteer assigned. Needs attention.</td></tr>
         <tr><td><span style="background:#e8f0fb;border:1px solid #4a7cd4;padding:2px 10px;border-radius:4px;font-size:12px;">Blue</span></td><td><strong>Subs Chain</strong></td><td>Replacement chain active — Rostas is asking backup volunteers automatically (app notification, or a text).</td></tr>
-        <tr><td><span style="background:#efe9fb;border:1px solid #7b5cc4;padding:2px 10px;border-radius:4px;font-size:12px;">Purple</span></td><td><strong>Subs exhausted</strong></td><td>The replacement chain ran out of people to ask, so nobody is being asked any more. Choose a replacement yourself, or keep the person on. Until you do, someone who was asked can still <a href="#d-late-yes">say yes late</a>. See <a href="#d-actions">Changing a card on the Board</a>.</td></tr>
+        <tr><td><span style="background:#efe9fb;border:1px solid #7b5cc4;padding:2px 10px;border-radius:4px;font-size:12px;">Purple</span></td><td><strong>Subs exhausted</strong></td><td>The replacement chain ran out of people to ask. The people who didn't reply in time get one "still needed" email (see <a href="#d-still-needed">When nobody says yes</a>), but nobody else is asked. Choose a replacement yourself, or keep the person on. Until you do, someone who was asked can still <a href="#d-late-yes">say yes late</a>. See <a href="#d-actions">Changing a card on the Board</a>.</td></tr>
         <tr><td><span style="background:#ffffff;border:1px solid #d0d0d0;padding:2px 10px;border-radius:4px;font-size:12px;">White</span></td><td><strong>Excluded</strong></td><td>Date was excluded from this roster during confirmation. Not a gap to fill — nothing needs doing.</td></tr>
       </tbody>
     </table>
@@ -4093,11 +4110,14 @@
         <tr><td>Rostas identifies the next eligible volunteer and asks them — an app notification if they have the app, otherwise a text with a link</td><td>Immediately (within quiet hours)</td></tr>
         <tr><td>If they accept — slot is filled, original volunteer released</td><td>As soon as they reply</td></tr>
         <tr><td>If they decline or don't respond — next volunteer is contacted</td><td>After 2 hours (normal), 30 min (urgent, within 24 hours of the first rostered role) or 10 min (within 2 hours) — counted from when the request went out, and measured against the roster's start time (Settings → Timing &amp; behaviour → <em>Roster</em> — first rostered role starts at)</td></tr>
-        <tr><td>If no one accepts — Rostas emails that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank. On the Board the card turns purple (<strong>Subs exhausted</strong>).</td><td>After list is exhausted</td></tr>
+        <tr><td>If no one accepts — on the Board the card turns purple (<strong>Subs exhausted</strong>), and the people who didn't reply in time get one "still needed" email (see <a href="#d-still-needed">When nobody says yes</a>)</td><td>As soon as the list runs out</td></tr>
+        <tr><td>The "no replacement found" email — to that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank</td><td>When the list runs out, if the service is within 48 hours. Otherwise it waits until 48 hours before</td></tr>
         <tr><td>If someone who was asked says yes late — they're rostered in, as long as the slot is still open (see <a href="#d-late-yes">When someone says yes late</a>)</td><td>Any time until the day has passed</td></tr>
       </tbody>
     </table>
   </div>
+
+  <p><strong>Who isn't asked.</strong> Someone who was asked to cover anything in the last 7 days, or who still has a request to answer, isn't asked again. Nor is anyone already rostered that day, marked unavailable, or who has said they can't make that day. So a chain can run out straight away if everyone left is resting, unavailable or has no mobile number.</p>
 
   <p>The request text carries a <strong>direct personalised link</strong> straight to the accept / decline page — see Part A for the full explanation.</p>
 
@@ -4116,8 +4136,29 @@
     <strong>Quiet hours apply to the SMS chain.</strong> Messages are never sent during your quiet hours (set in Settings → Timing &amp; behaviour, default 9pm–8am). If the chain reaches a volunteer inside that window it pauses automatically and resumes once quiet hours end. You can monitor progress on the board — cards with a chain running show blue (<strong>Subs Chain</strong>), and purple (<strong>Subs exhausted</strong>) once it has run out of people to ask.
   </div>
 
+  <h3 class="sub-title" id="d-still-needed">When nobody says yes</h3>
+  <p>When the chain runs out of people to ask, the card turns purple (<strong>Subs exhausted</strong>) on the Board straight away. Then two emails go out.</p>
+
+  <p><strong>1. A "still needed" email to the people who didn't reply in time.</strong> Everyone this chain asked who let their turn pass gets one email saying the slot is still open. Its <strong>Yes, I can help</strong> button opens their own Yes/No page, so the first person to say yes gets the slot (see <a href="#d-late-yes">When someone says yes late</a>). Anyone who says yes after that is told someone has already stepped in. It's only ever an email, never a text or an app notification, and it's sent once per chain.</p>
+  <p>It doesn't go to:</p>
+  <ul>
+    <li>anyone who said no;</li>
+    <li>anyone already rostered that day;</li>
+    <li>anyone marked unavailable, or who has said they can't make that day;</li>
+    <li>anyone with no email address, or who has turned off emails.</li>
+  </ul>
+  <p>You can turn it off, or change its wording, in Settings → Email wording (see <a href="#f-wording">Message wording</a>).</p>
+
+  <p><strong>2. The "no replacement found" email to you.</strong> It says who was sent the still needed email, so you know who might still say yes.</p>
+  <ul>
+    <li><strong>Within 48 hours of the service</strong>, it goes straight away.</li>
+    <li><strong>Earlier than that</strong>, Rostas holds it, to give the still needed email time to work. It's sent within the hour once the service is 48 hours away. If that time falls in your quiet hours, it goes when they end. If neither the card nor the roster has a start time, the service counts as starting at midnight.</li>
+    <li><strong>It isn't sent at all</strong> if someone says yes in the meantime, the card is filled or changed on the Board (you pick someone, keep the original person on, or click <strong>Empty</strong>), or a new chain starts for that slot.</li>
+  </ul>
+  <p>Either way, you don't have to wait for the email: the purple card on the Board is your sign that the chain has run out.</p>
+
   <h3 class="sub-title" id="d-late-yes">When someone says yes late</h3>
-  <p>A volunteer can still take the slot after their turn has passed, even if the chain has finished and you've had the "no replacement found" email. They open the same request again and tap <strong>Yes, I can help</strong>. It's the link in their text or, in the app, the <strong>Respond</strong> button on the request under <strong>Notifications</strong>. If nobody has the slot yet, they're rostered in straight away.</p>
+  <p>A volunteer can still take the slot after their turn has passed, even if the chain has finished and you've had the "no replacement found" email. They open the same request again and tap <strong>Yes, I can help</strong>. It's the link in their text, the <strong>Yes, I can help</strong> button in the <a href="#d-still-needed">still needed email</a> or, in the app, the <strong>Respond</strong> button on the request under <strong>Notifications</strong>. If nobody has the slot yet, they're rostered in straight away.</p>
   <ul>
     <li><strong>Who can do this:</strong> anyone the chain asked for that slot. Someone who said no from the link in their text can open it again and change their answer. In the app, <strong>Respond</strong> goes once they've said no, so they need to tell you instead. Volunteers who weren't asked have no link to use.</li>
     <li><strong>First yes gets it.</strong> If the chain is still running, it stops. Anyone who answers yes after that is thanked and told someone else has already stepped in.</li>
@@ -4128,7 +4169,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Still stuck after the "no replacement found" email?</strong> Rostas doesn't message anyone again once the chain has finished. If you know someone who was asked and may now be free, suggest they open their request again and tap <strong>Yes, I can help</strong>. Texting "yes" back doesn't work, because Rostas can't read text replies.
+    <strong>Still stuck after the "no replacement found" email?</strong> Apart from the one still needed email, Rostas doesn't message anyone again once the chain has finished. If you know someone who was asked and may now be free, suggest they open their request again and tap <strong>Yes, I can help</strong>. Texting "yes" back doesn't work, because Rostas can't read text replies.
   </div>
 
   <h2 class="section-title" id="d-search">Seeing all of a volunteer's dates</h2>
@@ -4212,12 +4253,12 @@
     <figcaption>Settings opens on Status: the verdict on the header line, then the three charts, each with a card under it. The Search settings box (highlighted) stays in the top bar, as on every Settings page. Message Logs, with its date picker, and the warnings are further down.</figcaption>
   </figure>
 
-  <p>Settings opens on the settings list instead when you arrive at a particular setting (for example from a warning's button or a Comms link), or while the set-up checklist is still showing for a new church.</p>
+  <p>Settings opens on the settings list instead when you arrive at a particular setting (for example from a warning's button or a Comms link), or while the set-up checklist is still showing for a new organisation.</p>
   <p>If the verdict is green, carry on with whatever you came to do. If it says some things need a look, click it and deal with those first, because some warnings mean volunteers aren't receiving messages right now.</p>
 
   <figure>
     <img src="crops/settings-system-status.png" data-full="settings-system-status.png" alt="Status page Warnings, Roster Health and Counts columns: five warnings with their buttons (Turn on SMS, Turn off test mode twice, Email support, See which ones) highlighted, roster health dates, and counts of replacement requests and volunteers with notifications set up, on and off" class="screenshot crop" width="1176" height="192" loading="lazy" decoding="async">
-    <figcaption>The three columns at the bottom of Status — current warnings with their fix buttons (highlighted), roster health indicators, and counts. (This demo church has its test modes on, so it shows several warnings.)</figcaption>
+    <figcaption>The three columns at the bottom of Status — current warnings with their fix buttons (highlighted), roster health indicators, and counts. (This demo organisation has its test modes on, so it shows several warnings.)</figcaption>
   </figure>
 
   <h3 class="sub-title" id="f-status-fix">Following a warning to its fix</h3>
@@ -4280,16 +4321,16 @@
   <h2 class="section-title" id="f-categories">Settings Categories</h2>
   <ul>
     <li><strong>Organisation</strong> — your organisation's name, tagline, country calling code, contact email, website, volunteer-facing logo, and the logo shown at the top of reminder emails (Email logo URL). The organisation name is the most important field: it appears in every SMS and email sent to volunteers as [OrgName]. Every email Rostas sends also comes from this name. Get this right first.</li>
-    <li><strong>Coordinator Contacts</strong> — your name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
+    <li><strong>Coordinator Contacts</strong> — your name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The last row, <strong>Roster coordinators</strong>, is where you give someone <a href="#f-coord-link">their own link</a>. The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
     <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below. The last two rows are the switches <strong>SMS enabled</strong> and <strong>SMS test mode</strong> (see <a href="#f-quick-controls">Test modes and on/off switches</a>).</li>
     <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are two addresses: <strong>News sheet address</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app. The last row is <strong>App push test mode</strong>.</li>
-    <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs). The last row is <strong>Email test mode</strong>.</li>
-    <li><strong>Timing &amp; Behaviour</strong> — your timezone, your holidays country and region, each roster's first rostered role start time, how many weeks ahead to build rosters, availability form deadline, reminder timing and day-before reminders, SMS quiet hours and replacement timers. <strong>Timezone</strong> sits just above <strong>Holidays region</strong>, because they go together. See <a href="#f-holidays">Holidays by region</a>.</li>
+    <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs), and the <strong>Still needed email</strong> with its on/off switch (see <a href="#d-still-needed">When nobody says yes</a>). Each roster can have its own version of some of these (see <a href="#f-roster-settings">Settings for each roster</a>). The last row is <strong>Email test mode</strong>.</li>
+    <li><strong>Timing &amp; Behaviour</strong> — your timezone, your holidays country and region, each roster's first rostered role start time, how many weeks (or days) ahead to build rosters, day-before reminders, SMS quiet hours, replacement timers, and how each roster fills gaps (see <a href="#f-roster-settings">Settings for each roster</a>). <strong>Timezone</strong> sits just above <strong>Holidays region</strong>, because they go together. See <a href="#f-holidays">Holidays by region</a>.</li>
     <li><strong>Advanced</strong> — first, the <strong>Volunteer database</strong> row, where you connect Infoodle, Planning Center or your own Google Sheet (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>). Then settings that affect system internals (web app URL, licence key, roster type list, Infoodle keys, and the keys for your <strong>main texting provider</strong> and <strong>backup texting provider</strong>). In NZ and Australia the main texting provider is TNZ; AWS is the backup, used if TNZ isn't set up or a text through it fails, and for every other country. These have a lock icon and are locked by default: click Unlock to edit in the right panel and read the warning carefully before changing anything. Incorrect values can stop roster builds or break SMS links. Contact tech support if unsure. Last come the <strong>roster active</strong> switches, one per roster, which show or hide a roster on the Builds dashboard and the Board. Volunteer database and the roster switches aren't locked.</li>
   </ul>
 
   <h3 class="sub-title" id="f-app-content">News and podcasts in the app</h3>
-  <p>The Rostas app can show your church's weekly news sheet and your recorded Sunday messages, as well as rosters. Each one is switched on by filling in an address under <strong>Settings → App</strong>:</p>
+  <p>The Rostas app can show your organisation's weekly news sheet and your recorded Sunday messages, as well as rosters. Each one is switched on by filling in an address under <strong>Settings → App</strong>:</p>
 
   <figure>
     <img src="crops/settings-app-news-address.png" data-full="settings-app-news-address.png" alt="Settings App section with News sheet address selected, showing its description, example and the https address field" class="screenshot crop" width="1234" height="312" loading="lazy" decoding="async">
@@ -4321,7 +4362,7 @@
   <p>Rostas also fetches this year's and next year's holidays by itself about once a month, so new years arrive without you doing anything. You can see every holiday it has on the <strong>PublicHolidays</strong> tab of your spreadsheet.</p>
 
   <h3 class="sub-title" id="f-holidays-nz">New Zealand regions and their anniversary days</h3>
-  <p>New Zealand's regions follow the old provincial anniversary days, so pick the one your church keeps. Canterbury has two choices because north and central Canterbury keep Show Day in November, while South Canterbury keeps its day in September.</p>
+  <p>New Zealand's regions follow the old provincial anniversary days, so pick the one your organisation keeps. Canterbury has two choices because north and central Canterbury keep Show Day in November, while South Canterbury keeps its day in September.</p>
   <div class="tbl-wrap">
     <table>
       <thead>
@@ -4343,7 +4384,7 @@
       </tbody>
     </table>
   </div>
-  <p>New Zealand school holidays are the same across the country, so they are filled in for every NZ church whatever its region. Check them against your local schools.</p>
+  <p>New Zealand school holidays are the same across the country, so they are filled in for every NZ organisation whatever its region. Check them against your local schools.</p>
 
   <h3 class="sub-title" id="f-holidays-au">Australian states and territories</h3>
   <p>Choose your state or territory: Australian Capital Territory, New South Wales, Northern Territory, Queensland, South Australia, Tasmania, Victoria or Western Australia. Your state's public holidays are added to the national ones. School holidays differ by state and aren't filled in for Australia yet, so type yours into the <strong>SchoolHolidays</strong> tab.</p>
@@ -4365,7 +4406,101 @@
     <li>the <strong>“no replacement found”</strong> email goes to them;</li>
     <li>volunteer emails for that roster (roster, reminder, availability, role preference and swap emails) say “get in touch with” them and are signed off with their name.</li>
   </ul>
-  <p>Everything else stays with you: emails that cover more than one roster, your coordinator link, and the test modes. Give each roster its own coordinator, or just the one or two that need it. To hand a roster back to yourself, clear its name and email.</p>
+  <p>Emails that cover more than one roster still come from you. Give each roster its own coordinator, or just the one or two that need it. To hand a roster back to yourself, clear its name and email.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">ℹ️</span>
+    <strong>This only sets who volunteers contact.</strong> It doesn't let that person into Rostas. To do that, give them their own link, below.
+  </div>
+
+  <h3 class="sub-title" id="f-coord-link">Giving them their own link</h3>
+  <p>A <strong>roster coordinator</strong> has a personal link that works for the rosters you choose. The other rosters show in grey.</p>
+  <ol class="steps">
+    <li>Open <strong>Settings</strong>, click the <strong>Coords</strong> chip, then click <strong>Roster coordinators</strong>.</li>
+    <li>Click <strong>Add a roster coordinator</strong>.</li>
+    <li>Tick the rosters they look after, then type their name and email.</li>
+    <li>Click <strong>Save</strong>.</li>
+    <li>Click <strong>Email their link</strong>. They open it and bookmark it. If email test mode is on, the link comes to you instead, marked [TEST].</li>
+  </ol>
+
+  <figure>
+    <img src="settings-roster-coordinators-add.png" alt="Add a roster coordinator: the Nourish roster ticked, with the name Sam Lee and an email address filled in, and Save and Cancel buttons" class="screenshot crop" style="width:100%;max-width:421px" width="842" height="1190" loading="lazy" decoding="async">
+    <figcaption>Tick their rosters and add their name and email.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="settings-roster-coordinators.png" alt="The Roster coordinators panel in Settings: Priya Nair looks after Music, with Email their link, Edit and Remove buttons, then Add a roster coordinator, and a Main link box with Make a new main link" class="screenshot crop" style="width:100%;max-width:421px" width="842" height="1106" loading="lazy" decoding="async">
+    <figcaption>Everyone with their own link, and the rosters they look after.</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>To change their rosters</strong>, click <strong>Edit</strong>. It takes effect from their next click, with the same link.</li>
+    <li><strong>If their email address changes</strong>, their old link stops. Click <strong>Email their link</strong> to send the new one.</li>
+    <li><strong>If they lose their link</strong>, click <strong>Email their link</strong> again. The <strong>Email me the coordinator link</strong> button on the sign-in page won't help them, because it sends the main link to your organisation's email.</li>
+    <li><strong>When they finish</strong>, click <strong>Remove</strong>. Their link stops working straight away.</li>
+  </ul>
+
+  <div class="callout callout-warn">
+    <span class="callout-icon">🔑</span>
+    <strong>Their link works like a password.</strong> Ask them not to share it. Anyone who has it can open Rostas as them.
+  </div>
+
+  <h3 class="sub-title" id="f-coord-can">What they can and can't do</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Part of Rostas</th><th>For a roster coordinator</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Board</strong> and <strong>Builds</strong></td><td>Work for their own rosters. Other rosters are grey; pointing at one shows who looks after it.</td></tr>
+        <tr><td><strong>Add New Roster</strong></td><td>Works. A roster they add becomes theirs, and you can open it too.</td></tr>
+        <tr><td><strong>Profiles</strong>, <strong>Messages</strong> and <strong>Insights</strong></td><td>Open, for everyone and every roster, because volunteers often serve on more than one. They can see and change people's details, but can't delete anyone.</td></tr>
+        <tr><td><strong>Settings</strong></td><td>Opens <strong>Roster settings</strong>, a short page with only their own rosters' settings. See <a href="#f-roster-settings">Settings for each roster</a>.</td></tr>
+        <tr><td><strong>Your account</strong>, licence and text credits</td><td>Main coordinator only.</td></tr>
+        <tr><td><strong>Deleting or resetting a roster</strong></td><td>Main coordinator only. They can start over on a new roster they haven't finished setting up.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub-title" id="f-new-main-link">Making a new main link</h3>
+  <p>If you've shared the main link before, whoever has it can still open everything. To stop that:</p>
+  <ol class="steps">
+    <li>Give each roster coordinator their own link first.</li>
+    <li>In the <strong>Roster coordinators</strong> panel, click <strong>Make a new main link</strong> and confirm.</li>
+    <li>The new link is emailed to your organisation's email. Open it and bookmark it in place of the old one.</li>
+  </ol>
+  <p>The old main link stops straight away, so send the new one to any other main coordinator. Roster coordinators' own links keep working.</p>
+
+  <h2 class="section-title" id="f-roster-settings">Settings for each roster</h2>
+  <p>Some settings belong to one roster, so Music can work differently from Sunday. The main coordinator finds them in <strong>Settings</strong>, under the chip shown below, with the roster's name at the front (for example <strong>Music — arrival note</strong>). A roster coordinator sees their own rosters' settings together on one page, <strong>Roster settings</strong>.</p>
+
+  <figure>
+    <img src="roster-settings-page.png" alt="The Roster settings page for the Music roster: coordinator name, email and mobile, build weeks ahead, first rostered role start time, ask people a week early to fill a gap, and ticks for roles nobody should do two times running" class="screenshot crop" style="width:100%;max-width:600px" width="1480" height="2232" loading="lazy" decoding="async">
+    <figcaption>The top of the Roster settings page, as a Music coordinator sees it.</figcaption>
+  </figure>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Setting</th><th>What it does</th><th>Chip</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Coordinator name, email and mobile</strong></td><td>Who volunteers on this roster contact. See <a href="#f-roster-coordinator">A different coordinator for one roster</a>.</td><td>Coords</td></tr>
+        <tr><td><strong>Build weeks ahead</strong></td><td>How many weeks each build covers. A Daily roster has <strong>Build days ahead</strong> instead (14 if left blank).</td><td>Timing</td></tr>
+        <tr><td><strong>First rostered role starts at</strong></td><td>Tells Rostas how close the day is when it's finding a replacement. See <a href="#d-sms-chain">The SMS Replacement Chain</a>.</td><td>Timing</td></tr>
+        <tr><td><strong>Ask people a week early to fill a gap</strong></td><td>Turns <a href="#e-detail-early">early turns</a> on or off for this roster. Daily rosters don't have this one.</td><td>Timing</td></tr>
+        <tr><td><strong>Short event</strong> (Daily rosters only)</td><td>For a camp or a few busy days. When on, builds ignore how often each person usually helps, and share the work evenly.</td><td>Timing</td></tr>
+        <tr><td><strong>Different role on consecutive weeks</strong></td><td>Tick the roles nobody should do two times running. They can still be given a different role the next time.</td><td>Timing</td></tr>
+        <tr><td><strong>Availability email opening note</strong></td><td>A line or two at the start of this roster's availability email. If it's about one season, clear it after sending.</td><td>Email</td></tr>
+        <tr><td><strong>Arrival note</strong></td><td>Shown near the end of the roster email, such as "Please arrive 15 minutes early."</td><td>Email</td></tr>
+        <tr><td><strong>Reminder email opening</strong> and <strong>sign-off</strong></td><td>The first and last lines of this roster's reminder email.</td><td>Email</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><strong>What "Standard wording" means.</strong> Leave a roster's email wording blank and it uses your standard wording: the setting of the same name without a roster in front, such as <strong>Email arrival note</strong>. Change the standard wording and every roster that says <strong>Standard wording</strong> changes with it. To go back to it, clear the roster's own wording and click <strong>Save</strong>.</p>
+  <p>The role ticks work in a similar way. A roster shows <strong>Standard list</strong>, and follows the main <strong>Different role on consecutive weeks</strong> setting, until you save ticks of its own.</p>
+  <p>If one roster email covers dates on two rosters, it uses your standard arrival note.</p>
 
   <h2 class="section-title" id="f-sms-templates">Texts and their wording</h2>
   <p>Three settings here are worth understanding before you go live.</p>
@@ -4417,7 +4552,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Remind non-responders is the default, and the best value for most churches.</strong> App users are reminded free, and texts only go to people without the app who haven't confirmed. For the few volunteers who need a reminder every time, turn on <a href="#e-detail-contact">"Always text"</a> on their profile. If they have the app, they get it as an app notification rather than a text.
+    <strong>Remind non-responders is the default, and the best value for most organisations.</strong> App users are reminded free, and texts only go to people without the app who haven't confirmed. For the few volunteers who need a reminder every time, turn on <a href="#e-detail-contact">"Always text"</a> on their profile. If they have the app, they get it as an app notification rather than a text.
   </div>
 
   <h3 class="sub-title" id="f-wording">Message wording</h3>
@@ -4429,7 +4564,7 @@
   </figure>
 
   <ul>
-    <li><strong>Cost counter</strong> — SMS messages over 160 characters are split into two by carriers and charged as two texts. The counter below the textarea shows what the text will really cost, for example <em>122 / 160 · 1 credit</em>. It turns amber when you're within 20 characters of the limit and red as soon as the text would cost more than one credit, and the Save button is disabled while it's red. The SMS templates are deliberately terse for this reason — when you edit one, the counter is protecting your church's SMS costs, not just formatting. Placeholders like [Name] count as typed; Preview SMS (below) shows the length once real names are filled in. Curly quotes (’ “ ”), long dashes (– —) and macrons (ā ē ī ō ū) are fine to type: Rostas swaps them for plain ones (' " - a e i o u) just before sending, and the counter already counts them as plain, so they cost nothing extra. <strong>Avoid emoji</strong> (smiley faces, praying hands and the like): Rostas can't swap them, and one emoji cuts the whole text's limit from 160 characters to 70. The counter shows this straight away (for example <em>62 / 70 · 1 credit (70 because of 🙏)</em>), and if the text is then over 70 characters, Save is blocked with a message naming the emoji to remove.</li>
+    <li><strong>Cost counter</strong> — SMS messages over 160 characters are split into two by carriers and charged as two texts. The counter below the textarea shows what the text will really cost, for example <em>122 / 160 · 1 credit</em>. It turns amber when you're within 20 characters of the limit and red as soon as the text would cost more than one credit, and the Save button is disabled while it's red. The SMS templates are deliberately terse for this reason — when you edit one, the counter is protecting your SMS costs, not just formatting. Placeholders like [Name] count as typed; Preview SMS (below) shows the length once real names are filled in. Curly quotes (’ “ ”), long dashes (– —) and macrons (ā ē ī ō ū) are fine to type: Rostas swaps them for plain ones (' " - a e i o u) just before sending, and the counter already counts them as plain, so they cost nothing extra. <strong>Avoid emoji</strong> (smiley faces, praying hands and the like): Rostas can't swap them, and one emoji cuts the whole text's limit from 160 characters to 70. The counter shows this straight away (for example <em>62 / 70 · 1 credit (70 because of 🙏)</em>), and if the text is then over 70 characters, Save is blocked with a message naming the emoji to remove.</li>
     <li><strong>Required placeholders</strong> — each template has a set of placeholders that must be present for it to work correctly. For example, the replacement request SMS must include [Link] — without it, the volunteer has nothing to tap. Missing placeholders are shown in red below the textarea. Save is blocked until all required placeholders are present.</li>
     <li><strong>Preview SMS</strong> — click this button to see the template rendered with realistic sample values substituted in ([Name] → Sarah, [Role] → Welcome Team, [Date] → a sample date, [Link] → a sample link). This shows you exactly what a volunteer will read, with the characters and credits for that filled-in text (links are counted at their real length). Longer names or roles than the samples can push a text near the limit into two credits, so leave some room. It does not send a real SMS.</li>
   </ul>
@@ -4439,7 +4574,9 @@
     All placeholder names use square brackets: [Name], [Role], [Date], [Link], [OrgName], [Deadline]. Never use curly braces — {name} will not be substituted.
   </div>
 
-  <p>Message wording lives in three categories: <strong>SMS</strong> (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder), <strong>App</strong> (the matching app notifications), and <strong>Email wording</strong> (roster email intro, arrival note and sign-off; reminder email opening, can't-make-it text and sign-off; swap email). The protections above apply to every text template.</p>
+  <p>Message wording lives in three categories: <strong>SMS</strong> (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder), <strong>App</strong> (the matching app notifications), and <strong>Email wording</strong> (roster email intro, arrival note and sign-off; reminder email opening, can't-make-it text and sign-off; swap email; still needed email). The protections above apply to every text template.</p>
+
+  <p><strong>Still needed email</strong> (under Email wording) is the email sent when a replacement chain runs out, to the people who didn't reply in time (see <a href="#d-still-needed">When nobody says yes</a>). It has three rows: a <strong>Still needed email</strong> switch to turn it on or off (it starts on), the <strong>subject</strong>, which must include [Role] and [Date], and the <strong>wording</strong>, which must include [Name], [Role], [Date] and [Link]. [Link] becomes a green <strong>Yes, I can help</strong> button. With the switch off, nobody gets the email, and you still get the "no replacement found" email.</p>
 
   <figure>
     <img src="settings-sms-templates-list.png" alt="The list of editable SMS and email message templates in Settings" class="screenshot" width="705" height="422" loading="lazy" decoding="async">
@@ -4461,7 +4598,7 @@
         <tr><td><code>[Name]</code></td><td>The volunteer's first name</td></tr>
         <tr><td><code>[Role]</code></td><td>The role they've been assigned to</td></tr>
         <tr><td><code>[Date]</code></td><td>The rostered date</td></tr>
-        <tr><td><code>[Link]</code></td><td>A personalised link to accept or decline. Used in both email and SMS templates</td></tr>
+        <tr><td><code>[Link]</code></td><td>A personalised link to accept or decline. Used in both email and SMS templates. In the still needed email it becomes a <strong>Yes, I can help</strong> button</td></tr>
         <tr><td><code>[Deadline]</code></td><td>The time by which they need to respond</td></tr>
         <tr><td><code>[OrgName]</code></td><td>Your organisation name from Settings</td></tr>
       </tbody>
@@ -4487,7 +4624,7 @@
         <tr><th>Pack</th><th>Texts</th><th>Roughly lasts</th></tr>
       </thead>
       <tbody>
-        <tr><td>NZ$31.25</td><td>250 texts</td><td>A couple of months for a typical church</td></tr>
+        <tr><td>NZ$31.25</td><td>250 texts</td><td>A couple of months for a typical organisation</td></tr>
         <tr><td>NZ$62.50</td><td>500 texts</td><td>Around four to six months</td></tr>
         <tr><td>NZ$93.75</td><td>750 texts</td><td>Most of a year</td></tr>
         <tr><td>NZ$125.00</td><td>1,000 texts</td><td>About a year</td></tr>
@@ -4684,7 +4821,7 @@
     <li><strong>Is it quiet hours?</strong> The chain waits overnight and carries on in the morning.</li>
     <li><strong>Is the roster paused, or SMS turned off?</strong> Check Builds → ⋯ and System Status.</li>
     <li><strong>Has the hourly text limit been reached?</strong> Rostas sends up to 300 texts an hour. If a busy hour reaches that, the chain waits and asks the same person once the hour opens up, rather than skipping them. Message Logs shows <em>Hourly text limit reached</em>.</li>
-    <li><strong>Has everyone been asked?</strong> When the list runs out, Rostas emails that roster's coordinator (or your Organisation email). Check your inbox. Someone who was asked can still <a href="#d-late-yes">say yes late</a> while the slot is open.</li>
+    <li><strong>Has everyone been asked?</strong> When the list runs out, the card turns purple and Rostas emails that roster's coordinator (or your Organisation email). If the service is more than 48 hours away, that email waits until 48 hours before (see <a href="#d-still-needed">When nobody says yes</a>). Someone who was asked can still <a href="#d-late-yes">say yes late</a> while the slot is open.</li>
     <li>Don't wait: click the card and choose <strong>Pick replacement</strong> (see <a href="#d-replace">Choosing a replacement yourself</a>). Once the slot is filled, the chain stops. If the original volunteer can come after all, choose <strong>Keep … stop requests</strong> (it shows their name).</li>
   </ol>
 
@@ -4694,9 +4831,9 @@
   <h3 class="sub-title" id="f-unable-to-open">“Sorry, unable to open the file at this time”</h3>
   <p>This Google message almost always means your browser is signed in to <strong>more than one Google account</strong>. Google can't tell which account should open Rostas, and you may see <code>u/1/</code> in the address bar. Rostas itself is fine.</p>
   <ul>
-    <li><strong>Every day:</strong> open Rostas from its icon in your Church profile (see <a href="#b-desktop-app">Put Rostas on your desktop</a>). That profile has only the church account in it, so the problem can't happen.</li>
+    <li><strong>Every day:</strong> open Rostas from its icon in your Rostas profile (see <a href="#b-desktop-app">Put Rostas on your desktop</a>). That profile has only your organisation's account in it, so the problem can't happen.</li>
     <li><strong>Right now, as a one-off:</strong> open the link in a private window (Chrome: <strong>Ctrl+Shift+N</strong> on Windows, <strong>⌘+Shift+N</strong> on a Mac) and paste the address there.</li>
-    <li>Deleting <code>u/1/</code> from the address doesn't help: Chrome puts it straight back. Signing in to the church account first doesn't help either.</li>
+    <li>Deleting <code>u/1/</code> from the address doesn't help: Chrome puts it straight back. Signing in to your organisation's account first doesn't help either.</li>
   </ul>
 
   <h3 class="sub-title" id="f-contact">When to contact tech support</h3>
@@ -4755,7 +4892,9 @@
         <tr><td><strong>Remind</strong></td><td>A button in Messages and replies: sends a message or poll again, with “Reminder:” in front, to just the people who haven't answered. See <a href="#e-message-box">Seeing the replies</a>.</td></tr>
         <tr><td><strong>Replacement</strong></td><td>Someone covering a slot for a volunteer who can't make it. Rostas finds one through the chain, or you choose one yourself. See <a href="#d-replace">Choosing a replacement yourself</a>.</td></tr>
         <tr><td><strong>Roster</strong></td><td>One kind of rota, such as Sunday Service or Welcome Team, with its own roles, dates and volunteers. Each appears as a row on the Builds dashboard and a tab on the Board.</td></tr>
+        <tr><td><strong>Roster coordinator</strong></td><td>Someone with their own link, for just the rosters they look after. The <strong>main coordinator</strong> has the main link, which opens everything. See <a href="#f-coord-link">Giving them their own link</a>.</td></tr>
         <tr><td><strong>Season</strong></td><td>The whole span of dates a roster runs for. <strong>Fixed term</strong> seasons have an end date; <strong>Perpetual</strong> ones roll forward with no end. Each build covers the next part of the season. See <a href="#c-frequency-season-type">Season type</a>.</td></tr>
+        <tr><td><strong>Standard wording</strong></td><td>What a roster's emails say when it has no wording of its own. See <a href="#f-roster-settings">Settings for each roster</a>.</td></tr>
         <tr><td><strong>Test mode</strong></td><td>A switch (SMS, Email and App push each have one) that sends every message to you instead of to volunteers, so you can try things safely. Each is the last row of its section in Settings. See <a href="#f-quick-controls">Test modes and on/off switches</a>.</td></tr>
         <tr><td><strong>Unfilled</strong></td><td>A red card: no one could be found for that slot. It needs you.</td></tr>
       </tbody>
@@ -4763,7 +4902,7 @@
   </div>
 
   <h2 class="section-title" id="appendix-connectors-intro">Connectors</h2>
-  <p>Most organisations get their volunteers into Rostas by <a href="#e-import">importing a spreadsheet</a> — it works for everyone and needs nothing more than a list of names. But if your church or organisation already keeps its people in another system, or in a Google Sheet it keeps up to date, a <strong>connector</strong> can sync them into Rostas automatically, so you don't maintain two lists by hand.</p>
+  <p>Most organisations get their volunteers into Rostas by <a href="#e-import">importing a spreadsheet</a> — it works for everyone and needs nothing more than a list of names. But if your organisation already keeps its people in another system, or in a Google Sheet it keeps up to date, a <strong>connector</strong> can sync them into Rostas automatically, so you don't maintain two lists by hand.</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
@@ -4802,7 +4941,7 @@
   <p>Once Infoodle is connected, new and updated contacts flow in on their own — a volunteer added in Infoodle appears in your Profiles list without a re-import, and a changed phone number or email updates itself.</p>
 
   <h3 class="sub-title" id="appendix-infoodle-details">Where to find your Infoodle details</h3>
-  <p>Rostas needs three things to connect: the <strong>address</strong> of your Infoodle site, a <strong>Client ID</strong> and a <strong>Client secret</strong>. You find all three in Infoodle itself — you don't need to contact Rostas or Infoodle support. In many churches the Rostas coordinator and the person who administers Infoodle are the same person; if that's not you, ask that person to follow these steps (or to sit with you while you do).</p>
+  <p>Rostas needs three things to connect: the <strong>address</strong> of your Infoodle site, a <strong>Client ID</strong> and a <strong>Client secret</strong>. You find all three in Infoodle itself — you don't need to contact Rostas or Infoodle support. In many organisations the Rostas coordinator and the person who administers Infoodle are the same person; if that's not you, ask that person to follow these steps (or to sit with you while you do).</p>
   <ul>
     <li><strong>Infoodle address</strong> — the web address you use to log in to Infoodle, followed by <code>/apiv2</code>. For example, if you log in at <code>https://yourchurch.infoodle.com</code>, the address to enter is <code>https://yourchurch.infoodle.com/apiv2</code>.</li>
     <li><strong>Client ID</strong> — the <strong>username you normally log in to Infoodle with</strong>.</li>
@@ -4811,7 +4950,7 @@
         <li>Log in to Infoodle with the login you want Rostas to use.</li>
         <li>On your <strong>Dashboard</strong>, choose <strong>My Account</strong>. (To do this for someone else's login, open that person's own profile, click the settings cog and choose <strong>Settings</strong>.)</li>
         <li>Scroll to <strong>API Credentials</strong> at the bottom of the page and generate your secret. Infoodle shows a warning first — read it, then continue.</li>
-        <li><strong>Copy the secret somewhere safe straight away.</strong> It gives access to your church's Infoodle data, so keep it private and don't email it around.</li>
+        <li><strong>Copy the secret somewhere safe straight away.</strong> It gives access to your organisation's Infoodle data, so keep it private and don't email it around.</li>
         <li>When you're back on the My Account page, the <strong>Client secret</strong> box now holds the number. Select <strong>Authorise</strong> to finish.</li>
       </ol>
     </li>
@@ -4842,7 +4981,7 @@
 
   <h3 class="sub-title" id="appendix-infoodle-groups">Which people are synced</h3>
   <p>Rostas syncs the people in your Infoodle <strong>groups with “Roster” in the name</strong> — for example “Sunday Roster” or “Music Roster”. To add someone to Rostas, add them to one of those groups in Infoodle. If you press <em>Save and test connection</em> and no group has “Roster” in its name yet, Rostas tells you to rename the groups your volunteers belong to, and then press Sync now.</p>
-  <p>If your church was set up with a fixed list of group numbers (under <strong>Advanced → Infoodle group IDs</strong>), Rostas keeps using exactly that list, and the panel says so. Clear that setting if you would rather use the “Roster” name rule.</p>
+  <p>If your organisation was set up with a fixed list of group numbers (under <strong>Advanced → Infoodle group IDs</strong>), Rostas keeps using exactly that list, and the panel says so. Clear that setting if you would rather use the “Roster” name rule.</p>
 
   <p>When someone is archived or deleted in Infoodle, or taken out of every Roster group, Rostas doesn't delete them out from under you. It makes them inactive and flags them in the Profiles list (a <strong>Gone from Infoodle</strong> chip and a red banner), so you can confirm they should go and delete them here deliberately — protecting you from losing a volunteer's history by accident (see <a href="#e-bulk-delete">Deleting several volunteers</a>). If they come back in Infoodle, the flag clears on the next sync.</p>
 
@@ -4856,7 +4995,7 @@
     <li>Sign in to Planning Center and approve the connection, then return to the Rostas tab. The panel says <em>Waiting for you to sign in…</em> and changes to <strong>Connected to</strong> your organisation's name as soon as you finish.</li>
     <li>Press <strong>Use Planning Center for volunteers</strong> and confirm.</li>
   </ol>
-  <p>Your church needs its Rostas licence key in place before the sign-in will work; if the panel says so, contact <a href="mailto:support@rostas.app">support@rostas.app</a>.</p>
+  <p>Your organisation needs its Rostas licence key in place before the sign-in will work; if the panel says so, contact <a href="mailto:support@rostas.app">support@rostas.app</a>.</p>
 
   <figure>
     <img src="settings-volunteer-database-planning-center.png" alt="Volunteer database panel with Planning Center chosen and connected, showing a Disconnect button and a Use Planning Center for volunteers button" class="screenshot" width="658" height="665" loading="lazy" decoding="async">
@@ -4871,7 +5010,7 @@
   <p>To stop using Planning Center, open the panel and press <strong>Disconnect</strong>. Rostas asks you to confirm, and reminds you that volunteers already in Rostas stay exactly as they are.</p>
 
   <h2 class="section-title" id="appendix-google-sheet">Google Sheet</h2>
-  <p>If your church keeps its volunteer list in an ordinary spreadsheet, Rostas can follow it. Keep editing the sheet as you do now; every night, and whenever you press <strong>Sync now</strong>, Rostas brings across new people and changed names, mobiles and emails.</p>
+  <p>If your organisation keeps its volunteer list in an ordinary spreadsheet, Rostas can follow it. Keep editing the sheet as you do now; every night, and whenever you press <strong>Sync now</strong>, Rostas brings across new people and changed names, mobiles and emails.</p>
 
   <h3 class="sub-title" id="appendix-sheet-layout">How your sheet should look</h3>
   <ul>
@@ -5066,6 +5205,7 @@
 "d-replace-search": ["search for a name","find person to cover"],
 "d-cross-roster": ["someone from another team","borrow a volunteer","music person cover Sunday"],
 "d-two-roles": ["two roles same day","double up","cover two jobs"],
+"d-still-needed": ["still needed email","nobody said yes","no one said yes","chain ran out","subs exhausted","no replacement found email","48 hours","held email","didn't reply in time","7 days","asked recently"],
 "d-late-yes": ["late yes","late reply","changed their mind","claim an open slot","open slot sign-up","link after the chain finished","is covering email","someone else has already stepped in","texted yes back"],
 "d-sms-chain": ["replacement chain","who gets asked to cover","texts asking for cover","chain order"],
 "d-search": ["one person's dates","when am I on","highlight a volunteer","find someone on the board"],
@@ -5083,6 +5223,10 @@
 "f-holidays-nz": ["anniversary day","regional holiday","New Zealand region","Canterbury","Auckland anniversary"],
 "f-holidays-au": ["Australian state","Australian holidays","NSW","Victoria"],
 "f-roster-coordinator": ["different coordinator","music director runs roster","second coordinator","someone else manages a roster"],
+"f-coord-link": ["roster coordinator","limited access","personal link","add a coordinator","give someone access to one roster","share with another coordinator","coordinator lost their link","permissions"],
+"f-coord-can": ["what can a roster coordinator see","greyed out roster","why is a roster grey","coordinator can't delete"],
+"f-new-main-link": ["new main link","someone left","stop an old link","change the coordinator link","reset the link"],
+"f-roster-settings": ["roster settings","settings for one roster","standard wording","standard list","arrival note for one roster","different role on consecutive weeks","same role two weeks in a row","short event","camp","build days ahead","turn off early turns"],
 "f-sms-templates": ["text wording","sms settings","turn off texts"],
 "f-reminder-mode": ["day before reminder","who gets reminders","reminder texts"],
 "f-wording": ["change message wording","edit text template","customise messages"],

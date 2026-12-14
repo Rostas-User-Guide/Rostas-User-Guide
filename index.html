@@ -1146,7 +1146,7 @@
         <li><a href="#c-manage-roles" data-job>Add or change a role</a></li>
         <li><a href="#f-coord-link" data-job>Let someone look after just one roster</a></li>
         <li><a href="#f-roster-settings" data-job>Give one roster its own settings or email wording</a></li>
-        <li><a href="#f-credits" data-job>Buy more text credits</a></li>
+        <li><a href="#f-credits-buy" data-job>Buy more text credits</a></li>
       </ul>
     </div>
     <div class="howdoi-group">
@@ -2713,7 +2713,7 @@
   </div>
 
   <h2 class="section-title" id="e-volunteer-app">The Rostas App</h2>
-  <p>Rostas has an installable app — technically a "Progressive Web App", not something from an app store — at <b>mobile.rostas.app</b>. It's a front end for exactly the same data volunteers already see by link: nothing changes about what Rostas does, only how it's reached.</p>
+  <p>Rostas has an app for volunteers' phones, at <b>mobile.rostas.app</b>. Each volunteer can install it from their own link, without going to an app store (see <a href="#e-volunteer-app-install">How volunteers install it</a>). It's a front end for exactly the same data volunteers already see by link: nothing changes about what Rostas does, only how it's reached.</p>
   <p>Across the top of every screen is a navy header: the <strong>R</strong> button (tap it from anywhere to go back to Home), your <strong>organisation's name</strong>, and a three-line <strong>Menu</strong> button on the right. The Menu holds <strong>News</strong>, <strong>Podcasts</strong> and <strong>Settings</strong>; News and Podcasts only appear once your organisation has filled in their addresses (see <a href="#f-app-content">News and podcasts in the app</a>).</p>
 
   <div class="tbl-wrap">
@@ -2820,7 +2820,7 @@
 
   <figure>
     <img src="app-install-prompt-android.png" alt="Android Chrome install prompt card inside the Rostas app" class="screenshot-mid screenshot-app" width="864" height="1939" loading="lazy" decoding="async">
-    <figcaption>The Android install prompt — one tap installs the app, no app store involved.</figcaption>
+    <figcaption>The Android install prompt — one tap installs the app from the volunteer's own link.</figcaption>
   </figure>
 
   <figure>
@@ -4641,6 +4641,14 @@
     <strong>Your first 20 SMS credits are free.</strong> Every new Rostas subscription starts with 20 credits so you can try texts straight away. After that, texts use prepaid credits: buy a pack from the Buy SMS Credits page whenever your balance runs low.
   </div>
 
+  <h3 class="sub-title" id="f-credits-buy">Where to buy more credits</h3>
+  <ol class="steps">
+    <li>In the bottom left corner of the sidebar, click the round icon with your organisation's initials, next to its name. Your account panel opens. <strong>Balance</strong>, under SMS credits, shows how many texts you have left.</li>
+    <li>Click <strong>Top up SMS →</strong>. The Buy SMS Credits page opens.</li>
+    <li>Click <strong>Buy</strong> under the pack you want. The secure payment page opens in a new tab.</li>
+  </ol>
+  <p>When you're running low, a banner also appears on the Builds dashboard. Click it to open the same account panel. Only the main coordinator can buy credits.</p>
+
   <figure>
     <img src="crops/buy-credits.png" data-full="buy-credits.png" alt="The Buy SMS Credits page showing four packs — 250, 500, 750 and 1,000 texts" class="screenshot crop" width="698" height="230" loading="lazy" decoding="async">
     <figcaption>The Buy SMS Credits page — four prepaid packs. The large number is how many texts the pack buys; the price is below it. Credits never expire.</figcaption>
@@ -4790,7 +4798,7 @@
 
   <h3 class="sub-title" id="f-no-sms-anyone">“Nobody is getting texts”</h3>
   <ol>
-    <li><strong>Are you out of credits?</strong> System Status says “You're out of SMS credits”. Buy a pack; texts start again straight away. See <a href="#f-credits">SMS Credits</a>.</li>
+    <li><strong>Are you out of credits?</strong> System Status says “You're out of SMS credits”. Buy a pack; texts start again straight away. See <a href="#f-credits-buy">Where to buy more credits</a>.</li>
     <li><strong>Is SMS turned off, or SMS test mode on?</strong> Both show in System Status, and the switches are the last two rows of the <a href="#f-quick-controls">SMS section</a> in Settings.</li>
     <li><strong>Is it quiet hours?</strong> Texts resume when they end.</li>
     <li><strong>Is your subscription paid?</strong> If a payment has failed, texts pause until it's sorted. Emails and app notifications keep working throughout.</li>
@@ -5259,7 +5267,8 @@
 "f-reminder-mode": ["day before reminder","who gets reminders","reminder texts"],
 "f-wording": ["change message wording","edit text template","customise messages"],
 "f-placeholders": ["placeholders","square brackets","name in message"],
-"f-credits": ["buy text credits","out of credits","how much do texts cost","top up SMS","free credits"],
+"f-credits": ["out of credits","how much do texts cost","free credits"],
+"f-credits-buy": ["buy text credits","buy more credits","top up SMS","out of credits","account panel"],
 "f-quick-controls": ["test mode","on off switches","send all texts to me","email test mode","turn off emails"],
 "f-advanced": ["advanced settings","quiet hours","locked settings"],
 "f-checklist": ["setup checklist","what is left to set up"],

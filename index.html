@@ -5893,7 +5893,7 @@
       }).then(function(res) { return res.json(); }).then(function(r) {
         if (run !== askRun) return; // closed, or a newer question was asked
         if (!r || !r.ok) showAnswer((r && ASK_MESSAGES[r.reason]) || sorry);
-        else if (!r.found) showAnswer('The guide doesn’t seem to cover that. Try other words, or email info@rostas.app and we’ll help.');
+        else if (!r.found) showAnswer('The guide doesn’t seem to cover that. Try other words, or email support@rostas.app and we’ll help.');
         else showAnswer(r.answer, r.sections);
       }).catch(function() { if (run === askRun) showAnswer(sorry); });
     }

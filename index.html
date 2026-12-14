@@ -1476,7 +1476,7 @@
   <p>Click <strong>Next →</strong> when all required fields are filled. The button stays disabled until everything is valid.</p>
 
   <h3 class="sub-title" id="b-step2">Step 3 — Your Details</h3>
-  <p>Step 3 captures the primary coordinator's contact details. These are used for the SMS test send, error alerts, and the bottom of the coordinator app sidebar.</p>
+  <p>Step 3 captures your contact details, as the <strong>main coordinator</strong>. These are used for the SMS test send, error alerts, and the bottom of the coordinator app sidebar.</p>
 
   <figure>
     <img src="setup-step2-details.png" alt="Setup wizard Step 3 — Your Details, showing name, email and mobile fields" class="screenshot-mid" width="800" height="888" loading="lazy" decoding="async">
@@ -1808,7 +1808,7 @@
     <strong>Setup checklist before your first build:</strong>
     <ul style="margin:0.5rem 0 0 0;padding-left:1.2rem;">
       <li>✓ Organisation name set</li>
-      <li>✓ Coordinator contact details set</li>
+      <li>✓ Main coordinator contact details set</li>
       <li>✓ SMS test confirmed working</li>
       <li>Sample Music roster tried and removed (<a href="#b-tour">Getting Acquainted</a>)</li>
       <li>First roster set up with New Roster: volunteers in, and each one's profile set up</li>
@@ -1818,7 +1818,7 @@
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <strong>Your copy starts in test mode.</strong> A new copy of Rostas has <strong>SMS test mode</strong> and <strong>Email test mode</strong> switched on, so nothing reaches a volunteer while you set up and try things out: texts go to the coordinator's phone and emails come to you. The <a href="#f-system-status">Status</a> page shows an amber warning for each one while it's on. Leave them on while you import volunteers and try a build. <strong>Turn them off just before you send your first real roster</strong> (<a href="#c-rebuild-step6">Step 6 — Notify</a>): click <strong>Turn off test mode</strong> beside each warning on the Status page, or switch them off in Settings (each is the last row of its section: <a href="#f-quick-controls">SMS, Email and App</a>). While a test mode is on, every volunteer's message for that channel comes to you instead.
+    <strong>Your copy starts in test mode.</strong> A new copy of Rostas has <strong>SMS test mode</strong> and <strong>Email test mode</strong> switched on, so nothing reaches a volunteer while you set up and try things out: texts go to the main coordinator's phone and emails come to you. The <a href="#f-system-status">Status</a> page shows an amber warning for each one while it's on. Leave them on while you import volunteers and try a build. <strong>Turn them off just before you send your first real roster</strong> (<a href="#c-rebuild-step6">Step 6 — Notify</a>): click <strong>Turn off test mode</strong> beside each warning on the Status page, or switch them off in Settings (each is the last row of its section: <a href="#f-quick-controls">SMS, Email and App</a>). While a test mode is on, every volunteer's message for that channel comes to you instead.
   </div>
 
   <!-- 4 Nov 2026: Getting started. A first roster built on half-finished profiles
@@ -2843,7 +2843,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Cost and test mode.</strong> A text uses one text from your SMS allowance, like any other text Rostas sends. The email costs nothing. While SMS test mode is on in Settings, the text goes to the coordinator's phone instead of the volunteer's, and the confirmation says <strong>TEST MODE</strong>. Email test mode works the same way.
+    <strong>Cost and test mode.</strong> A text uses one text from your SMS allowance, like any other text Rostas sends. The email costs nothing. While SMS test mode is on in Settings, the text goes to the main coordinator's phone instead of the volunteer's, and the confirmation says <strong>TEST MODE</strong>. Email test mode works the same way.
   </div>
 
     <!-- ══ PART D ══════════════════════════════════════ -->
@@ -4111,7 +4111,7 @@
         <tr><td>If they accept — slot is filled, original volunteer released</td><td>As soon as they reply</td></tr>
         <tr><td>If they decline or don't respond — next volunteer is contacted</td><td>After 2 hours (normal), 30 min (urgent, within 24 hours of the first rostered role) or 10 min (within 2 hours) — counted from when the request went out, and measured against the roster's start time (Settings → Timing &amp; behaviour → <em>Roster</em> — first rostered role starts at)</td></tr>
         <tr><td>If no one accepts — on the Board the card turns purple (<strong>Subs exhausted</strong>), and the people who didn't reply in time get one "still needed" email (see <a href="#d-still-needed">When nobody says yes</a>)</td><td>As soon as the list runs out</td></tr>
-        <tr><td>The "no replacement found" email — to that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or your own Coordinator email if that's blank</td><td>When the list runs out, if the service is within 48 hours. Otherwise it waits until 48 hours before</td></tr>
+        <tr><td>The "no replacement found" email — to that roster's own coordinator if it has one (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>); otherwise your Organisation email (Settings → Organisation), or the Main coordinator email if that's blank</td><td>When the list runs out, if the service is within 48 hours. Otherwise it waits until 48 hours before</td></tr>
         <tr><td>If someone who was asked says yes late — they're rostered in, as long as the slot is still open (see <a href="#d-late-yes">When someone says yes late</a>)</td><td>Any time until the day has passed</td></tr>
       </tbody>
     </table>
@@ -4321,7 +4321,7 @@
   <h2 class="section-title" id="f-categories">Settings Categories</h2>
   <ul>
     <li><strong>Organisation</strong> — your organisation's name, tagline, country calling code, contact email, website, volunteer-facing logo, and the logo shown at the top of reminder emails (Email logo URL). The organisation name is the most important field: it appears in every SMS and email sent to volunteers as [OrgName]. Every email Rostas sends also comes from this name. Get this right first.</li>
-    <li><strong>Coordinator Contacts</strong> — your name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The last row, <strong>Roster coordinators</strong>, is where you give someone <a href="#f-coord-link">their own link</a>. The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
+    <li><strong>Coordinator Contacts</strong> — the main coordinator's name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The last row, <strong>Roster coordinators</strong>, is where you give someone <a href="#f-coord-link">their own link</a>. The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
     <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below. The last two rows are the switches <strong>SMS enabled</strong> and <strong>SMS test mode</strong> (see <a href="#f-quick-controls">Test modes and on/off switches</a>).</li>
     <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are two addresses: <strong>News sheet address</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app. The last row is <strong>App push test mode</strong>.</li>
     <li><strong>Email wording</strong> — the text blocks in roster, reminder and swap emails (intro, arrival note, sign-offs), and the <strong>Still needed email</strong> with its on/off switch (see <a href="#d-still-needed">When nobody says yes</a>). Each roster can have its own version of some of these (see <a href="#f-roster-settings">Settings for each roster</a>). The last row is <strong>Email test mode</strong>.</li>
@@ -4398,8 +4398,8 @@
     <li>Do the same for <strong>Music coordinator email</strong>, and the mobile if you want it. Anything left blank uses your details.</li>
   </ol>
   <figure>
-    <img src="crops/settings-coordinator-contacts.png" data-full="settings-coordinator-contacts.png" alt="Settings, Coordinator Contacts: the main coordinator's details, then the Sunday coordinator tiles with the Sunday coordinator name panel open" class="screenshot crop" width="1209" height="444" loading="lazy" decoding="async">
-    <figcaption>Settings → Coordinator Contacts. Your own details come first; each roster's tiles follow. Leave a roster's tiles blank and you look after it.</figcaption>
+    <img src="crops/settings-coordinator-contacts.png" data-full="settings-coordinator-contacts.png" alt="Settings, Coordinator Contacts: the main coordinator's name, email and mobile, then the Sunday coordinator's tiles with the Sunday coordinator name panel open, then Roster coordinators" class="screenshot crop" width="1234" height="464" loading="lazy" decoding="async">
+    <figcaption>Settings → Coordinator Contacts. The main coordinator's details come first; each roster's tiles follow. Leave a roster's tiles blank and the main coordinator looks after it.</figcaption>
   </figure>
   <p>From then on, for that roster only:</p>
   <ul>
@@ -4512,7 +4512,7 @@
 
   <div class="callout callout-warn">
     <span class="callout-icon">⚠️</span>
-    <p><strong>SMS test mode</strong> (last row of the SMS section) — when true, every SMS that would go to a volunteer is redirected to the coordinator mobile instead. The message is prefixed with [TEST - would go to candidate]. Use this while setting up or testing replacement chains. Turn it off before your first real roster cycle. The System Status card shows an amber warning when test mode is on.</p>
+    <p><strong>SMS test mode</strong> (last row of the SMS section) — when true, every SMS that would go to a volunteer is redirected to the Main coordinator mobile instead. The message is prefixed with [TEST - would go to candidate]. Use this while setting up or testing replacement chains. Turn it off before your first real roster cycle. The System Status card shows an amber warning when test mode is on.</p>
   </div>
 
   <p><strong>Quiet hours</strong> — SMS quiet hours start and end (Settings → Timing &amp; behaviour) are set as times of day, e.g. 9:00 PM and 8:00 AM. Rostas will not send any SMS outside this window, including replacement chain advances. If a replacement request hits quiet hours, it waits until the quiet period ends before texting the next candidate. The default is 9pm–8am.</p>
@@ -4647,8 +4647,8 @@
       </thead>
       <tbody>
         <tr><td>SMS enabled</td><td>SMS, second-last row</td><td>Master switch for all SMS. Off = no SMS anywhere in the system</td><td>On</td></tr>
-        <tr><td>SMS test mode</td><td>SMS, last row</td><td>Sends every text to the coordinator's phone instead of the volunteer. Use for testing.</td><td>Off</td></tr>
-        <tr><td>Email test mode</td><td>Email, last row</td><td>Sends every volunteer email to you instead (your Coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>Off</td></tr>
+        <tr><td>SMS test mode</td><td>SMS, last row</td><td>Sends every text to the main coordinator's phone instead of the volunteer. Use for testing.</td><td>Off</td></tr>
+        <tr><td>Email test mode</td><td>Email, last row</td><td>Sends every volunteer email to you instead (the Main coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>Off</td></tr>
         <tr><td>App push test mode</td><td>App, last row</td><td>Sends every app notification to the coordinator's own app instead. Use for testing.</td><td>Off</td></tr>
         <tr><td>Roster active (one per roster)</td><td>Advanced, last rows</td><td>Shows or hides a roster on the Builds dashboard and the Board. Doesn't stop its reminders — use Pause roster for that.</td><td>On</td></tr>
       </tbody>
@@ -4723,7 +4723,7 @@
       </thead>
       <tbody>
         <tr><td>Organisation name set</td><td><code>ORGANISATION_NAME</code> is not blank</td></tr>
-        <tr><td>Coordinator contact set</td><td>Your name and mobile are set, and an email (yours or the Organisation email)</td></tr>
+        <tr><td>Main coordinator contact set</td><td>Your name and mobile are set, and an email (yours or the Organisation email)</td></tr>
         <tr><td>SMS verified</td><td>SMS is set up for your organisation (by Rostas) and SMS enabled is on</td></tr>
         <tr><td>Logo added</td><td><code>VOLUNTEER_LOGO_URL</code> is set</td></tr>
         <tr><td>SMS test mode off</td><td><code>SMS_TEST_MODE</code> is not true</td></tr>

@@ -310,8 +310,8 @@
     },
     "settings-coordinator-contacts": {
       "src": "settings-coordinator-contacts.png",
-      "box": [0, 0, 1612, 592],
-      "highlights": [[3, 416, 962, 588]]
+      "box": [0, 0, 1645, 619],
+      "highlights": [[6, 302, 978, 532]]
     },
     "settings-panel-sms": {
       "src": "settings-panel-sms.png",

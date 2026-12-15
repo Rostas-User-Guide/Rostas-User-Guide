@@ -543,7 +543,7 @@
 
   /* Search */
   #search-wrap {
-    padding: 0.75rem 1.2rem 0.6rem;
+    padding: 0 1.2rem 0.6rem; /* with #toc's 0.8rem, half the old gap under the header line */
     position: relative;
   }
 
@@ -622,7 +622,8 @@
   #search-empty { padding: 0.8rem 1rem; font-size: 12px; color: #55657a; text-align: center; }
 
   /* Ask AI: last choice in the search list, and the answer panel */
-  .sr-ask { position: sticky; bottom: 0; background: #fff; border-top: 2px solid #b9cce4; }
+  .sr-ask { position: sticky; bottom: 0; z-index: 1; background: #fff; border-top: 2px solid #b9cce4; box-shadow: 0 -6px 12px rgba(26,46,74,0.18); }
+  .sr-item.sr-visited:not(.sr-active) { background: #e8eef7; border-left-color: #8a9bb3; }
   .sr-ask .sr-snippet { white-space: normal; }
   .sr-ask .sr-title { overflow-wrap: anywhere; }
   #ask-panel {
@@ -5718,7 +5719,21 @@
       resultsEl.classList.toggle('open', open);
       input.setAttribute('aria-expanded', open ? 'true' : 'false');
       if (!open) input.removeAttribute('aria-activedescendant');
+      if (open) fitResults();
     }
+
+    // Keep the bottom of the list (and so the Ask AI choice, which sticks
+    // to it) on screen: never taller than the room left below the box.
+    function fitResults() {
+      if (!resultsEl.classList.contains('open')) return;
+      var vh = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+      var room = Math.floor(vh - resultsEl.getBoundingClientRect().top - 12);
+      resultsEl.style.maxHeight = Math.max(160, Math.min(560, room)) + 'px';
+    }
+    window.addEventListener('resize', fitResults);
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', fitResults);
+    document.getElementById('sidebar').addEventListener('scroll', fitResults, { passive: true });
+    window.addEventListener('scroll', fitResults, { passive: true });
 
     var missTimer = null;
     function logMiss(query) {
@@ -5817,7 +5832,10 @@
       }
       // A shareable link to the section (no extra jump).
       if (history.replaceState) history.replaceState(null, '', '#' + r.id);
-      closeResults();
+      // The list stays open, so another result can be tried; the one just
+      // opened is shaded.
+      var opened = document.getElementById('sr-opt-' + idx);
+      if (opened) opened.classList.add('sr-visited');
     }
 
     // ── Ask AI ─────────────────────────────────────────────────────────

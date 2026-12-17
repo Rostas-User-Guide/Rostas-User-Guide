@@ -12,6 +12,10 @@ every time instead:
     poster, url(...)), which is also everything generate_docx.js embeds
   - every original screenshot crops.json crops from (make_crops.py needs them)
   - everything in crops/
+  - the app pictures the coordinator app's Communications Preview page
+    (Phase10_TemplatePreview.js) loads from this repo's main branch
+    (17 Dec 2026: app-respond-modal.png was removed on 2 Nov because only
+    that page used it, and the page showed a broken image)
 Non-image files (scripts, HTML, the DOCX/PDF) are never touched.
 """
 import json
@@ -21,6 +25,13 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Loaded by the Communications Preview page in the coordinator app, not by index.html.
+USED_ELSEWHERE = {
+    'app-respond-modal.png',
+    'app-home-screen.png',
+    'app-availability-pills.png',
+    'app-your-roster.png',
+}
 MEDIA = re.compile(r'\.(png|jpe?g|gif|webp|svg|mp4)$', re.I)
 NAMED = re.compile(r'''[\w./ -]+?\.(?:png|jpe?g|gif|webp|svg|mp4)(?=['")\s])''', re.I)
 
@@ -36,6 +47,7 @@ def main():
     crops = json.load(open(os.path.join(HERE, 'crops.json')))['crops']
     keep |= {c['src'] for c in crops.values()}
     keep |= {'crops/' + n + '.png' for n in crops}
+    keep |= USED_ELSEWHERE
 
     files = tracked()
     keep |= {f for f in files if f.startswith('crops/')}

@@ -875,6 +875,7 @@
       <button class="toc-toggle" data-target="children-e-volunteer-app" aria-label="Toggle"><span class="arrow">›</span></button>
     </div>
     <div class="toc-children" id="children-e-volunteer-app">
+      <a class="toc-item toc-h2" href="#e-app-full-roster">The full roster, for coordinators</a>
       <a class="toc-item toc-h2" href="#e-volunteer-app-settings">App Settings</a>
       <a class="toc-item toc-h2" href="#e-volunteer-app-install">How volunteers install it</a>
       <a class="toc-item toc-h2" href="#e-send-app-link">Sending a volunteer their app link</a>
@@ -2724,7 +2725,7 @@
       </thead>
       <tbody>
         <tr><td><strong>Home</strong></td><td>A greeting; their latest notification shown as a message bubble with a one-tap <strong>Respond</strong> when it's a replacement request awaiting their answer (a message from you that asks for a reply shows <strong>Yes</strong> and <strong>No</strong> buttons, and a poll opens to be filled in; see <a href="#e-message">Messaging volunteers</a>); their next assignments under <strong>My Roster</strong>, each with a one-tap <strong>Can't make it</strong>; and a <strong>Future availability</strong> strip of upcoming weeks to scroll through.</td></tr>
-        <tr><td><strong>Your Roster</strong></td><td>Upcoming assignments. A pending assignment shows an amber <strong>Confirm</strong> pill (tap for a Yes/No sheet); any assignment can be released with the red <strong>Can't make it</strong> pill. The sheet that opens also offers <strong>I've found a replacement</strong> (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>). At the bottom, <strong>Add my dates to my calendar</strong> puts their dates in their own calendar (see <a href="#e-volunteer-calendar">Roster dates in a volunteer's own calendar</a>).</td></tr>
+        <tr><td><strong>Your Roster</strong></td><td>Upcoming assignments. A pending assignment shows an amber <strong>Confirm</strong> pill (tap for a Yes/No sheet); any assignment can be released with the red <strong>Can't make it</strong> pill. The sheet that opens also offers <strong>I've found a replacement</strong> (see <a href="#e-volunteer-found">When a volunteer has found their own replacement</a>). At the bottom, <strong>Add my dates to my calendar</strong> puts their dates in their own calendar (see <a href="#e-volunteer-calendar">Roster dates in a volunteer's own calendar</a>). Coordinators can also switch to the <a href="#e-app-full-roster">full roster</a>.</td></tr>
         <tr><td><strong>Your availability</strong></td><td>The same date-picker as the emailed availability form. Volunteers serving on more than one roster type see a pill per roster, showing that roster's dates. If two rosters share a date, one answer covers both.</td></tr>
         <tr><td><strong>News</strong> (Menu)</td><td>This week's news sheet, with the date it's for. The <em>In this Update</em> links at the top jump down the sheet; outside links open in the phone's browser.</td></tr>
         <tr><td><strong>Podcasts</strong> (Menu)</td><td><em>Sunday messages</em>: your latest recorded sermons, newest first, each with its title, speaker, date, approximate file size and a <strong>Play</strong> button. One plays at a time, with play and pause on the lock screen; leaving the Podcasts screen stops it. Nothing downloads until Play is tapped, and each file is large, so Wi-Fi is best.</td></tr>
@@ -2762,6 +2763,33 @@
     <img src="app-availability-pills.png" alt="Rostas app availability screen showing roster-type pills for a volunteer on two rosters" class="screenshot-mid screenshot-app" width="864" height="1939" loading="lazy" decoding="async">
     <figcaption>A volunteer serving on both Sunday and Nourish sees a pill for each, with that roster's dates. If the two share a date, one answer covers both.</figcaption>
   </figure>
+
+  <h3 class="sub-title" id="e-app-full-roster">The full roster, for coordinators</h3>
+  <p>Volunteers only see the dates they're on. If you're a coordinator, you can see everyone's: open <strong>Your Roster</strong> in the app and tap <strong>Full roster</strong> at the top. If you look after more than one roster, tap the one you want. <strong>My dates</strong> takes you back to your own.</p>
+
+  <figure>
+    <img src="app-full-roster.png" alt="Rostas app Full roster screen for the Sunday roster: My dates and Full roster buttons, Sunday and Music buttons, then each date with its roles, the people on them, one person awaiting and one gap" class="screenshot-mid screenshot-app" width="864" height="1939" loading="lazy" decoding="async">
+    <figcaption>The full roster. Your own name is green, and gaps have a dashed red outline.</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>awaiting</strong> means they haven't confirmed yet.</li>
+    <li><strong>needs cover</strong> means they can't make it, and nobody has taken their place yet.</li>
+    <li><strong>1 gap</strong> means the role needs one more person.</li>
+    <li><strong>Not sent yet</strong> means the date hasn't gone to volunteers. It may still change, so check before you tell anyone they're on.</li>
+  </ul>
+  <p>You can't change anything here. Use the <a href="#a-board">Roster Board</a> for that. You'll need an internet connection, because the full roster isn't saved on your phone.</p>
+
+  <p><strong>Who sees it:</strong></p>
+  <ul>
+    <li>The <strong>main coordinator</strong> sees every roster.</li>
+    <li>Someone who is <a href="#f-roster-coordinator">the coordinator for one roster</a>, or a <a href="#f-coord-link">roster coordinator with their own link</a>, sees just the rosters they look after.</li>
+  </ul>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">ℹ️</span>
+    <strong>No Full roster button?</strong> Check that the coordinator has a volunteer profile and has the app on their phone. Their name <strong>and</strong> email in their profile must both match what's in <strong>Settings → Coordinator Contacts</strong>. The email alone isn't enough, because families often share one.
+  </div>
 
   <h3 class="sub-title" id="e-volunteer-app-settings">App Settings</h3>
   <p>Volunteers open <strong>Settings</strong> from the <strong>Menu</strong> button (top right). It holds everything they can change about the app on their own phone:</p>
@@ -4439,7 +4467,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>This only sets who volunteers contact.</strong> It doesn't let that person into Rostas. To do that, give them their own link, below.
+    <strong>This doesn't let that person into Rostas.</strong> To do that, give them their own link, below. If you fill in both their name and email, and they match their volunteer profile, they can see that roster's <a href="#e-app-full-roster">full roster in the app</a>.
   </div>
 
   <h3 class="sub-title" id="f-coord-link">Giving them their own link</h3>
@@ -4485,6 +4513,7 @@
         <tr><td><strong>Add New Roster</strong></td><td>Works. A roster they add becomes theirs, and you can open it too.</td></tr>
         <tr><td><strong>Profiles</strong>, <strong>Messages</strong> and <strong>Insights</strong></td><td>Open, for everyone and every roster, because volunteers often serve on more than one. They can see and change people's details, but can't delete anyone.</td></tr>
         <tr><td><strong>Settings</strong></td><td>Opens <strong>Roster settings</strong>, a short page with only their own rosters' settings. See <a href="#f-roster-settings">Settings for each roster</a>.</td></tr>
+        <tr><td><strong>The app</strong></td><td>Shows the <a href="#e-app-full-roster">full roster</a> for their own rosters, to look at only.</td></tr>
         <tr><td><strong>Your account</strong>, licence and text credits</td><td>Main coordinator only.</td></tr>
         <tr><td><strong>Deleting or resetting a roster</strong></td><td>Main coordinator only. They can start over on a new roster they haven't finished setting up.</td></tr>
       </tbody>
@@ -5184,6 +5213,7 @@
 "e-volunteer-calendar": ["google calendar","apple calendar","iphone calendar","outlook","ical","ics","webcal","calendar feed","subscribe to roster","sync calendar","add to calendar"],
 "e-volunteer-old-links": ["old link","roster has changed message","tapped an old email"],
 "e-volunteer-app": ["phone app","volunteer app","mobile app","progressive web app"],
+"e-app-full-roster": ["see the whole roster on my phone","full roster","everyone on the roster in the app","coordinator app","all dates in the app","no full roster button"],
 "e-volunteer-app-settings": ["app settings","app notifications","turn off app notifications"],
 "e-volunteer-app-install": ["install app","add to home screen","get the app","iPhone install","Android install"],
 "e-send-app-link": ["send app link","text them the app","invite to app"],

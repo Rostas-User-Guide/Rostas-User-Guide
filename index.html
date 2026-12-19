@@ -3152,7 +3152,14 @@
     <figcaption>A past roster pasted in from a spreadsheet: a row for each date, a column for each role, and the names in the cells.</figcaption>
   </figure>
 
-  <p><strong>What Rostas can read.</strong> A table with a row (or column) of dates and a role name for each line, with the names of who served in the cells. Two people in one cell, such as "Ethan Doyle &amp; Rosa Benedetti", are both counted. If Rostas can't make sense of a pasted table, it tries once more with AI. If it still can't, it says how much it could read, so you can tidy the table and paste it again.</p>
+  <p><strong>What Rostas can read.</strong> A table with a row (or column) of dates and a role name for each line, with the names of who served in the cells. For a roster that runs most days, two other layouts work too: a row for each week with the days across the top, and a monthly calendar with the names under each date. Two people in one cell, such as "Ethan Doyle &amp; Rosa Benedetti", are both counted. If Rostas can't make sense of a pasted table, it tries once more with AI. If it still can't, it says how much it could read, so you can tidy the table and paste it again.</p>
+
+  <figure>
+    <img src="crops/new-roster-past-roster-daily.png" data-full="new-roster-past-roster-daily.png" alt="A shop roster pasted into the Your most recent roster box: a row for each week from 5 October to 23 November, columns for Monday to Saturday, and a first name in each cell, with the line Got it: 9 rows × 7 columns" class="screenshot crop" width="619" height="308" loading="lazy" decoding="async">
+    <figcaption>A shop roster with a row for each week. The date each week starts is in the first column.</figcaption>
+  </figure>
+
+  <p>If Rostas finds the days of the week but can't tell which dates they are, it says so. Write each week's date beside its row ("3 August"), or put the month and year above each calendar ("August 2026"), then paste it again. If the roster doesn't name a role, Rostas calls it <strong>Volunteer</strong>: rename it on Step 2.</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">🔒</span>
@@ -3162,7 +3169,7 @@
   <p>From there, each step shows a note beginning <strong>From your past roster</strong> that says what it filled in. Change anything that isn't right:</p>
   <ul>
     <li><strong>Step 2 — Roles:</strong> one role for each role in your past roster, for example "2 roles over 8 dates". <strong>Max</strong> is the usual number of people on a date. Check the minimums, rename or reorder the roles, and set a <strong>Starts</strong> time if you want one.</li>
-    <li><strong>Step 3 — Season:</strong> the day and how often, for example "Sunday on 100% of dates, weekly". You still choose <strong>First rostered role starts at</strong> (unless you gave a role a start time) and the start date.</li>
+    <li><strong>Step 3 — Season:</strong> the day and how often, for example "Sunday on 100% of dates, weekly". A roster that ran most days is set to Daily, for example "daily, with people on Mon, Tue, Wed, Thu, Fri, Sat", and those become its <a href="#c-daily-open">Days open</a>. You still choose <strong>First rostered role starts at</strong> (unless you gave a role a start time) and the start date.</li>
     <li><strong>Step 4 — Volunteers:</strong> opens on <strong>Match names</strong> (below), then the people from your past roster are ticked for you.</li>
     <li><strong>Step 5 — Set up:</strong> each volunteer's roles, how often they serve, and who they serve with are filled in, and each profile shows the dates it was worked out from.</li>
   </ul>
@@ -3190,6 +3197,7 @@
   <ul>
     <li><strong>Roles</strong> — each role they did, with how many dates, for example "Door: Does This (3 of 8 dates)".</li>
     <li><strong>How often</strong> — their usual gap between dates, for example "every 3 weeks (their usual gap; served 3 of 8 dates)".</li>
+    <li><strong>Days a week</strong> and <strong>Usual days</strong> (Daily rosters only) — how many days they did in most weeks, and which ones, for example "Days a week: 2" and "Usual days: Tue, Thu". If no days stood out, it says <em>any day</em>. See <a href="#c-daily-usual">Usual days</a>.</li>
     <li><strong>Buddy</strong> or family — someone they nearly always served with, for example "with Ethan Doyle on 4 of 4 dates". <strong>Connect Buddy</strong> is switched on with that person already chosen.</li>
   </ul>
   <p>Change anything that isn't right, then press the gold <strong>›</strong> for the next volunteer. A past roster only shows what happened, not what people would like, so keep an eye out for someone who covered a role once as a favour, or who served more often than they'd want.</p>
@@ -3197,6 +3205,11 @@
   <figure>
     <img src="crops/new-roster-past-roster-profile.png" data-full="new-roster-past-roster-profile.png" alt="Rosa Benedetti's profile during setup, with the note From your past roster: Roles, Morning Tea: Does This (4 of 8 dates); How often, every 2 weeks; Buddy, with Ethan Doyle on 4 of 4 dates. Morning Tea is set to Does This, 2wk is chosen and Connect Buddy is on with Ethan Doyle" class="screenshot crop" width="824" height="358" loading="lazy" decoding="async">
     <figcaption>A profile filled in from a past roster. The note at the top says where each setting came from.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="crops/new-roster-past-roster-daily-profile.png" data-full="new-roster-past-roster-daily-profile.png" alt="Ana Aroha during setup of Book Shop, with the note From your past roster: Roles, Shop Assistant, Does This (16 of 48 dates); How often, every week; Days a week, 2; Usual days, Tue and Thu (8 of 8 weeks each). Below, 1wk, 2 days a week, Tue and Thu are switched on" class="screenshot crop" width="1234" height="717" loading="lazy" decoding="async">
+    <figcaption>On a Daily roster, Days a week and Usual days are filled in too. Ana was on every Tuesday and Thursday.</figcaption>
   </figure>
 
   <div class="callout callout-tip">
@@ -5382,7 +5395,7 @@
 "c-new-roster": ["new roster","add a roster","create a team roster","start a new rota","hospitality roster"],
 "c-new-step1": ["roster name","roster icon","name the roster"],
 "c-new-step2": ["roles for new roster","add roles","start from existing roster"],
-"c-new-past-roster": ["photo of old roster","use last year's roster","upload old roster","from Word or Excel"],
+"c-new-past-roster": ["import a shop roster","import a daily roster","calendar layout","photo of old roster","use last year's roster","upload old roster","from Word or Excel"],
 "c-new-step3": ["preview dates","projected dates","paused date","season dates","which day of the week","start and end date","how often it runs"],
 "c-new-step4": ["add volunteers to new roster","who is on this roster","bring people in"],
 "c-new-step5": ["set up volunteers' roles","progress bar","volunteers not set up"],

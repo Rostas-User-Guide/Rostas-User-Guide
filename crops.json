@@ -497,6 +497,16 @@
       "src": "new-roster-daily-preview.png",
       "box": [45, 1285, 1295, 1844],
       "highlights": []
+    },
+    "new-roster-past-roster-daily": {
+      "src": "new-roster-past-roster-daily.png",
+      "box": [45, 465, 870, 875],
+      "highlights": []
+    },
+    "new-roster-past-roster-daily-profile": {
+      "src": "new-roster-past-roster-daily-profile.png",
+      "box": [0, 64, 1645, 1020],
+      "highlights": [[401, 744, 767, 928]]
     }
   }
 }

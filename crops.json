@@ -228,10 +228,10 @@
       "box": [0, 325, 1587, 812],
       "highlights": [[1062, 333, 1214, 795]]
     },
-    "season-length-page": {
-      "src": "season-length-page.png",
-      "box": [0, 236, 1012, 624],
-      "highlights": [[26, 290, 996, 342], [26, 465, 434, 517]]
+    "roster-pattern-page": {
+      "src": "roster-pattern-page.png",
+      "box": [10, 215, 960, 580],
+      "highlights": [[30, 268, 906, 314], [30, 426, 399, 471]]
     },
     "board-legend-print": {
       "src": "board-legend-print.png",
@@ -365,8 +365,8 @@
     },
     "new-roster-step4-volunteers-add": {
       "src": "new-roster-step4-volunteers-add.png",
-      "box": [30, 205, 980, 550],
-      "highlights": [[68, 343, 678, 401]]
+      "box": [26, 206, 884, 1080],
+      "highlights": [[695, 416, 833, 440], [351, 778, 736, 821]]
     },
     "new-roster-step4-sources": {
       "src": "new-roster-step4-sources.png",
@@ -380,14 +380,13 @@
     },
     "new-roster-step5-setup": {
       "src": "new-roster-step5-setup.png",
-      "box": [24, 140, 960, 925],
-      "highlights": [[57, 295, 925, 375], [58, 677, 392, 726]]
+      "box": [26, 206, 884, 960],
+      "highlights": [[61, 345, 849, 420], [61, 755, 365, 800]]
     },
     "new-roster-setup-walk": {
       "src": "new-roster-setup-walk.png",
-      "box": [0, 0, 1372, 700],
-      "pad_top": 24,
-      "highlights": [[18, 66, 1050, 122], [1032, 0, 1093, 52]]
+      "box": [0, 0, 1645, 560],
+      "highlights": [[25, 88, 960, 128], [1551, 166, 1599, 213]]
     },
     "role-pause-dates": {
       "src": "role-pause-dates.png",
@@ -468,6 +467,31 @@
       "src": "setup-start-jobs-notice.png",
       "box": [0, 88, 1611, 250],
       "highlights": [[107, 178, 447, 222]]
+    },
+    "daily-days-open": {
+      "src": "daily-days-open.png",
+      "box": [10, 225, 920, 460],
+      "highlights": [[30, 375, 542, 416]]
+    },
+    "daily-set-next-dates": {
+      "src": "daily-set-next-dates.png",
+      "box": [40, 310, 1605, 965],
+      "highlights": []
+    },
+    "profile-usual-days": {
+      "src": "profile-usual-days.png",
+      "box": [370, 322, 800, 702],
+      "highlights": [[401, 579, 728, 614]]
+    },
+    "board-calendar": {
+      "src": "board-calendar.png",
+      "box": [8, 212, 1637, 965],
+      "highlights": []
+    },
+    "new-roster-setup-remove": {
+      "src": "new-roster-setup-remove.png",
+      "box": [390, 290, 980, 690],
+      "highlights": []
     }
   }
 }

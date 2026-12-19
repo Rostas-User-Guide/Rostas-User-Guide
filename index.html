@@ -936,6 +936,16 @@
       <a class="toc-item toc-h2" href="#c-frequency-season-type">Season type</a>
       <a class="toc-item toc-h2" href="#c-frequency-cap">Volunteer frequency cap</a>
     </div>
+    <div class="toc-parent" id="parent-c-daily">
+      <a class="toc-parent-link" href="#c-daily">Daily rosters (a shop, for example)</a>
+      <button class="toc-toggle" data-target="children-c-daily" aria-label="Toggle"><span class="arrow">›</span></button>
+    </div>
+    <div class="toc-children" id="children-c-daily">
+      <a class="toc-item toc-h2" href="#c-daily-open">Days open</a>
+      <a class="toc-item toc-h2" href="#c-daily-usual">Usual days</a>
+      <a class="toc-item toc-h2" href="#c-daily-dates">How far ahead</a>
+      <a class="toc-item toc-h2" href="#c-daily-board">The calendar Board</a>
+    </div>
     <a class="toc-item toc-h1" href="#c-reset">Clearing a roster's test data</a>
     <a class="toc-item toc-h1" href="#c-delete">Deleting a Roster</a>
 
@@ -1148,9 +1158,10 @@
       </ul>
     </div>
     <div class="howdoi-group">
-      <div class="howdoi-label">Set-up and settings <span class="howdoi-count">6</span></div>
+      <div class="howdoi-label">Set-up and settings <span class="howdoi-count">7</span></div>
       <ul>
         <li><a href="#c-new-roster" data-job>Set up a new roster</a></li>
+        <li><a href="#c-daily" data-job>Roster a shop, or anything open most days</a></li>
         <li><a href="#c-new-past-roster" data-job>Set up a new roster from a past roster</a></li>
         <li><a href="#c-manage-roles" data-job>Add or change a role</a></li>
         <li><a href="#f-coord-link" data-job>Let someone look after just one roster</a></li>
@@ -2415,6 +2426,8 @@
     <strong>The cap counts distinct dates, not roles.</strong> A volunteer rostered to two roles on the same day counts as one date — so serving twice in one Sunday doesn't use up two of their allocation.
   </div>
 
+  <p>On a <a href="#c-daily">Daily roster</a>, <strong>Usual days</strong> appears under the pills as well: the days of the week this person can do. See <a href="#c-daily-usual">Usual days</a>.</p>
+
   <h3 class="sub-title" id="e-detail-early">Early turns — and the Strict tick</h3>
   <p>Sometimes, after a build has used everyone who is due, a role on a date is still below its minimum. Rather than leave that gap, Rostas may ask someone <strong>one week earlier than usual</strong>. For example, someone on once every 4 weeks is put on after 3 weeks. This is called an <strong>early turn</strong>.</p>
   <p>Early turns are kept rare and fair:</p>
@@ -3075,7 +3088,7 @@
     <strong>These two colours aren't the same as the date bands in the wizard.</strong> On the Builds dashboard, chip colour just means past (blue) or upcoming (green). On the Build Dates screen you'll see a richer set of coloured bands for last build, this build, next build, and excluded dates. That's a different view with a different job.
   </div>
 
-  <p>Beside the state button, the <strong>⋯</strong> menu holds the rest of what you can do with a roster: pausing, adjusting dates, roles and season length, resetting, or deleting. See <a href="#c-menu">the ⋯ menu</a> below for the full walkthrough.</p>
+  <p>Beside the state button, the <strong>⋯</strong> menu holds the rest of what you can do with a roster: pausing, setting its next dates, roles and pattern, resetting, or deleting. See <a href="#c-menu">the ⋯ menu</a> below for the full walkthrough.</p>
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
@@ -3207,23 +3220,28 @@
         <tr><td><strong>Start date</strong></td><td>The first date this roster will run</td></tr>
         <tr><td><strong>End date</strong></td><td>The last date of a fixed-term season (a perpetual roster needs no end date — see Season type below)</td></tr>
         <tr><td><strong>Frequency</strong></td><td>Daily, Weekly, Fortnightly, 1st and 3rd, 2nd and 4th, or Monthly</td></tr>
-        <tr><td><strong>Day of week</strong></td><td>Which day the roster runs — e.g. Sunday, Monday</td></tr>
+        <tr><td><strong>Day of week</strong></td><td>Which day the roster runs — e.g. Sunday, Monday. A Daily roster has <strong>Days open</strong> instead: see <a href="#c-daily">Daily rosters</a>.</td></tr>
         <tr><td><strong>First rostered role starts at</strong></td><td>When the first rostered role usually starts on the day — e.g. 10:00 AM. If you gave your roles start times in Step 2, the earliest one is filled in for you. Rostas uses it to judge how close the day is when it's finding a replacement (see The SMS Replacement Chain). You can change it later in Settings → Timing &amp; behaviour.</td></tr>
         <tr><td><strong>Season type</strong></td><td>Fixed term (has a real end date) or Perpetual (ongoing — auto-extends). See <a href="#c-frequency-season-type">Season type</a> for the difference.</td></tr>
-        <tr><td><strong>Pause on school holidays</strong></td><td>Tick if this roster doesn't run during school holidays</td></tr>
-        <tr><td><strong>Pause on public holidays</strong></td><td>Tick if this roster doesn't run on public holidays</td></tr>
+        <tr><td><strong>Pause on school holidays</strong></td><td>Tick if this roster doesn't run during school holidays. Those dates are paused: no build fills them</td></tr>
+        <tr><td><strong>Pause on public holidays</strong></td><td>Tick if this roster doesn't run on public holidays. Only the holiday itself is paused; the days around it run as usual</td></tr>
       </tbody>
     </table>
   </div>
 
   <h3 class="sub-title" id="c-new-step4">Step 4 — Volunteers</h3>
-  <p>Put everyone who serves on this roster on it. If nobody is in Rostas yet, the step opens by asking <strong>Where is your volunteer list now?</strong> with three ways to bring people in. Once people are in, it opens on the list instead: tick each volunteer who serves on this roster (use the search box on a long list, or <strong>Select all</strong>). The line above the list says how many are on this roster already, and they don't appear in it again.</p>
+  <p>Put everyone who serves on this roster on it. If nobody is in Rostas yet, the step opens by asking <strong>Where is your volunteer list now?</strong> with three ways to bring people in. Once people are in, it opens on the list instead.</p>
+  <ul>
+    <li><strong>Already on this roster:</strong> they're in the green box at the top, ticked. Untick anyone who won't serve on it, or click <strong>Untick all</strong> and tick just the ones you want. They come off when you click Next, and they stay in Rostas and on their other rosters.</li>
+    <li><strong>Everyone else:</strong> tick each person who will serve on this roster. On a long list, search by name, or use <strong>Show</strong> to see only the people on one of your other rosters, or not on any roster yet. <strong>Select all shown</strong> ticks just the people you can see.</li>
+  </ul>
+  <p>You don't need to put everybody on every roster. Only the people you tick here are set up and rostered.</p>
   <p>Started from a past roster? This step opens on <a href="#c-new-match-names">Match names</a> first, and then the people from your past roster are already ticked: untick anyone who no longer serves.</p>
   <p>Only a name is required, but add mobile numbers and emails wherever you have them: they're how volunteers get their roster, availability requests and replacement asks.</p>
 
   <figure>
-    <img src="crops/new-roster-step4-volunteers-add.png" data-full="new-roster-step4-volunteers-add.png" alt="Set up a new roster: Step 4 — Add volunteers to Lockup, with the Add more people: connect, import or add one at a time button above the list of volunteers to tick" class="screenshot crop" width="712" height="259" loading="lazy" decoding="async">
-    <figcaption>Step 4 — tick the people who serve on this roster. Someone missing? Click <strong>Add more people</strong>.</figcaption>
+    <img src="crops/new-roster-step4-volunteers-add.png" data-full="new-roster-step4-volunteers-add.png" alt="Set up a new roster: Step 4 — Add volunteers to Shop. A green box lists the five people already on the roster, ticked, with Untick all and Tick all. Below are the Add more people button, a search box, the Show list, Select all shown, and the people who can be added" class="screenshot crop" width="644" height="656" loading="lazy" decoding="async">
+    <figcaption>Step 4 — people already on the roster are ticked at the top; add others from the list below. Someone missing? Click <strong>Add more people</strong>.</figcaption>
   </figure>
 
   <p><strong>Add more people</strong> opens the same three ways in:</p>
@@ -3264,11 +3282,11 @@
   <p>Started from a past roster? Everyone's roles, how often and who they serve with are already filled in, so this step is for checking them: see <a href="#c-new-past-roster-profiles">Checking what was filled in</a>.</p>
 
   <figure>
-    <img src="crops/new-roster-step5-setup.png" data-full="new-roster-step5-setup.png" alt="Set up each volunteer on Lockup: 0 of 21 Lockup volunteers are set up, 21 still have no roles, a list of what to set on each profile and a Start with the first volunteer button" class="screenshot crop" width="702" height="589" loading="lazy" decoding="async">
+    <img src="crops/new-roster-step5-setup.png" data-full="new-roster-step5-setup.png" alt="Set up each volunteer on Shop: 0 of 5 Shop volunteers are set up, 5 still have no roles, a Change who's on Shop link, a list of what to set on each profile and a Start with the first volunteer button" class="screenshot crop" width="644" height="566" loading="lazy" decoding="async">
     <figcaption>Step 5 — the count, what to set on each profile, and the button that starts the walk.</figcaption>
   </figure>
 
-  <p>Click <strong>Start with the first volunteer</strong>. Their profile opens with a bar across the top: <strong>Setting up</strong> your roster, how many volunteers are left to set up, and a green progress bar. On each profile:</p>
+  <p>Click <strong>Start with the first volunteer</strong>. Their profile opens with a bar across the top: <strong>Setting up</strong> your roster, how many volunteers still need a role, and a green progress bar. On each profile:</p>
   <ol class="steps">
     <li>Check their mobile and email, and the <strong>Active</strong>, <strong>Email</strong> and <strong>SMS</strong> toggles (<a href="#e-detail-contact">what each one does</a>).</li>
     <li>Set each of their roles to <strong>Does This</strong>, <strong>Fills In</strong> or <strong>Doesn't Do</strong> (<a href="#e-detail-roles">Roles</a>).</li>
@@ -3277,7 +3295,7 @@
   </ol>
 
   <figure>
-    <img src="crops/new-roster-setup-walk.png" data-full="new-roster-setup-walk.png" alt="A volunteer's profile during setup: a bar reading Setting up Lockup, 1 volunteer left to set up, with a green progress bar, and the gold next arrow beside the search bar" class="screenshot crop" width="1029" height="543" loading="lazy" decoding="async">
+    <img src="crops/new-roster-setup-walk.png" data-full="new-roster-setup-walk.png" alt="A volunteer's profile during setup: a bar reading Setting up Shop, 4 volunteers still need a role, with a green progress bar, and the gold next arrow beside the volunteer's name" class="screenshot crop" width="1234" height="420" loading="lazy" decoding="async">
     <figcaption>Setting up each volunteer. The bar counts down as people get their roles; the gold <strong>›</strong> takes you to the next one.</figcaption>
   </figure>
 
@@ -3287,6 +3305,13 @@
   </figure>
 
   <p>When you reach the last volunteer, or everyone has roles, <strong>Back to roster setup</strong> turns gold: click it to return to this step. To stop partway, click <strong>Leave for now</strong>. Back on this step, <strong>Set up the next volunteer</strong> carries on from the first person still without roles.</p>
+
+  <p><strong>Someone here who shouldn't be on this roster?</strong> Click the roster's button on the left of their profile, then <strong>Remove from roster</strong>. The next person opens straight away, with <strong>Undo</strong> in the bar at the top if you change your mind. To change several people at once, click <strong>Change who's on</strong> your roster, on this step, to go back to the list.</p>
+
+  <figure>
+    <img src="crops/new-roster-setup-remove.png" data-full="new-roster-setup-remove.png" alt="Remove from Shop? pop-up during setup: They stay in Rostas and on their other rosters. The next person opens, where you can undo this. Remove from roster and Cancel buttons" class="screenshot crop" width="443" height="300" loading="lazy" decoding="async">
+    <figcaption>Taking someone off while you set up a roster. They stay in Rostas and on their other rosters.</figcaption>
+  </figure>
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
@@ -3561,10 +3586,10 @@
   <!-- ══ CONFIRM SEASON ══ -->
   <!-- ══ THE BUILD MENU ══ -->
   <h2 class="section-title" id="c-menu">Pausing, re-dating or removing a roster (the ⋯ menu)</h2>
-  <p>The <strong>⋯</strong> menu beside each row's state button on the Builds dashboard holds everything you do with a roster between builds — pausing it, adjusting its dates or roles, changing its season length, clearing its data, or deleting it outright. Click it to open a pop-up of options.</p>
+  <p>The <strong>⋯</strong> menu beside each row's state button on the Builds dashboard holds everything you do with a roster between builds — pausing it, adjusting its dates or roles, changing its pattern, clearing its data, or deleting it outright. Click it to open a pop-up of options.</p>
 
   <figure>
-    <img src="crops/builds-row-menu.png" data-full="builds-row-menu.png" alt="The Builds dashboard with the three-dot menu open on the Sunday row, showing Pause roster, Manage Dates, Manage roles, Season Length, Reset roster data and Delete roster" class="screenshot crop" width="720" height="308" loading="lazy" decoding="async">
+    <img src="crops/builds-row-menu.png" data-full="builds-row-menu.png" alt="The Builds dashboard with the three-dot menu open on the Sunday row, showing Pause roster, Set Next Dates, Manage roles, Roster Pattern, Reset roster data and Delete roster" class="screenshot crop" width="720" height="308" loading="lazy" decoding="async">
     <figcaption>The ⋯ menu open on a roster row. When a roster is paused, the top option reads "Resume roster" instead of "Pause roster".</figcaption>
   </figure>
 
@@ -3575,9 +3600,9 @@
       </thead>
       <tbody>
         <tr><td><strong>Pause roster</strong> / <strong>Resume roster</strong></td><td>Temporarily stops all activity for this roster — no builds, reminders, or replacements — without losing any history. The same option resumes it. See below.</td></tr>
-        <tr><td><strong>Manage Dates</strong></td><td>Opens the Build Dates screen on its own, so you can adjust which dates this roster runs on — remove one, shift the build boundary, or add a one-off extra date. See <a href="#c-season">Choosing which dates to build</a> below. Changes apply from the next build onward — dates already built are never changed retroactively.</td></tr>
+        <tr><td><strong>Set Next Dates</strong></td><td>Opens the Build Dates screen on its own, so you can adjust which dates this roster runs on — remove one, shift the build boundary, or add a one-off extra date. See <a href="#c-season">Choosing which dates to build</a> below. Changes apply from the next build onward — dates already built are never changed retroactively.</td></tr>
         <tr><td><strong>Manage roles</strong></td><td>Opens the roles screen for this roster — add, rename, set headcounts, or deactivate roles. See <a href="#c-manage-roles">Adding and changing roles</a> below. Also applies from the next build onward.</td></tr>
-        <tr><td><strong>Season Length</strong></td><td>Opens the Season Length page, where you set how often the roster runs and whether its season is fixed-term or ongoing. See <a href="#c-frequency">How often a roster runs</a> below.</td></tr>
+        <tr><td><strong>Roster Pattern</strong></td><td>Opens the Roster Pattern page, where you set how often the roster runs, which days a Daily roster is open, and whether its season is fixed-term or ongoing. See <a href="#c-frequency">How often a roster runs</a> below.</td></tr>
         <tr><td><strong>Reset roster data</strong></td><td>Wipes this roster type's operational data — assignments, availability, replacement history — while keeping the roster shell, its roles, your volunteers, and your settings intact. See <a href="#c-reset">Clearing a roster's test data</a> below.</td></tr>
         <tr><td><strong>Delete roster</strong></td><td>Permanently removes the roster type and everything tied to it. See <a href="#c-delete">Deleting a Roster</a> below.</td></tr>
       </tbody>
@@ -3590,7 +3615,7 @@
   <h2 class="section-title" id="c-season">Choosing which dates to build</h2>
   <p>Before each build you confirm exactly which dates it covers, on the <strong>Build Dates</strong> screen. It lays out your roster's dates in three bands — what's already built, what this build will cover, and what's coming next — and lets you drop a date you don't want, shift the boundary between builds, or add a one-off extra date such as Christmas Day or Good Friday.</p>
 
-  <p>You reach it two ways: as the first step of a build (<a href="#c-rebuild-step1">Confirm Dates</a>), or on its own from the Builds dashboard — <strong>⋯</strong> — <strong>Manage Dates</strong>. A small box at the top of the screen sums up the two main controls: clicking a date removes it from the build, and clicking the blue arrow makes the build longer or shorter.</p>
+  <p>You reach it two ways: as the first step of a build (<a href="#c-rebuild-step1">Confirm Dates</a>), or on its own from the Builds dashboard — <strong>⋯</strong> — <strong>Set Next Dates</strong>. A small box at the top of the screen sums up the two main controls: clicking a date removes it from the build, and clicking the blue arrow makes the build longer or shorter.</p>
 
   <figure>
     <img src="crops/build-dates-bands.png" data-full="build-dates-bands.png" alt="The Build Dates screen in the wizard, with the how-it-works box, Last Build (locked), This Build and Next Build bands, long-weekend tags, the blue arrows and the Add Date row" class="screenshot crop" width="1174" height="480" loading="lazy" decoding="async">
@@ -3625,7 +3650,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Holidays are tagged automatically — but tagging and pausing aren't the same thing.</strong> Dates that fall directly on a public holiday or a school holiday are labelled for you, and look distinct from dates you've excluded by hand, so you can tell an automatic holiday from a deliberate choice. Long weekends (Labour Weekend, Anzac Weekend, and others) get their own distinct yellow tag too — but the tag alone doesn't pause anything. Only a <strong>direct hit</strong> on the public holiday or school holiday itself pauses the roster (and only if you've ticked <strong>Pause on public holidays</strong> / <strong>Pause on school holidays</strong> for this roster type). A long-weekend Sunday that isn't itself the public holiday still needs rostering as normal — exclude it by hand if you don't want it covered.
+    <strong>Holidays are tagged automatically — but tagging and pausing aren't the same thing.</strong> Dates that fall directly on a public holiday or a school holiday are labelled for you, and look distinct from dates you've excluded by hand, so you can tell an automatic holiday from a deliberate choice. Long weekends (Labour Weekend, Anzac Weekend, and others) get their own distinct yellow tag too — but the tag alone doesn't pause anything. Only a <strong>direct hit</strong> on the public holiday or school holiday itself pauses the roster (and only if you've ticked <strong>Pause on public holidays</strong> / <strong>Pause on school holidays</strong> for this roster type). A long-weekend Sunday that isn't itself the public holiday still needs rostering as normal — exclude it by hand if you don't want it covered. A paused date is already pink here, and no build fills it, whatever the roster's frequency. If you do want it covered this time, click it to bring it back.
   </div>
 
   <figure>
@@ -3640,7 +3665,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
-    <strong>Nothing changes until you save.</strong> Removing, shifting, or adding dates only takes effect once you click <strong>Continue to Roles →</strong> (in the wizard) or <strong>Save</strong> (when you opened Manage Dates from the ⋯ menu) — leaving without saving discards your changes. When you open this screen standalone via Manage Dates, saved changes apply from the next build onward; dates already built are never altered.
+    <strong>Nothing changes until you save.</strong> Removing, shifting, or adding dates only takes effect once you click <strong>Continue to Roles →</strong> (in the wizard) or <strong>Save</strong> (when you opened Set Next Dates from the ⋯ menu) — leaving without saving discards your changes. When you open this screen standalone via Set Next Dates, saved changes apply from the next build onward; dates already built are never altered.
   </div>
 
   <!-- ══ MANAGING ROLES ══ -->
@@ -3769,18 +3794,18 @@
   <p>There are two separate frequency ideas in Rostas: how often the <em>roster</em> runs, and how often each <em>volunteer</em> serves. This section covers the roster side — its cadence and whether the season is fixed or ongoing. The per-volunteer cap is set on each person's profile (see <a href="#e-detail-frequency">Frequency on the Profile detail page</a>); the two are explained together at the end.</p>
 
   <h3 class="sub-title" id="c-frequency-cadence">Roster cadence — how often the roster runs</h3>
-  <p>Not every roster runs weekly. A community meal might run fortnightly, a kids' ministry only on the 1st and 3rd Sunday, a review team monthly. The <strong>Roster Frequency</strong> setting on the <strong>Season Length</strong> page sets this cadence per roster type — it decides which dates appear in the season, and therefore which dates Rostas builds for. You reach it two ways: when you first create a roster (the Season step of <a href="#c-new-roster">Set up a new roster</a>), or any time afterwards from the Builds dashboard — ⋯ — Season Length.</p>
+  <p>Not every roster runs weekly. A community meal might run fortnightly, a kids' ministry only on the 1st and 3rd Sunday, a review team monthly. The <strong>Roster Frequency</strong> setting on the <strong>Roster Pattern</strong> page sets this cadence per roster type — it decides which dates appear in the season, and therefore which dates Rostas builds for. You reach it two ways: when you first create a roster (the Season step of <a href="#c-new-roster">Set up a new roster</a>), or any time afterwards from the Builds dashboard — ⋯ — Roster Pattern.</p>
 
   <figure>
-    <img src="crops/season-length-page.png" data-full="season-length-page.png" alt="The Season Length page showing the Roster Frequency pills (Daily to Monthly) and the Fixed-term / Perpetual season type control" class="screenshot crop" width="759" height="291" loading="lazy" decoding="async">
-    <figcaption>The Season Length page — Roster Frequency pills across the top, and the Season Type control below. A fixed-term season also shows its Start Date and End Date. Click <strong>Save</strong> at the top right. Changes apply from your next roster build onward; dates already built keep their original cadence.</figcaption>
+    <img src="crops/roster-pattern-page.png" data-full="roster-pattern-page.png" alt="The Roster Pattern page showing the Roster Frequency pills (Daily to Monthly) and the Fixed-term / Perpetual season type control" class="screenshot crop" width="713" height="274" loading="lazy" decoding="async">
+    <figcaption>The Roster Pattern page — Roster Frequency pills across the top, and the Season Type control below. A fixed-term season also shows its Start Date and End Date. Click <strong>Save</strong> at the top right. Changes apply from your next roster build onward; dates already built keep their original cadence.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
     <table>
       <thead><tr><th>Option</th><th>When to use it</th></tr></thead>
       <tbody>
-        <tr><td><strong>Daily</strong></td><td>Roster runs every day it applies — e.g. a hospital-visit or meals roster</td></tr>
+        <tr><td><strong>Daily</strong></td><td>Roster runs every day, or every day it's open — e.g. a shop, a hospital-visit or a meals roster. See <a href="#c-daily">Daily rosters</a>.</td></tr>
         <tr><td><strong>Weekly</strong></td><td>Roster runs every week — e.g. Sunday service</td></tr>
         <tr><td><strong>Fortnightly</strong></td><td>Roster runs every two weeks</td></tr>
         <tr><td><strong>1st and 3rd</strong></td><td>Runs on the 1st and 3rd occurrence of the day each month</td></tr>
@@ -3836,6 +3861,61 @@
 
   <!-- ══ REBUILD WIZARD ══ -->
   <!-- ══ RESETTING ROSTER DATA ══ -->
+  <h2 class="section-title" id="c-daily">Daily rosters (a shop, for example)</h2>
+  <p>A Daily roster suits anything volunteers run on most days of the week: a shop, a reception desk, a meals run. You say which days it's open and which days each person can do, and Rostas fills the rest.</p>
+  <ol class="steps">
+    <li>On the <strong>Builds</strong> dashboard, click <strong>Add New Roster</strong> and work through <a href="#c-new-roster">the wizard</a>. For each role, set how many people you need each day.</li>
+    <li>On the <strong>Season</strong> step, choose <strong>Daily</strong>, then set <a href="#c-daily-open">Days open</a>. Tick <strong>Pause on public holidays</strong> if you close for them.</li>
+    <li>On the <strong>Volunteers</strong> step, tick only the people who will serve on this roster.</li>
+    <li>As you set up each person, give them their roles, how often they serve and their <a href="#c-daily-usual">Usual days</a>.</li>
+    <li>Build, check and send it like any other roster (<a href="#c-rebuild">Run a roster cycle</a>).</li>
+  </ol>
+
+  <h3 class="sub-title" id="c-daily-open">Days open — the days you need volunteers</h3>
+  <p>Every day starts switched on. Tap a day off if you never need volunteers on it: a shop closed on Sundays has <strong>Sun</strong> off. Rostas leaves those days out of builds, availability requests and the Board.</p>
+
+  <figure>
+    <img src="crops/daily-days-open.png" data-full="daily-days-open.png" alt="Roster Pattern page with Daily chosen and the Days open buttons underneath: Mon to Sat switched on, Sun switched off" class="screenshot crop" width="683" height="176" loading="lazy" decoding="async">
+    <figcaption>Days open appears when Daily is chosen. This shop is closed on Sundays.</figcaption>
+  </figure>
+
+  <p>To change it later, go to the Builds dashboard — <strong>⋯</strong> — <strong>Roster Pattern</strong>. Dates already built stay as they are. If you change a Daily roster to Weekly or another frequency, the same page asks which day of the week it will run.</p>
+
+  <h3 class="sub-title" id="c-daily-usual">Usual days — the days each person can do</h3>
+  <p>On a volunteer's profile, <strong>Usual days</strong> sits under the frequency pills. It only shows for a Daily roster. Tap the days they can do, then save. Leave them all off if any day suits.</p>
+
+  <figure>
+    <img src="crops/profile-usual-days.png" data-full="profile-usual-days.png" alt="The Frequency card on a Daily roster: once every 1wk chosen, and under Usual days the Tue and Thu buttons switched on" class="screenshot crop" width="323" height="285" loading="lazy" decoding="async">
+    <figcaption>This person is free on Tuesdays and Thursdays, and can be rostered once a week.</figcaption>
+  </figure>
+
+  <p>Builds and replacement requests only use them on those days, and they're only asked about their availability for those days. You can still choose them for another day yourself on the Board.</p>
+
+  <div class="callout callout-info">
+    <span class="callout-icon">ℹ️</span>
+    <strong>Usual days doesn't change how often.</strong> The frequency pills still set the limit, and <strong>1wk</strong> means once a week at most. Someone on 1wk with Tuesday and Thursday switched on gets one of those days each week, not both.
+  </div>
+
+  <h3 class="sub-title" id="c-daily-dates">How far ahead a Daily roster goes</h3>
+  <p>Unless you change it, each build covers <strong>8 weeks</strong>, and volunteers can give their availability for the <strong>8 weeks after that</strong>. So <strong>Set Next Dates</strong> shows 16 weeks, with a column for each day you're open and a row for each week.</p>
+
+  <figure>
+    <img src="crops/daily-set-next-dates.png" data-full="daily-set-next-dates.png" alt="The Build Dates screen for a Daily roster: eight weeks in This Build, laid out with a column for each day from Monday to Saturday. Christmas Day, Boxing Day, 1 and 2 January and 6 February are pink and tagged Public Holiday" class="screenshot crop" width="1174" height="491" loading="lazy" decoding="async">
+    <figcaption>Set Next Dates for a shop open Monday to Saturday. The public holidays are paused (pink); the days around them still run.</figcaption>
+  </figure>
+
+  <p>Everything in <a href="#c-season">Choosing which dates to build</a> works here too: click a date to skip it or bring it back. To build fewer or more weeks, go to <strong>Settings → Timing &amp; behaviour</strong> and change your roster's <strong>build weeks ahead</strong>. <strong>Availability weeks ahead</strong>, in the same place, sets the weeks after that, for all your rosters.</p>
+
+  <h3 class="sub-title" id="c-daily-board">The calendar Board</h3>
+  <p>When a Daily roster has <strong>one role</strong>, its Board is a monthly calendar. If you need two or three people a day, they're listed one under the other on that day, and a gap says <em>Unfilled</em>. Holidays and skipped dates are grey, with the reason.</p>
+
+  <figure>
+    <img src="crops/board-calendar.png" data-full="board-calendar.png" alt="The Roster Board as a calendar: columns Monday to Saturday, with December 2026 and January 2027 as headings and one name card on each day. Christmas Day, Boxing Day, New Year's Day and the day after are grey" class="screenshot crop" width="1222" height="565" loading="lazy" decoding="async">
+    <figcaption>A Daily roster with one role. The cards have the same colours as any other Board, and you click them in the same way.</figcaption>
+  </figure>
+
+  <p>Click a card to <a href="#d-actions">replace, swap or empty it</a>, as on any Board. <a href="#d-print">Printing</a> gives you the same calendar, one month to a page. A Daily roster with more than one role keeps the usual layout, with a row for each date and a column for each role.</p>
+
   <h2 class="section-title" id="c-reset">Clearing a roster's test data</h2>
   <p><strong>Reset roster data</strong> clears a roster type's operational history — built assignments, availability responses, replacement chains — without touching the roster's setup: its roles, volunteers, and season stay exactly as they are. </p>
   <ol class="steps">
@@ -3922,13 +4002,15 @@
     <strong>White isn't the same as Red.</strong> A red cell is an unfilled slot that needs a volunteer. A white row is a date you deliberately excluded — usually in the <a href="#c-rebuild-step1">Confirm Dates</a> step, turning a chip pink there. The Board just carries that decision through: the row stays blank on purpose, so it doesn't get mistaken for a gap. White rows aren't clickable — there's no assignment to act on.
   </div>
 
+  <p>A Daily roster with one role looks different: its Board is a monthly calendar, with the same cards and colours. See <a href="#c-daily-board">The calendar Board</a>.</p>
+
   <h3 class="sub-title" id="d-legend">Legend and Frequency</h3>
   <p>The colour key under the Board's title shows each colour as a small labelled circle: Filled, Pending and Unfilled on the first line, Subs Chain and Subs exhausted on the second (white excluded dates have no circle of their own). Beside it, the <strong>Role links</strong> and <strong>Relates to</strong> keys explain the small icons on the cards. To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned.</p>
 
   <h3 class="sub-title" id="d-print">Printing the roster</h3>
   <p>To print the roster for a noticeboard or to hand out:</p>
   <ol class="steps">
-    <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out.
+    <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out. (A Daily roster with one role prints as a calendar, one month to a page.)
       <figure>
         <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Sunday Roster Board: the colour key circles Filled, Pending, Unfilled, Subs Chain and Subs exhausted, the Role links and Relates to keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1112" height="90" loading="lazy" decoding="async">
         <figcaption>The top of the Roster Board: the colour key on the left, and <strong>Print / save as PDF</strong> under the volunteer search.</figcaption>
@@ -4587,7 +4669,7 @@
       </thead>
       <tbody>
         <tr><td><strong>Coordinator name, email and mobile</strong></td><td>Who volunteers on this roster contact. See <a href="#f-roster-coordinator">A different coordinator for one roster</a>.</td><td>Coords</td></tr>
-        <tr><td><strong>Build weeks ahead</strong></td><td>How many weeks each build covers. A Daily roster has <strong>Build days ahead</strong> instead (14 if left blank).</td><td>Timing</td></tr>
+        <tr><td><strong>Build weeks ahead</strong></td><td>How many weeks each build covers (8 if left blank). On a <a href="#c-daily">Daily roster</a>, every day it's open in those weeks is built.</td><td>Timing</td></tr>
         <tr><td><strong>First rostered role starts at</strong></td><td>Tells Rostas how close the day is when it's finding a replacement. See <a href="#d-sms-chain">The SMS Replacement Chain</a>.</td><td>Timing</td></tr>
         <tr><td><strong>Ask people a week early to fill a gap</strong></td><td>Turns <a href="#e-detail-early">early turns</a> on or off for this roster. Daily rosters don't have this one.</td><td>Timing</td></tr>
         <tr><td><strong>Short event</strong> (Daily rosters only)</td><td>For a camp or a few busy days. When on, builds ignore how often each person usually helps, and share the work evenly.</td><td>Timing</td></tr>
@@ -4994,7 +5076,7 @@
         <tr><td><strong>Frequency cap</strong></td><td>The most often one volunteer can be rostered, such as once every three weeks. Rostas never goes past it. See <a href="#c-frequency-cap">How often a roster runs</a>.</td></tr>
         <tr><td><strong>Not sure</strong></td><td>An availability answer meaning “maybe”. Rostas only uses Not sure volunteers when no one who is Available fits, and their card shows as Pending.</td></tr>
         <tr><td><strong>On call only</strong></td><td>A tick on a volunteer's roster tab: builds and replacement requests never use them, but the Board offers them for any role. See <a href="#e-detail-on-call">On call only</a>.</td></tr>
-        <tr><td><strong>Paused</strong></td><td>A roster you've stopped for a while from Builds → ⋯. Nothing is built and no replacements are asked for while it's paused. See <a href="#c-menu-pause">Pausing a roster</a>.</td></tr>
+        <tr><td><strong>Paused</strong></td><td>A roster you've stopped for a while from Builds → ⋯. Nothing is built and no replacements are asked for while it's paused. See <a href="#c-menu-pause">Pausing a roster</a>. A single <em>date</em> can be paused too, for a public or school holiday: builds skip it. See <a href="#c-season">Choosing which dates to build</a>.</td></tr>
         <tr><td><strong>Pending</strong></td><td>An amber card: the volunteer said they were Not sure about that date, so they're rostered provisionally until they confirm. In the app they see an amber <strong>Confirm</strong> pill. (The wizard's step circles also use “Pending” for a step you haven't reached yet.)</td></tr>
         <tr><td><strong>Poll</strong></td><td>A message that asks volunteers to mark a few choices (usually dates) Yes, If need be or No. You see the answers as a grid in Messages and replies. See <a href="#e-message-poll">Sending a poll</a>.</td></tr>
         <tr><td><strong>Quiet hours</strong></td><td>The overnight window (9pm–8am unless you change it) when Rostas sends no texts. A chain waits and carries on when quiet hours end. Set in Settings → Timing &amp; behaviour.</td></tr>
@@ -5287,7 +5369,7 @@
 "c-rebuild-check": ["check the roster","fill empty slots","refill","send roster","rebuild roster"],
 "c-rebuild-fewer": ["fewer dates","built too far ahead","cut back dates","too many weeks"],
 "c-rebuild-step6": ["notify volunteers","send notifications","roster sent","sending progress"],
-"c-menu": ["roster menu","three dots","change roster settings","pause or delete"],
+"c-menu": ["roster menu","Set Next Dates","Roster Pattern","Manage Dates","Season Length","three dots","change roster settings","pause or delete"],
 "c-menu-pause": ["stop a roster for summer","put roster on hold","turn off a roster for a while","holiday break","resume roster"],
 "c-season": ["choose dates","which dates are built","this build next build"],
 "c-season-remove": ["skip a date","no service that week","exclude a date","cancel a date"],
@@ -5298,6 +5380,11 @@
 "c-manage-roles-pause-fill": ["fill a paused slot","need the role one week","paused card"],
 "c-manage-roles-fillorder": ["fill order","first pick","role priority"],
 "c-frequency": ["roster frequency","how often roster runs"],
+"c-daily": ["daily roster","shop roster","open six days a week","every day","op shop","cafe roster","closed on Sundays"],
+"c-daily-open": ["days open","closed days","never open on Sunday","skip weekends"],
+"c-daily-usual": ["usual days","only Tuesdays","which days someone can do","regular day"],
+"c-daily-dates": ["how far ahead daily","build weeks ahead","16 weeks","too many dates"],
+"c-daily-board": ["calendar board","monthly calendar","print a month"],
 "c-frequency-cadence": ["fortnightly","monthly roster","first and third Sunday","every week or every other week"],
 "c-frequency-season-type": ["fixed term","perpetual","ongoing roster","end date"],
 "c-frequency-cap": ["max times per month","frequency cap","once every few weeks","used every week"],
@@ -5340,7 +5427,7 @@
 "f-coord-link": ["roster coordinator","limited access","personal link","add a coordinator","give someone access to one roster","share with another coordinator","coordinator lost their link","permissions"],
 "f-coord-can": ["what can a roster coordinator see","greyed out roster","why is a roster grey","coordinator can't delete"],
 "f-new-main-link": ["new main link","someone left","stop an old link","change the coordinator link","reset the link"],
-"f-roster-settings": ["roster settings","settings for one roster","standard wording","standard list","arrival note for one roster","different role on consecutive weeks","same role two weeks in a row","short event","camp","build days ahead","turn off early turns"],
+"f-roster-settings": ["roster settings","settings for one roster","standard wording","standard list","arrival note for one roster","different role on consecutive weeks","same role two weeks in a row","short event","camp","build weeks ahead","turn off early turns"],
 "f-sms-templates": ["text wording","sms settings","turn off texts"],
 "f-reminder-mode": ["day before reminder","who gets reminders","reminder texts"],
 "f-wording": ["change message wording","edit text template","customise messages"],

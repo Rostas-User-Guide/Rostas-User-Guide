@@ -10,8 +10,8 @@
   "crops": {
     "gs-1c-back-to-setup": {
       "src": "gs-1c-back-to-setup.png",
-      "box": [220, 0, 1396, 118],
-      "highlights": [[1186, 60, 1382, 108]]
+      "box": [0, 64, 1350, 152],
+      "highlights": [[1095, 87, 1325, 134]]
     },
     "gs-2e-no-roles-warning": {
       "src": "gs-2e-no-roles-warning.png",
@@ -145,8 +145,8 @@
     },
     "new-roster-step2-season": {
       "src": "new-roster-step2-season.png",
-      "box": [306, 210, 1890, 1070],
-      "highlights": [[336, 437, 519, 487], [754, 809, 927, 859]]
+      "box": [31, 208, 1616, 1430],
+      "highlights": [[61, 438, 243, 485], [480, 810, 651, 858]]
     },
     "new-roster-step3-volunteers": {
       "src": "new-roster-step3-volunteers.png",
@@ -491,6 +491,11 @@
     "new-roster-setup-remove": {
       "src": "new-roster-setup-remove.png",
       "box": [390, 290, 980, 690],
+      "highlights": []
+    },
+    "new-roster-daily-preview": {
+      "src": "new-roster-daily-preview.png",
+      "box": [45, 1285, 1295, 1844],
       "highlights": []
     }
   }

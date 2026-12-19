@@ -480,8 +480,8 @@
     },
     "profile-usual-days": {
       "src": "profile-usual-days.png",
-      "box": [370, 322, 800, 702],
-      "highlights": [[401, 579, 728, 614]]
+      "box": [370, 322, 800, 802],
+      "highlights": [[401, 579, 640, 614], [401, 679, 728, 713]]
     },
     "board-calendar": {
       "src": "board-calendar.png",

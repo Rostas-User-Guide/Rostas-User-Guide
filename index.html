@@ -947,6 +947,7 @@
       <a class="toc-item toc-h2" href="#c-daily-week">Days a week</a>
       <a class="toc-item toc-h2" href="#c-daily-dates">How far ahead</a>
       <a class="toc-item toc-h2" href="#c-daily-board">The calendar Board</a>
+      <a class="toc-item toc-h2" href="#c-daily-layout">Calendar or List</a>
     </div>
     <a class="toc-item toc-h1" href="#c-reset">Clearing a roster's test data</a>
     <a class="toc-item toc-h1" href="#c-delete">Deleting a Roster</a>
@@ -3974,14 +3975,26 @@
   <p>Everything in <a href="#c-season">Choosing which dates to build</a> works here too: click a date to skip it or bring it back. To build fewer or more weeks, go to <strong>Settings → Timing &amp; behaviour</strong> and change your roster's <strong>build weeks ahead</strong>. <strong>Availability weeks ahead</strong>, in the same place, sets the weeks after that, for all your rosters.</p>
 
   <h3 class="sub-title" id="c-daily-board">The calendar Board</h3>
-  <p>When a Daily roster has <strong>one role</strong>, its Board is a monthly calendar. If you need two or three people a day, they're listed one under the other on that day, and a gap says <em>Unfilled</em>. Holidays and skipped dates are grey, with the reason.</p>
+  <p>The Board of a <strong>Daily</strong> roster is a monthly calendar. If you need two or three people a day, they're listed one under the other on that day, and a gap says <em>Unfilled</em>. Holidays and skipped dates are grey, with the reason.</p>
 
   <figure>
     <img src="crops/board-calendar.png" data-full="board-calendar.png" alt="The Roster Board as a calendar: columns Monday to Saturday, with December 2026 and January 2027 as headings and one name card on each day. Christmas Day, Boxing Day, New Year's Day and the day after are grey" class="screenshot crop" width="1222" height="565" loading="lazy" decoding="async">
     <figcaption>A Daily roster with one role. The cards have the same colours as any other Board, and you click them in the same way.</figcaption>
   </figure>
 
-  <p>Click a card to <a href="#d-actions">replace, swap or empty it</a>, as on any Board. <a href="#d-print">Printing</a> gives you the same calendar, one month to a page. A Daily roster with more than one role keeps the usual layout, with a row for each date and a column for each role.</p>
+  <p>With <strong>more than one role</strong>, such as a Supervisor and two Helpers, each day groups its people under their role. Each role has its own coloured label, and the count at the top right of a day (<em>2/3</em>) shows how many places are filled.</p>
+
+  <figure>
+    <img src="crops/board-calendar-roles.png" data-full="board-calendar-roles.png" alt="The calendar Board of a shop with two roles. Each day lists one Supervisor, then two Helpers, under coloured role labels. 22 December shows 2/3 and an Unfilled Helper. The Calendar and List switch, beside Print / save as PDF, is ringed in red" class="screenshot crop" width="1222" height="491" loading="lazy" decoding="async">
+    <figcaption>A Daily roster with two roles. The <strong>Calendar / List</strong> switch is beside <strong>Print / save as PDF</strong>.</figcaption>
+  </figure>
+
+  <p>Click a card to <a href="#d-actions">replace, swap or empty it</a>, as on any Board.</p>
+
+  <h3 class="sub-title" id="c-daily-layout">Calendar or List</h3>
+  <p>Use the <strong>Calendar / List</strong> switch at the top of the Board to choose the layout. <strong>List</strong> has a row for each date and a column for each role, like the Board of a weekly roster. The browser you're using remembers your choice for each roster.</p>
+  <p>Until you choose, a roster with more than 4 roles, or more than 6 people a day, opens as the list. You can still switch it to the calendar.</p>
+  <p><a href="#d-print">Printing</a> gives you the layout you're looking at. The calendar prints one month to a page, or a fortnight to a page when a month won't fit.</p>
 
   <h2 class="section-title" id="c-reset">Clearing a roster's test data</h2>
   <p><strong>Reset roster data</strong> clears a roster type's operational history — built assignments, availability responses, replacement chains — without touching the roster's setup: its roles, volunteers, and season stay exactly as they are. </p>
@@ -4069,7 +4082,7 @@
     <strong>White isn't the same as Red.</strong> A red cell is an unfilled slot that needs a volunteer. A white row is a date you deliberately excluded — usually in the <a href="#c-rebuild-step1">Confirm Dates</a> step, turning a chip pink there. The Board just carries that decision through: the row stays blank on purpose, so it doesn't get mistaken for a gap. White rows aren't clickable — there's no assignment to act on.
   </div>
 
-  <p>A Daily roster with one role looks different: its Board is a monthly calendar, with the same cards and colours. See <a href="#c-daily-board">The calendar Board</a>.</p>
+  <p>A Daily roster looks different: its Board is a monthly calendar, with the same cards and colours, and a <strong>Calendar / List</strong> switch if you prefer these rows. See <a href="#c-daily-board">The calendar Board</a>.</p>
 
   <h3 class="sub-title" id="d-legend">Legend and Frequency</h3>
   <p>The colour key under the Board's title shows each colour as a small labelled circle: Filled, Pending and Unfilled on the first line, Subs Chain and Subs exhausted on the second (white excluded dates have no circle of their own). Beside it, the <strong>Role links</strong> and <strong>Relates to</strong> keys explain the small icons on the cards. To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned. For someone with <a href="#c-daily-week">Days a week</a> on a Daily roster it reads, for example, <em>2 days a week</em>, and clicking their card shows <em>Up to 2 days a week</em>.</p>
@@ -4077,7 +4090,7 @@
   <h3 class="sub-title" id="d-print">Printing the roster</h3>
   <p>To print the roster for a noticeboard or to hand out:</p>
   <ol class="steps">
-    <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out. (A Daily roster with one role prints as a calendar, one month to a page.)
+    <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out. (A Daily roster prints as you see it on the Board: as a calendar, or as this list. See <a href="#c-daily-layout">Calendar or List</a>.)
       <figure>
         <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Sunday Roster Board: the colour key circles Filled, Pending, Unfilled, Subs Chain and Subs exhausted, the Role links and Relates to keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1112" height="90" loading="lazy" decoding="async">
         <figcaption>The top of the Roster Board: the colour key on the left, and <strong>Print / save as PDF</strong> under the volunteer search.</figcaption>
@@ -5130,7 +5143,7 @@
       <tbody>
         <tr><td><strong>Announce</strong></td><td>A button on a poll in Messages and replies: sends everyone polled a message with the chosen date or time, and closes the poll. See <a href="#e-message-box">Seeing the replies</a>.</td></tr>
         <tr><td><strong>Availability</strong></td><td>Which dates a volunteer can serve. Every date starts as Available; volunteers only mark the ones they can't make (or aren't sure about). See <a href="#a-availability">Availability</a>.</td></tr>
-        <tr><td><strong>Board</strong></td><td>The Roster Board: every date down the left, every role across the top, one card per slot. Where you check, swap and replace. A Daily roster with one role shows as a <a href="#c-daily-board">calendar</a> instead. See <a href="#d-reading">Reading the Board</a>.</td></tr>
+        <tr><td><strong>Board</strong></td><td>The Roster Board: every date down the left, every role across the top, one card per slot. Where you check, swap and replace. A Daily roster shows as a <a href="#c-daily-board">calendar</a>, or as this list. See <a href="#d-reading">Reading the Board</a>.</td></tr>
         <tr><td><strong>Build</strong></td><td>Rostas filling a stretch of dates with volunteers in one go, using availability, roles and fairness rules. A build covers only the dates in the <em>This Build</em> band; nothing is sent to volunteers until you click Send notifications. See <a href="#c-rebuild">Run a roster cycle</a>.</td></tr>
         <tr><td><strong>Chain</strong> (SMS replacement chain)</td><td>What happens when someone can't make it: Rostas asks suitable volunteers one at a time (an app notification, or a text with a link) until someone says yes. While it's running the card is blue and says “In chain”. See <a href="#d-sms-chain">The SMS Replacement Chain</a>.</td></tr>
         <tr><td><strong>Credits</strong></td><td>Prepaid texts. One credit sends one text; emails and app notifications are free. See <a href="#f-credits">SMS Credits</a>.</td></tr>
@@ -5457,7 +5470,8 @@
 "c-daily-usual": ["usual days","only Tuesdays","which days someone can do","regular day"],
 "c-daily-week": ["days a week","more than one day a week","twice a week","two days a week","full-time volunteer"],
 "c-daily-dates": ["how far ahead daily","build weeks ahead","16 weeks","too many dates"],
-"c-daily-board": ["calendar board","monthly calendar","print a month"],
+"c-daily-board": ["calendar board","monthly calendar","print a month","two roles","supervisor","helper"],
+"c-daily-layout": ["calendar or list","calendar view","list view","switch layout"],
 "c-frequency-cadence": ["fortnightly","monthly roster","first and third Sunday","every week or every other week"],
 "c-frequency-season-type": ["fixed term","perpetual","ongoing roster","end date"],
 "c-frequency-cap": ["max times per month","frequency cap","once every few weeks","used every week"],

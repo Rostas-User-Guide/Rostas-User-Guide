@@ -507,6 +507,11 @@
       "src": "new-roster-past-roster-daily-profile.png",
       "box": [0, 64, 1645, 1020],
       "highlights": [[401, 744, 767, 928]]
+    },
+    "board-calendar-roles": {
+      "src": "board-calendar-roles.png",
+      "box": [8, 78, 1637, 732],
+      "highlights": [[1235, 146, 1421, 180]]
     }
   }
 }

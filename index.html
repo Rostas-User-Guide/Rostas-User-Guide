@@ -1021,6 +1021,7 @@
     <div class="toc-children" id="children-f-trouble">
       <a class="toc-item toc-h2" href="#f-no-sms">A volunteer never got a text</a>
       <a class="toc-item toc-h2" href="#f-no-sms-anyone">Nobody is getting texts</a>
+      <a class="toc-item toc-h2" href="#f-no-push">No app notifications</a>
       <a class="toc-item toc-h2" href="#f-text-reply">Replied to a text, nothing happened</a>
       <a class="toc-item toc-h2" href="#f-no-email">Never got the roster email</a>
       <a class="toc-item toc-h2" href="#f-link-broken">Link says the roster changed</a>
@@ -1091,7 +1092,7 @@
       <tbody>
         <tr><td>2–3 hours of emails, calls, and chasing</td><td>Under 1 hour via a guided 6-step wizard</td></tr>
         <tr><td>Flat yes/no availability guesswork</td><td>3-state availability + 4-tier role preferences</td></tr>
-        <tr><td>Coordinator manually calls around when someone cancels</td><td>Automated SMS replacement chain handles it automatically</td></tr>
+        <tr><td>Coordinator manually calls around when someone cancels</td><td>The replacement chain asks backups for you, in the app or by text</td></tr>
         <tr><td>More risk of volunteer burnout from over-rostering</td><td>Frequency caps and self-serve opt-outs built in</td></tr>
       </tbody>
     </table>
@@ -1218,7 +1219,7 @@
   <h2 class="section-title" id="a-key-concepts">Key Concepts</h2>
 
   <h3 class="sub-title" id="a-availability">Availability — Simple for Volunteers</h3>
-  <p>Before each build, Rostas can email your volunteers asking which upcoming dates they're available for. Volunteers receive a personalised link and see a simple calendar of dates. Everything starts as <strong>Available</strong> — volunteers only change the dates they can't make.</p>
+  <p>Before each build, Rostas can ask your volunteers which upcoming dates they're available for: in the Rostas app if they have it, otherwise by email, otherwise by text. They see a simple calendar of dates (<strong>Away</strong> in the app). Everything starts as <strong>Available</strong> — volunteers only change the dates they can't make.</p>
 
   <figure>
     <img src="Rostas_Intelligent_Roster_Assistant-5.jpg" alt="Frictionless volunteer experience — availability form" class="screenshot" width="1800" height="1012" loading="lazy" decoding="async">
@@ -1354,8 +1355,8 @@
       </thead>
       <tbody>
         <tr><td><strong>Frequency caps</strong></td><td>Set a maximum number of times each volunteer can be rostered per number of weeks. The engine never exceeds this, even if they're always available.</td></tr>
-        <tr><td><strong>Quiet hours</strong></td><td>No automated SMS during the quiet window you set in Settings (default 9pm–8am). Volunteers are never disturbed at night.</td></tr>
-        <tr><td><strong>Self-serve opt-out</strong></td><td>Volunteers can pause or opt out of SMS and email at any time using a link in any Rostas message — no need to contact you.&nbsp; They may be happy just to print out their roster.&nbsp;</td></tr>
+        <tr><td><strong>Quiet hours</strong></td><td>No texts or app notifications during the quiet window you set in Settings (default 9pm–8am). Volunteers are never disturbed at night.</td></tr>
+        <tr><td><strong>Self-serve opt-out</strong></td><td>Every email has a <strong>Manage email and SMS preferences</strong> link at the bottom, where volunteers can opt out of emails or texts. In the app's Settings they can stop requests to cover for others. No need to contact you. They may be happy just to print out their roster.</td></tr>
         <tr><td><strong>Relational rostering</strong></td><td>Rostas tries to schedule family members and preferred buddies on the same dates — making it easier to serve together or share transport.&nbsp;</td></tr>
       </tbody>
     </table>
@@ -1373,7 +1374,7 @@
       <tbody>
         <tr><td><strong>You — the coordinator</strong></td><td>Run the 6-step wizard each cycle, review the built roster, handle exceptions, manage volunteers and settings</td></tr>
         <tr><td><strong>Roster coordinators</strong> (if you have any)</td><td>Do the same for just the rosters you give them, with their own link. See <a href="#f-coord-link">Giving them their own link</a>.</td></tr>
-        <tr><td><strong>Your volunteers</strong></td><td>Respond to availability emails, set role preferences, accept or decline replacement requests by tapping the link in a text or email, or answering in the app.</td></tr>
+        <tr><td><strong>Your volunteers</strong></td><td>Answer availability and role requests (in the app, by email or by text), and accept or decline replacement requests in the app or from the link in a text or email.</td></tr>
         <tr><td><strong>Rostas</strong></td><td>Everything in between — building the roster, sending notifications, chasing replacements, sending reminders, enforcing frequency caps</td></tr>
       </tbody>
     </table>
@@ -1502,7 +1503,7 @@
   </figure>
 
   <h3 class="sub-title" id="b-step1">Step 2 — Your Organisation</h3>
-  <p>The first step establishes your organisation's identity. The name you enter here appears in every message sent to volunteers — availability emails, roster notifications, and SMS reminders.</p>
+  <p>The first step establishes your organisation's identity. The name you enter here appears in every message sent to volunteers — emails, texts and app notifications.</p>
 
   <figure>
     <img src="setup-step1-org.png" alt="Setup wizard Step 2 — Your Organisation, showing the organisation name, country, region and timezone fields" class="screenshot-mid" width="800" height="1092" loading="lazy" decoding="async">
@@ -1865,7 +1866,7 @@
       <li>✓ SMS test confirmed working</li>
       <li>Sample Music roster tried and removed (<a href="#b-tour">Getting Acquainted</a>)</li>
       <li>First roster set up with New Roster: volunteers in, and each one's profile set up</li>
-      <li>SMS and Email test modes turned off, just before you send your first real roster</li>
+      <li>SMS, Email and App push test modes turned off, just before you send your first real roster</li>
     </ul>
   </div>
 
@@ -2308,7 +2309,7 @@
 
   <figure>
     <img src="vol-detail-always-sms.png" alt="Profile left panel for Fiona Walsh showing five switches: Active, Email and SMS on, Always text off, Cover requests on, and App installed No" class="screenshot-sm" width="351" height="472" loading="lazy" decoding="async">
-    <figcaption>The left panel's switches. "Always text" opts a volunteer in to reminder texts even when they'd normally be reached by email; "Cover requests" off means the automatic replacement requests never ask them to cover.</figcaption>
+    <figcaption>The left panel's switches. "Always text" gives them the day-before reminder every time (an app notification if they have the app, otherwise a text); "Cover requests" off means the automatic replacement requests never ask them to cover.</figcaption>
   </figure>
 
   <div class="tbl-wrap">
@@ -2624,7 +2625,7 @@
 
   <figure>
     <img src="vol-roster-view.png" alt="Volunteer-facing roster view showing upcoming assignments on mobile" class="screenshot-mid" width="572" height="795" loading="lazy" decoding="async">
-    <figcaption>The volunteer roster view — shows upcoming assignments in a clean mobile-friendly layout. Volunteers access this via the link in their notification email.</figcaption>
+    <figcaption>The volunteer roster view — shows upcoming assignments in a clean mobile-friendly layout. Volunteers open this from the link in their roster email or text, or from <strong>Roster</strong> in the app.</figcaption>
   </figure>
 
   <figure>
@@ -3143,7 +3144,7 @@
   </div>
 
   <h3 class="sub-title" id="c-new-step1">Step 1 — Name &amp; Icon</h3>
-  <p>Give your roster a short name and choose an icon. The name appears in SMS messages, emails, and the coordinator app — so keep it brief and clear. A few words are kept for Rostas's own settings and can't be used as a roster name: Name, Email, Phone, ID, Key and Role.</p>
+  <p>Give your roster a short name and choose an icon. The name appears in texts, emails and the Rostas app — so keep it brief and clear. A few words are kept for Rostas's own settings and can't be used as a roster name: Name, Email, Phone, ID, Key and Role.</p>
 
   <figure>
     <img src="crops/new-roster-step0-schedule-2.png" data-full="new-roster-step0-schedule-2.png" alt="Set up a new roster: Step 1 of 6 — name entered and an icon picked from the icon panel on the right" class="screenshot crop" width="1059" height="521" loading="lazy" decoding="async">
@@ -3167,7 +3168,7 @@
 
   <div class="callout callout-tip">
     <span class="callout-icon">💡</span>
-    <strong>Role names matter.</strong> Use clear, specific names that volunteers will recognise — e.g. "Sound Desk", "Welcome Team", "Data Projection". These names appear in SMS messages and emails sent to volunteers.
+    <strong>Role names matter.</strong> Use clear, specific names that volunteers will recognise — e.g. "Sound Desk", "Welcome Team", "Data Projection". These names appear in the texts, emails and app notifications volunteers get.
   </div>
 
   <h3 class="sub-title" id="c-new-past-roster">Starting from a past roster</h3>
@@ -3672,7 +3673,7 @@
   </div>
 
   <h3 class="sub-title" id="c-menu-pause">Pause / Resume roster</h3>
-  <p>Pausing a roster stops all automatic activity for it straight away — no builds, no reminder emails or texts, no availability emails or nudges, and no replacement chains (a chain already running stops asking people) — without losing any history. Anything that falls due while it's paused is skipped, not saved up for later. The menu option and the row's state button both switch to <strong>Resume roster</strong> while paused; click either to pick back up exactly where you left off.</p>
+  <p>Pausing a roster stops all automatic activity for it straight away — no builds, no reminders (by email, text or app), no availability requests or nudges, and no replacement chains (a chain already running stops asking people) — without losing any history. Anything that falls due while it's paused is skipped, not saved up for later. The menu option and the row's state button both switch to <strong>Resume roster</strong> while paused; click either to pick back up exactly where you left off.</p>
 
   <h2 class="section-title" id="c-season">Choosing which dates to build</h2>
   <p>Before each build you confirm exactly which dates it covers, on the <strong>Build Dates</strong> screen. It lays out your roster's dates in three bands — what's already built, what this build will cover, and what's coming next — and lets you drop a date you don't want, shift the boundary between builds, or add a one-off extra date such as Christmas Day or Good Friday.</p>
@@ -4241,7 +4242,7 @@
         <figcaption>Check both people, roles and dates before you click Swap.</figcaption>
       </figure>
     </li>
-    <li>Click <strong>Swap</strong>. Both volunteers get an email and a text about their new date.</li>
+    <li>Click <strong>Swap</strong>. If the roster has already gone out, both volunteers are told: an email, and an app notification (or a text if they don't have the app). If it hasn't gone out yet, nothing is sent: they see their new dates when you send the roster.</li>
   </ol>
 
   <div class="callout callout-info">
@@ -4549,7 +4550,7 @@
 
   <h2 class="section-title" id="f-categories">Settings Categories</h2>
   <ul>
-    <li><strong>Organisation</strong> — your organisation's name, tagline, country calling code, contact email, website, volunteer-facing logo, and the logo shown at the top of reminder emails (Email logo URL). The organisation name is the most important field: it appears in every SMS and email sent to volunteers as [OrgName]. Every email Rostas sends also comes from this name. Get this right first.</li>
+    <li><strong>Organisation</strong> — your organisation's name, tagline, country calling code, contact email, website, volunteer-facing logo, and the logo shown at the top of reminder emails (Email logo URL). The organisation name is the most important field: it appears in every text, email and app notification sent to volunteers ([OrgName] in the wording). Every email Rostas sends also comes from this name. Get this right first.</li>
     <li><strong>Coordinator Contacts</strong> — the main coordinator's name, email and mobile, plus an optional coordinator for each roster (see <a href="#f-roster-coordinator">A different coordinator for one roster</a>). The last row, <strong>Roster coordinators</strong>, is where you give someone <a href="#f-coord-link">their own link</a>. The “no replacement found” email goes to the <strong>Organisation email</strong> under Organisation, unless the roster has its own coordinator.</li>
     <li><strong>SMS</strong> — the wording of every text Rostas sends (replacement request, manual replacement, taken off the roster, cross-roster ask, swap, availability nudge, reminder). Each has a live cost counter and a placeholder check. See <a href="#f-wording">Message wording</a> below. The last two rows are the switches <strong>SMS enabled</strong> and <strong>SMS test mode</strong> (see <a href="#f-quick-controls">Test modes and on/off switches</a>).</li>
     <li><strong>App</strong> — what volunteers see in the Rostas app. At the top are <strong>Set up News</strong> and <strong>Podcast address</strong> (see <a href="#f-app-content">News and podcasts in the app</a>). Below them is the wording of the app notifications that stand in for texts when a volunteer has the app. The last row is <strong>App push test mode</strong>.</li>
@@ -4778,7 +4779,7 @@
     <p><strong>SMS test mode</strong> (last row of the SMS section) — when true, every SMS that would go to a volunteer is redirected to the Main coordinator mobile instead. The message is prefixed with [TEST - would go to candidate]. Use this while setting up or testing replacement chains. Turn it off before your first real roster cycle. The System Status card shows an amber warning when test mode is on.</p>
   </div>
 
-  <p><strong>Quiet hours</strong> — SMS quiet hours start and end (Settings → Timing &amp; behaviour) are set as times of day, e.g. 9:00 PM and 8:00 AM. Rostas will not send any SMS outside this window, including replacement chain advances. If a replacement request hits quiet hours, it waits until the quiet period ends before texting the next candidate. The default is 9pm–8am.</p>
+  <p><strong>Quiet hours</strong> — SMS quiet hours start and end (Settings → Timing &amp; behaviour) are set as times of day, e.g. 9:00 PM and 8:00 AM. During this window Rostas holds texts and app notifications, including replacement requests, and sends them when it ends. Emails still go, and so does a roster you send in Step 6 to volunteers with the app; only its texts wait. The default is 9pm–8am.</p>
 
   <p><strong>Replacement timers</strong> (Settings → Timing &amp; behaviour) — three escalation speeds:</p>
   <ul>
@@ -4907,7 +4908,7 @@
 
   <div class="callout callout-info">
     <span class="callout-icon">💡</span>
-    <strong>Keeping SMS costs down.</strong> Reminders are the biggest driver of SMS use — one text per rostered volunteer before every rostered date. If you'd like to stretch your credits further, email reminders cost nothing, and you can rely on SMS mainly for the time-sensitive replacement chain. Your Rostas contact can help you tune this. If you change a text's wording, keep it under 160 characters and leave out emoji, or each text can cost two or three credits (see <a href="#f-wording">Message wording</a>).
+    <strong>Keeping SMS costs down.</strong> Getting volunteers onto the Rostas app saves the most. App notifications are free, and Rostas uses them in place of texts for reminders, replacement requests and roster changes. Keep <a href="#f-reminder-mode">Day-before reminders</a> on <strong>Remind non-responders</strong>, so texts only go to people without the app who haven't confirmed. Your Rostas contact can help you tune this. If you change a text's wording, keep it under 160 characters and leave out emoji, or each text can cost two or three credits (see <a href="#f-wording">Message wording</a>).
   </div>
 
   <h2 class="section-title" id="f-quick-controls">Test modes and on/off switches</h2>
@@ -4920,8 +4921,8 @@
       </thead>
       <tbody>
         <tr><td>SMS enabled</td><td>SMS, second-last row</td><td>Master switch for all SMS. Off = no SMS anywhere in the system</td><td>On</td></tr>
-        <tr><td>SMS test mode</td><td>SMS, last row</td><td>Sends every text to the main coordinator's phone instead of the volunteer. Use for testing.</td><td>Off</td></tr>
-        <tr><td>Email test mode</td><td>Email, last row</td><td>Sends every volunteer email to you instead (the Main coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>Off</td></tr>
+        <tr><td>SMS test mode</td><td>SMS, last row</td><td>Sends every text to the main coordinator's phone instead of the volunteer. Use for testing.</td><td>On in a new copy; turn off before your first real roster</td></tr>
+        <tr><td>Email test mode</td><td>Email, last row</td><td>Sends every volunteer email to you instead (the Main coordinator email, or the Organisation email if that's blank). Use for testing.</td><td>On in a new copy; turn off before your first real roster</td></tr>
         <tr><td>App push test mode</td><td>App, last row</td><td>Sends every app notification to the coordinator's own app instead. Use for testing.</td><td>Off</td></tr>
         <tr><td>Roster active (one per roster)</td><td>Advanced, last rows</td><td>Shows or hides a roster on the Builds dashboard and the Board. Doesn't stop its reminders — use Pause roster for that.</td><td>On</td></tr>
       </tbody>
@@ -5039,6 +5040,17 @@
     <li><strong>Is SMS turned off, or SMS test mode on?</strong> Both show in System Status, and the switches are the last two rows of the <a href="#f-quick-controls">SMS section</a> in Settings.</li>
     <li><strong>Is it quiet hours?</strong> Texts resume when they end.</li>
     <li><strong>Is your subscription paid?</strong> If a payment has failed, texts pause until it's sorted. Emails and app notifications keep working throughout.</li>
+  </ol>
+
+  <h3 class="sub-title" id="f-no-push">“A volunteer isn't getting app notifications”</h3>
+  <p>If an app notification doesn't arrive, Rostas sends a text instead, so first ask whether they had a text.</p>
+  <ol>
+    <li><strong>Was it during quiet hours?</strong> App notifications wait until quiet hours end, just like texts.</li>
+    <li><strong>Is App installed green on their profile?</strong> Red means they haven't opened the app in the last 90 days. <a href="#e-send-app-link">Send them their app link</a>.</li>
+    <li><strong>Are notifications on?</strong> Check <strong>Push notifications</strong> in the app's <a href="#e-volunteer-app-settings">Settings</a>, and that the phone's own settings allow notifications for Rostas.</li>
+    <li><strong>On an iPhone, do they open Rostas from its Home Screen icon?</strong> Notifications only work when Rostas was added to the Home Screen from Safari. See <a href="#e-volunteer-app-install">How volunteers install it</a>.</li>
+    <li><strong>Is App push test mode on?</strong> While it is, app notifications go to your own app instead.</li>
+    <li><strong>Did they remove your organisation from the app?</strong> Its notifications then come by text. They can add it again from their link (see <a href="#e-volunteer-app-orgs">Volunteers in more than one organisation</a>).</li>
   </ol>
 
   <h3 class="sub-title" id="f-text-reply">“A volunteer replied to the text and nothing happened”</h3>
@@ -5162,7 +5174,7 @@
         <tr><td><strong>Paused</strong></td><td>A roster you've stopped for a while from Builds → ⋯. Nothing is built and no replacements are asked for while it's paused. See <a href="#c-menu-pause">Pausing a roster</a>. A single <em>date</em> can be paused too, for a public or school holiday: builds skip it. See <a href="#c-season">Choosing which dates to build</a>.</td></tr>
         <tr><td><strong>Pending</strong></td><td>An amber card: the volunteer said they were Not sure about that date, so they're rostered provisionally until they confirm. In the app they see an amber <strong>Confirm</strong> pill. (The wizard's step circles also use “Pending” for a step you haven't reached yet.)</td></tr>
         <tr><td><strong>Poll</strong></td><td>A message that asks volunteers to mark a few choices (usually dates) Yes, If need be or No. You see the answers as a grid in Messages and replies. See <a href="#e-message-poll">Sending a poll</a>.</td></tr>
-        <tr><td><strong>Quiet hours</strong></td><td>The overnight window (9pm–8am unless you change it) when Rostas sends no texts. A chain waits and carries on when quiet hours end. Set in Settings → Timing &amp; behaviour.</td></tr>
+        <tr><td><strong>Quiet hours</strong></td><td>The overnight window (9pm–8am unless you change it) when Rostas sends no texts or app notifications. A chain waits and carries on when quiet hours end. Set in Settings → Timing &amp; behaviour.</td></tr>
         <tr><td><strong>Rebuild</strong></td><td>A button on the Board before you send: clears every assignment that hasn't been sent yet and works the whole roster out again. Your swaps and replacements on those dates are lost; dates already sent are never touched. Use it after a big change. See <a href="#c-rebuild-check">Checking the roster on the Board</a>.</td></tr>
         <tr><td><strong>Refill</strong></td><td>A button on the Board before you send: fills only the empty slots, using the latest availability. Everyone already placed stays put, including your swaps. Use it after late availability replies. See <a href="#c-rebuild-check">Checking the roster on the Board</a>.</td></tr>
         <tr><td><strong>Remind</strong></td><td>A button in Messages and replies: sends a message or poll again, with “Reminder:” in front, to just the people who haven't answered. See <a href="#e-message-box">Seeing the replies</a>.</td></tr>

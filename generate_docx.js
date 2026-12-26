@@ -612,16 +612,20 @@ async function buildContent($, imgs) {
       const cls = img.attr('class') || '';
       if (src && imgs[src]) {
         const { w, h } = imgSize(cls, imgs[src].w, imgs[src].h, +img.attr('width'));
+        const picture = new ImageRun({ data: imgs[src].data, type: imgs[src].type,
+          transformation: { width: dxaToEmu(w), height: dxaToEmu(h) } });
+        // Videos play on the web page; in Word and PDF the picture links to YouTube instead.
+        const videoHref = $el.hasClass('yt-video') ? $el.children('a').attr('href') : '';
+        const capText = (cap.attr('data-docx-caption') || cap.text()).trim();
         out.push(spacer(100));
         out.push(new Paragraph({
           alignment: AlignmentType.CENTER,
-          children: [new ImageRun({ data: imgs[src].data, type: imgs[src].type,
-            transformation: { width: dxaToEmu(w), height: dxaToEmu(h) } })],
+          children: [videoHref ? new ExternalHyperlink({ link: videoHref, children: [picture] }) : picture],
         }));
-        if (cap.length && cap.text().trim()) {
+        if (capText) {
           out.push(new Paragraph({
             alignment: AlignmentType.CENTER,
-            children: [new TextRun({ text: cap.text().trim(), italics: true, color: C.caption, size: 18 })],
+            children: [new TextRun({ text: capText, italics: true, color: C.caption, size: 18 })],
             spacing: { before: 40, after: 120 },
           }));
         }

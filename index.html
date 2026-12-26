@@ -485,6 +485,13 @@
     margin-bottom: 2rem;
   }
 
+  /* YouTube walkthroughs: the picture is swapped for the player when clicked */
+  .yt-video iframe {
+    display: block; width: 100%; max-width: 640px; aspect-ratio: 16 / 9;
+    border: 0; border-radius: 6px; background: #1a2e4a;
+  }
+  .yt-video.playing > a { display: none; }
+
   /* Video placeholder */
   #video-placeholder {
     background: linear-gradient(135deg, #1a2e4a 0%, #2b4570 100%);
@@ -538,6 +545,8 @@
     #sidebar { display: none; }
     #main { max-width: 100%; padding: 1rem; }
     .screenshot, .screenshot-mid, .screenshot-sm { box-shadow: none; }
+    .yt-video iframe { display: none; }
+    .yt-video.playing > a { display: inline; }
     #lightbox { display: none !important; }
   }
 
@@ -1888,10 +1897,11 @@
   </div>
 
   <!-- 23 Dec 2026: the wizard's first page links to this id (Phase14_NewRosterWizard.js),
-       so keep it if the video is replaced. Not class "screenshot": a click opens the video. -->
-  <figure id="first-roster-video">
-    <a href="https://www.youtube.com/watch?v=NVQPsO54Ulo" target="_blank" rel="noopener"><img src="first-roster-video.png" alt="Watch the walkthrough: Build your first roster (4 minutes, opens on YouTube)" width="1280" height="720" style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--border)"></a>
-    <figcaption>The first-roster walkthrough. Click the picture to open it on YouTube.</figcaption>
+       so keep it if the video is replaced. Not class "screenshot": a click plays the video here
+       (class "yt-video", script near the end). The link is the fallback, and what the Word and PDF copies use. -->
+  <figure id="first-roster-video" class="yt-video" data-title="Build your first roster">
+    <a href="https://www.youtube.com/watch?v=NVQPsO54Ulo" target="_blank" rel="noopener"><img src="first-roster-video.png" alt="Play the walkthrough: Build your first roster (4 minutes)" width="1280" height="720" style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--border)"></a>
+    <figcaption data-docx-caption="The first-roster walkthrough. Click the picture to open it on YouTube.">The first-roster walkthrough. Click the picture to play it here, or <a href="https://www.youtube.com/watch?v=NVQPsO54Ulo" target="_blank" rel="noopener">open it on YouTube</a>.</figcaption>
   </figure>
   <p>Prefer to watch? <a href="https://www.youtube.com/watch?v=NVQPsO54Ulo" target="_blank" rel="noopener">This 4-minute video</a> imports a volunteer list and a past roster, then builds the first roster.</p>
 
@@ -2303,10 +2313,11 @@
   <p>Click any volunteer in the list to open their profile. This is where you manage everything about that person — their contact details, which rosters they serve in, the roles they do, how often they serve, who they serve alongside, and their availability. The left panel holds their contact details and a tab pill per roster type; the right panel holds the settings for whichever roster tab is selected, so each roster a volunteer serves in has its own independent setup.</p>
 
   <!-- 26 Dec 2026: once a coordinator has opened this video from a profile, the picture there
-       is hidden, so this is the way back to it. A click opens the video, so not class "screenshot". -->
-  <figure id="profile-setup-video">
-    <a href="https://www.youtube.com/watch?v=6CclEALwX2A" target="_blank" rel="noopener"><img src="profile-setup-video.png" alt="Watch the walkthrough: Set up a volunteer's profile (3 minutes, opens on YouTube)" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--border)"></a>
-    <figcaption>The profile walkthrough. Click the picture to open it on YouTube.</figcaption>
+       is hidden, so this is the way back to it. A click plays the video here (class "yt-video"),
+       so not class "screenshot". -->
+  <figure id="profile-setup-video" class="yt-video" data-title="Set up a volunteer's profile">
+    <a href="https://www.youtube.com/watch?v=6CclEALwX2A" target="_blank" rel="noopener"><img src="profile-setup-video.png" alt="Play the walkthrough: Set up a volunteer's profile (3 minutes)" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--border)"></a>
+    <figcaption data-docx-caption="The profile walkthrough. Click the picture to open it on YouTube.">The profile walkthrough. Click the picture to play it here, or <a href="https://www.youtube.com/watch?v=6CclEALwX2A" target="_blank" rel="noopener">open it on YouTube</a>.</figcaption>
   </figure>
   <p>Prefer to watch? <a href="https://www.youtube.com/watch?v=6CclEALwX2A" target="_blank" rel="noopener">This 3-minute video</a> sets up one volunteer: their contact details, rosters, roles and how often they serve. Role links, serving together and On call only are explained further down this page.</p>
 
@@ -6262,6 +6273,37 @@
       window.open('https://rostas-user-guide.github.io/Rostas-User-Guide/editor.html?token=' + encodeURIComponent(token.trim()), '_blank');
     }
   }
+
+  // YouTube walkthroughs play on the page. Nothing loads from YouTube until the picture is
+  // clicked, and without this script (or in a saved copy of the page) the link still opens YouTube.
+  (function() {
+    if (!/^https?:$/.test(location.protocol)) return;
+    function stop(fig) {
+      var frame = fig.querySelector('iframe');
+      if (frame) frame.remove();
+      fig.classList.remove('playing');
+    }
+    var figs = document.querySelectorAll('.yt-video');
+    figs.forEach(function(fig) {
+      var link = fig.querySelector('a');
+      link.addEventListener('click', function(e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // they asked for a new tab
+        e.preventDefault();
+        figs.forEach(stop); // one video at a time
+        document.querySelectorAll('video').forEach(function(v) { v.pause(); });
+        var frame = document.createElement('iframe');
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + new URL(link.href).searchParams.get('v') +
+          '?autoplay=1&playsinline=1&rel=0';
+        frame.title = fig.dataset.title;
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube refuses to play without it
+        link.after(frame);
+        fig.classList.add('playing');
+        frame.focus();
+      });
+    });
+  })();
 
   function collapseSidebar() {
     document.body.classList.add('sidebar-collapsed');

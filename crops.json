@@ -265,7 +265,7 @@
     },
     "board-action-bar-chain": {
       "src": "board-action-bar-chain.png",
-      "box": [0, 139, 1700, 432],
+      "box": [0, 139, 1700, 431],
       "highlights": [[983, 155, 1331, 201], [315, 362, 469, 432]]
     },
     "board-action-bar-exhausted": {

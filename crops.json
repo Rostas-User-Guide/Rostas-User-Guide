@@ -280,8 +280,13 @@
     },
     "board-swap-confirm": {
       "src": "board-swap-confirm.png",
-      "box": [6, 142, 612, 518],
-      "highlights": [[42, 222, 576, 296]]
+      "box": [544, 146, 1156, 554],
+      "highlights": [[580, 228, 1120, 311]]
+    },
+    "board-swap-tell": {
+      "src": "board-swap-tell.png",
+      "box": [330, 176, 1370, 524],
+      "highlights": []
     },
     "board-replace-panel": {
       "src": "board-replace-panel.png",

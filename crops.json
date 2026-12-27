@@ -241,12 +241,12 @@
     "board-action-bar-filled": {
       "src": "board-action-bar-filled.png",
       "box": [0, 214, 1700, 412],
-      "highlights": [[983, 224, 1095, 255], [145, 327, 300, 397]]
+      "highlights": [[1061, 224, 1173, 255], [145, 327, 300, 397]]
     },
     "board-extra-button": {
       "src": "board-extra-button.png",
       "box": [0, 214, 1700, 498],
-      "highlights": [[1455, 224, 1567, 255], [654, 412, 809, 482]]
+      "highlights": [[1533, 224, 1645, 255], [654, 412, 809, 482]]
     },
     "board-extra-card": {
       "src": "board-extra-card.png",
@@ -266,22 +266,27 @@
     "board-action-bar-chain": {
       "src": "board-action-bar-chain.png",
       "box": [0, 139, 1700, 431],
-      "highlights": [[983, 155, 1331, 201], [315, 362, 469, 432]]
+      "highlights": [[1061, 161, 1409, 207], [315, 362, 469, 431]]
     },
     "board-action-bar-exhausted": {
       "src": "board-action-bar-exhausted.png",
       "box": [0, 214, 1700, 426],
-      "highlights": [[983, 224, 1095, 269], [484, 341, 639, 412]]
+      "highlights": [[1061, 224, 1173, 269], [484, 341, 639, 412]]
     },
     "board-action-bar-empty": {
       "src": "board-action-bar-empty.png",
       "box": [0, 214, 1700, 412],
-      "highlights": [[1101, 224, 1213, 255], [145, 327, 300, 397]]
+      "highlights": [[1179, 224, 1291, 255], [145, 327, 300, 397]]
     },
     "board-swap-confirm": {
       "src": "board-swap-confirm.png",
-      "box": [6, 142, 612, 518],
-      "highlights": [[42, 222, 576, 296]]
+      "box": [544, 146, 1156, 554],
+      "highlights": [[580, 228, 1120, 311]]
+    },
+    "board-swap-tell": {
+      "src": "board-swap-tell.png",
+      "box": [330, 176, 1370, 524],
+      "highlights": []
     },
     "board-replace-panel": {
       "src": "board-replace-panel.png",
@@ -435,13 +440,13 @@
     },
     "board-paused-action-bar": {
       "src": "board-paused-action-bar.png",
-      "box": [330, 505, 1920, 1140],
-      "highlights": [[1420, 535, 1822, 570], [1560, 1046, 1898, 1134]]
+      "box": [330, 505, 1920, 1149],
+      "highlights": [[1574, 526, 1858, 588], [1560, 1055, 1898, 1143]]
     },
     "board-paused-assign": {
       "src": "board-paused-assign.png",
-      "box": [330, 505, 1920, 1045],
-      "highlights": [[1639, 535, 1822, 570], [354, 665, 1190, 742]]
+      "box": [330, 505, 1920, 1054],
+      "highlights": [[1716, 526, 1858, 588], [354, 674, 1190, 751]]
     },
     "board-paused-filled-by-hand": {
       "src": "board-paused-filled-by-hand.png",

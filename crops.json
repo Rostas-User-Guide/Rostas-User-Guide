@@ -240,13 +240,13 @@
     },
     "board-action-bar-filled": {
       "src": "board-action-bar-filled.png",
-      "box": [0, 214, 1700, 412],
-      "highlights": [[1106, 224, 1204, 255], [145, 327, 300, 398]]
+      "box": [0, 214, 1700, 434],
+      "highlights": [[887, 235, 1015, 266], [145, 350, 300, 420]]
     },
     "board-extra-button": {
       "src": "board-extra-button.png",
       "box": [0, 214, 1700, 498],
-      "highlights": [[1531, 224, 1618, 255], [654, 413, 809, 482]]
+      "highlights": [[1423, 224, 1551, 255], [654, 412, 809, 482]]
     },
     "board-extra-card": {
       "src": "board-extra-card.png",
@@ -258,20 +258,25 @@
       "box": [330, 216, 1370, 480],
       "highlights": []
     },
+    "board-tell-both": {
+      "src": "board-tell-both.png",
+      "box": [330, 176, 1370, 524],
+      "highlights": []
+    },
     "board-action-bar-chain": {
       "src": "board-action-bar-chain.png",
-      "box": [0, 165, 1700, 431],
-      "highlights": [[902, 175, 1396, 206], [315, 362, 469, 431]]
+      "box": [0, 143, 1700, 431],
+      "highlights": [[887, 157, 1283, 202], [315, 362, 469, 431]]
     },
     "board-action-bar-exhausted": {
       "src": "board-action-bar-exhausted.png",
-      "box": [0, 214, 1700, 412],
-      "highlights": [[1017, 224, 1139, 255], [484, 327, 639, 398]]
+      "box": [0, 214, 1700, 426],
+      "highlights": [[887, 224, 1015, 269], [484, 341, 639, 412]]
     },
     "board-action-bar-empty": {
       "src": "board-action-bar-empty.png",
-      "box": [0, 214, 1700, 412],
-      "highlights": [[1210, 224, 1295, 255], [145, 327, 300, 398]]
+      "box": [0, 214, 1700, 434],
+      "highlights": [[1021, 235, 1149, 266], [145, 350, 300, 420]]
     },
     "board-swap-confirm": {
       "src": "board-swap-confirm.png",

@@ -30,8 +30,8 @@
     },
     "board-swap-armed": {
       "src": "board-swap-armed.png",
-      "box": [0, 150, 1632, 432],
-      "highlights": [[10, 164, 538, 210], [800, 280, 954, 346]]
+      "box": [0, 208, 1700, 582],
+      "highlights": [[10, 222, 526, 264], [646, 412, 817, 498]]
     },
     "roster-wizard-step2-roles": {
       "src": "roster-wizard-step2-roles.png",
@@ -455,8 +455,8 @@
     },
     "board-replace-oncall": {
       "src": "board-replace-oncall.png",
-      "box": [220, 414, 1280, 580],
-      "highlights": [[234, 520, 559, 572]]
+      "box": [0, 214, 1700, 643],
+      "highlights": [[16, 474, 304, 547]]
     },
     "profile-on-call": {
       "src": "vol-detail-overview.png",

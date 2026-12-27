@@ -33,7 +33,7 @@ USED_ELSEWHERE = {
     'app-your-roster.png',
 }
 MEDIA = re.compile(r'\.(png|jpe?g|gif|webp|svg|mp4)$', re.I)
-NAMED = re.compile(r'''[\w./ -]+?\.(?:png|jpe?g|gif|webp|svg|mp4)(?=['")\s])''', re.I)
+NAMED = re.compile(r'''[\w./ -]+?\.(?:png|jpe?g|gif|webp|svg|mp4)(?=['")\s?])''', re.I)
 
 
 def tracked():

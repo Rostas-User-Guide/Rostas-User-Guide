@@ -860,6 +860,7 @@
     </div>
     <div class="toc-children" id="children-e-detail">
       <a class="toc-item toc-h2" href="#e-detail-contact">Contact &amp; toggles</a>
+      <a class="toc-item toc-h2" href="#e-detail-inactive">Making someone inactive</a>
       <a class="toc-item toc-h2" href="#e-detail-new-link">Issuing a new link</a>
       <a class="toc-item toc-h2" href="#e-detail-roles">Roles</a>
       <a class="toc-item toc-h2" href="#e-detail-role-linking">Linking roles</a>
@@ -936,6 +937,7 @@
       <a class="toc-item toc-h2" href="#c-season-remove">Removing a date</a>
       <a class="toc-item toc-h2" href="#c-season-shift">Shifting the boundary</a>
       <a class="toc-item toc-h2" href="#c-season-add">Adding an extra date</a>
+      <a class="toc-item toc-h2" href="#c-season-ended">If the roster has ended</a>
     </div>
     <a class="toc-item toc-h1" href="#c-manage-roles">Adding and changing roles</a>
     <div class="toc-parent" id="parent-c-frequency">
@@ -2348,7 +2350,7 @@
     <table>
       <thead><tr><th>Toggle</th><th>What it controls</th></tr></thead>
       <tbody>
-        <tr><td><strong>Active</strong></td><td>Whether this volunteer appears in roster builds. Turn off to pause someone without deleting them.</td></tr>
+        <tr><td><strong>Active</strong></td><td>Whether this volunteer appears in roster builds. Turn off to pause someone without deleting them. If they're still down for coming dates, Rostas shows you which (see <a href="#e-detail-inactive">Making someone inactive</a>).</td></tr>
         <tr><td><strong>Email</strong></td><td>Whether they receive email notifications. Turn off if they've opted out or prefer SMS only.</td></tr>
         <tr><td><strong>SMS</strong></td><td>Whether they receive SMS messages at all. Turn off if they've opted out of texts.</td></tr>
         <tr><td><strong>Always text</strong></td><td>Gives this volunteer the day-before reminder every time, even after they have confirmed and the reminder mode would otherwise skip them (see <a href="#f-reminder-mode">Day-before reminders</a>). If they have the app, it comes as an app notification; otherwise as a text. Useful for volunteers who reliably miss email.</td></tr>
@@ -2362,6 +2364,15 @@
     <strong>App installed</strong> — beneath the toggles, a red or green dot shows whether this volunteer has the Rostas mobile app on their phone. Unlike the five toggles above, this isn't something you set — Rostas detects it automatically and turns it green once the volunteer has opened the app within the last 90 days. There's nothing to configure and no action required; it's simply information. The words underneath, also shown under the phone icon on the Profiles list, say which version they have: <strong>Play Store</strong> (the app from Google Play), <strong>App Store</strong> (the iPhone app from the App Store), <strong>Web app</strong> (Rostas added to their Home Screen) or <strong>Browser</strong> (they open Rostas in a web browser and haven't installed it). Someone with more than one is shown by the store app. No words means their phone hasn't told Rostas yet; it does so the next time they open the app.
     <p style="margin:0.5rem 0 0;">It's a handy way to spot who's worth encouraging toward the app: a red dot is your cue to mention it next time you see that volunteer, or to <a href="#e-send-app-link">send them their app link</a> straight away. Getting more volunteers onto the app pays off twice over — it makes it easier for them to check and adjust their own roster, and every reminder the app can deliver in place of a text is one less SMS your organisation pays for.</p>
   </div>
+
+  <h3 class="sub-title" id="e-detail-inactive">Making someone inactive</h3>
+  <p>Turn off <strong>Active</strong> on their profile, or choose <strong>Deactivate</strong> from their <strong>⋯</strong> menu in the Profiles list. They're left out of the next roster build and keep their history.</p>
+  <p>If they're still down for coming dates, a box called <em>(Name) is still on the roster</em> lists them and asks what to do:</p>
+  <ul>
+    <li><strong>Leave them on:</strong> they keep those dates and still get reminders. Choose this if they'll see out the current roster.</li>
+    <li><strong>Take them off:</strong> each date becomes a gap. You have an hour to fill the gaps on the Board; then, for dates already sent to volunteers, Rostas asks for cover one date a day, earliest first.</li>
+  </ul>
+  <p>Before you click <strong>Take them off</strong>, tick <strong>Let them know they're no longer rostered</strong> if you'd like Rostas to send them one message listing the dates already sent. It starts unticked, so you can tell them yourself.</p>
 
   <h3 class="sub-title" id="e-detail-new-link">Issuing a volunteer a new link</h3>
   <p>Every volunteer's emails, texts and app carry a link that is private to them. Anyone holding that link can see their roster, reply for them and set up the app as them, so treat it like a key. If a link may have got into the wrong hands, give the volunteer a new one:</p>
@@ -3765,6 +3776,9 @@
     <strong>Nothing changes until you save.</strong> Removing, shifting, or adding dates only takes effect once you click <strong>Continue to Roles →</strong> (in the wizard) or <strong>Save</strong> (when you opened Set Next Dates from the ⋯ menu) — leaving without saving discards your changes. When you open this screen standalone via Set Next Dates, saved changes apply from the next build onward; dates already built are never altered.
   </div>
 
+  <h3 class="sub-title" id="c-season-ended">If the roster has ended</h3>
+  <p>When a fixed-term roster is past its end date there are no dates left to build, so This Build says <em>This roster ended on</em> and the date. To carry on, pick a <strong>New end date</strong> and click <strong>Save and show dates</strong>. The next dates appear, on the same pattern and with the same roles, ready to check and build.</p>
+
   <!-- ══ MANAGING ROLES ══ -->
   <h2 class="section-title" id="c-manage-roles">Adding and changing roles</h2>
   <p>Once a roster exists, you can add, rename, re-size, reorder or retire its roles at any time:</p>
@@ -3924,7 +3938,7 @@
     <table>
       <thead><tr><th>Type</th><th>What it means</th></tr></thead>
       <tbody>
-        <tr><td><strong>Fixed-term</strong></td><td>The season has a real start and end date. Use it for anything with a natural finish — a school term, a set programme, a holiday series.</td></tr>
+        <tr><td><strong>Fixed-term</strong></td><td>The season has a real start and end date. Use it for anything with a natural finish — a school term, a set programme, a holiday series. To carry on after it ends, see <a href="#c-season-ended">If the roster has ended</a>.</td></tr>
         <tr><td><strong>Perpetual (ongoing)</strong></td><td>The roster runs indefinitely with no end date to manage. Rostas keeps enough weeks generated ahead automatically, so a perpetual roster never runs out of dates.</td></tr>
       </tbody>
     </table>
@@ -5464,6 +5478,7 @@
 "e-detail-relational": ["serve together","buddy","household","keep family together","never together","couple same Sunday"],
 "e-detail-availability": ["see someone's availability","their away dates","availability grid"],
 "e-detail-add-roster": ["add to another roster","joining music team","serves on two rosters"],
+"e-detail-inactive": ["deactivate a volunteer","make inactive","pause a volunteer","still on the roster","stop reminders for someone who left"],
 "e-detail-remove-roster": ["take off a roster","stopped serving","remove from team","no longer on the roster"],
 "e-volunteer-facing": ["what volunteers see","volunteer view","volunteer emails","what my people get"],
 "e-volunteer-found": ["found a replacement","found my own replacement","friend is covering","arranged cover","who's covering","book them in","swap with a friend"],
@@ -5504,6 +5519,7 @@
 "c-season": ["choose dates","which dates are built","this build next build"],
 "c-season-remove": ["skip a date","no service that week","exclude a date","cancel a date"],
 "c-season-shift": ["move boundary","pull a date in","build one more week"],
+"c-season-ended": ["roster ended","new end date","extend a roster","0 dates","no upcoming dates","next term"],
 "c-season-add": ["add Christmas Eve","extra service","Good Friday","special event date","one-off date","Easter"],
 "c-manage-roles": ["add a role","rename role","change roles","retire a role","new role"],
 "c-manage-roles-pause": ["role not needed over summer","pause a role","no morning tea for a few weeks"],

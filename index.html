@@ -976,6 +976,7 @@
       <a class="toc-item toc-h2" href="#d-decline">Finding a sub</a>
       <a class="toc-item toc-h2" href="#d-found-replacement">When a volunteer finds their own replacement</a>
       <a class="toc-item toc-h2" href="#d-empty">Emptying a slot</a>
+      <a class="toc-item toc-h2" href="#d-extra">Adding an extra person</a>
       <a class="toc-item toc-h2" href="#d-live">When the roster changes</a>
     </div>
     <div class="toc-parent" id="parent-d-replace">
@@ -1161,10 +1162,11 @@
       </ul>
     </div>
     <div class="howdoi-group">
-      <div class="howdoi-label">On the Board, week to week <span class="howdoi-count">8</span></div>
+      <div class="howdoi-label">On the Board, week to week <span class="howdoi-count">9</span></div>
       <ul>
         <li><a href="#d-swap" data-job>Swap two volunteers</a></li>
         <li><a href="#d-decline" data-job>Someone can't make it</a></li>
+        <li><a href="#d-extra" data-job>Add an extra person to a date</a></li>
         <li><a href="#d-empty" data-job>Take someone off without finding cover</a></li>
         <li><a href="#c-manage-roles-pause-fill" data-job>Put someone on a paused date</a></li>
         <li><a href="#d-replace" data-job>Choose who covers a gap yourself</a></li>
@@ -1286,7 +1288,7 @@
   <p>The Board is your day-to-day view of the current roster. It shows every slot, every date, and every volunteer assignment at a glance. A traffic light colour system tells you instantly what's filled, what's pending, and what needs attention.</p>
 
   <figure>
-    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board: roster buttons along the top, the colour key (Filled, Pending, Unfilled, Subs Chain, Subs exhausted) with the role-link and pairing keys, and the grid of dates and role columns with green, red dashed, grey Paused and one blue card" class="screenshot crop" width="1112" height="594" loading="lazy" decoding="async">
+    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board: roster buttons along the top, the colour key (Filled, Pending, Unfilled, Subs Chain, Subs exhausted) with the role-link and pairing keys, and the grid of dates and role columns with green, red dashed, grey Paused and one purple card" class="screenshot crop" width="1275" height="712" loading="lazy" decoding="async">
     <figcaption>The Roster Board — dates run down the left, roles across the top. Click any card to select it and take action. Use the roster buttons at the top to switch between rosters; the colour key is under the Board's title.</figcaption>
   </figure>
 
@@ -3802,7 +3804,7 @@
       <tbody>
         <tr><td><strong>Add a role</strong></td><td>Use the add option at the bottom of the list; enter the name and its minimum and maximum headcount.</td></tr>
         <tr><td><strong>Rename a role</strong></td><td>Use <strong>Rename</strong> on the role. The new name appears in future messages to volunteers.</td></tr>
-        <tr><td><strong>Change headcount</strong></td><td>Adjust the minimum and maximum for how many people the role needs each time.</td></tr>
+        <tr><td><strong>Change headcount</strong></td><td>Adjust the minimum and maximum for how many people the role needs each time. Dates you've already sent keep the number they had. To add someone to one of those, use <a href="#d-extra">+ Person on the Board</a>.</td></tr>
         <tr><td><strong>Set a start time</strong></td><td>Choose the role's time in the <strong>Time</strong> column (optional). It shows on the Roster Board, in the volunteer app and in emails straight after you save; choose <strong>No time</strong> to remove it.</td></tr>
         <tr><td><strong>Deactivate a role</strong></td><td>Switch it to <strong>Inactive</strong>. It drops out of future builds but keeps its history, and you can reactivate it any time.</td></tr>
         <tr><td><strong>Pause a role for some dates</strong></td><td>Click <strong>Pause dates…</strong> under the role and choose the first and last date to leave it out. See <a href="#c-manage-roles-pause">below</a>.</td></tr>
@@ -4032,11 +4034,11 @@
   <p>With <strong>more than one role</strong>, such as a Supervisor and two Helpers, each day groups its people under their role. Each role has its own coloured label, and the count in the date strip (<em>2/3</em>) shows how many places are filled. When a place is still empty, the count is red on a white background.</p>
 
   <figure>
-    <img src="crops/board-calendar-roles.png" data-full="board-calendar-roles.png" alt="The calendar Board of a shop with two roles. Each day lists one Supervisor, then two Helpers, under coloured role labels. 22 December shows 2/3 and an Unfilled Helper. The Calendar and List switch, beside Print / save as PDF, is ringed in red" class="screenshot crop" width="1222" height="491" loading="lazy" decoding="async">
+    <img src="crops/board-calendar-roles.png" data-full="board-calendar-roles.png" alt="The calendar Board of a shop with two roles. Each day lists one Supervisor, then two Helpers, under coloured role labels. 22 December shows 2/3 and an Unfilled Helper. The Calendar and List switch, beside Print / save as PDF, is ringed in red" class="screenshot crop" width="1222" height="503" loading="lazy" decoding="async">
     <figcaption>A Daily roster with two roles. The <strong>Calendar / List</strong> switch is beside <strong>Print / save as PDF</strong>.</figcaption>
   </figure>
 
-  <p>Click a card to <a href="#d-actions">replace, swap or empty it</a>, as on any Board.</p>
+  <p>Click a card to <a href="#d-actions">replace, swap or empty it</a>, or to <a href="#d-extra">add an extra person</a>, as on any Board.</p>
 
   <h3 class="sub-title" id="c-daily-layout">Calendar or List</h3>
   <p>Use the <strong>Calendar / List</strong> switch at the top of the Board to choose the layout. <strong>List</strong> has a row for each date and a column for each role, like the Board of a weekly roster. The browser you're using remembers your choice for each roster.</p>
@@ -4104,7 +4106,7 @@
   <p>The Board shows every roster date as a row, with roles as columns. Each cell shows the assigned volunteer's name and date. Colour coding tells you the status of each assignment at a glance.</p>
 
   <figure>
-    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board with the roster buttons highlighted at the top and the colour key highlighted under the title: Filled, Pending, Unfilled, Subs Chain and Subs exhausted circles. Below, the grid of dates and green role headings with Filled, Unfilled, Paused and one blue Subs Chain card" class="screenshot crop" width="1112" height="594" loading="lazy" decoding="async">
+    <img src="crops/board-overview.png" data-full="board-overview.png" alt="The Sunday Roster Board with the roster buttons highlighted at the top and the colour key highlighted under the title: Filled, Pending, Unfilled, Subs Chain and Subs exhausted circles. Below, the grid of dates and green role headings with Filled, Unfilled, Paused and one purple Subs exhausted card" class="screenshot crop" width="1275" height="712" loading="lazy" decoding="async">
     <figcaption>The Roster Board — dates run down the left, role columns across the top with green headings. Use the roster buttons at the very top to switch between rosters. The colour key sits under the Board's title, with the volunteer search on the right.</figcaption>
   </figure>
 
@@ -4132,14 +4134,14 @@
   <p>A Daily roster looks different: its Board is a monthly calendar, with the same cards and colours, and a <strong>Calendar / List</strong> switch if you prefer these rows. See <a href="#c-daily-board">The calendar Board</a>.</p>
 
   <h3 class="sub-title" id="d-legend">Legend and Frequency</h3>
-  <p>The colour key under the Board's title shows each colour as a small labelled circle: Filled, Pending and Unfilled on the first line, Subs Chain and Subs exhausted on the second (white excluded dates have no circle of their own). Beside it, the <strong>Role links</strong> and <strong>Relates to</strong> keys explain the small icons on the cards. To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned. For someone with <a href="#c-daily-week">Days a week</a> on a Daily roster it reads, for example, <em>2 days a week</em>, and clicking their card shows <em>Up to 2 days a week</em>.</p>
+  <p>The colour key under the Board's title shows each colour as a small labelled circle: Filled, Pending and Unfilled on the first line, Subs Chain and Subs exhausted on the second (white excluded dates have no circle of their own). Beside it, the <strong>Role links</strong> and <strong>Relates to</strong> keys explain the small icons on the cards, including the clock for an <strong>Early turn</strong>. To the right, the <strong>volunteer search</strong> (with ◀ ▶ navigation arrows) lets you find a specific person and step through volunteers one by one. The <strong>Frequency</strong> panel shows how often the currently searched volunteer is rostered and when they were last assigned. For someone with <a href="#c-daily-week">Days a week</a> on a Daily roster it reads, for example, <em>2 days a week</em>, and clicking their card shows <em>Up to 2 days a week</em>.</p>
 
   <h3 class="sub-title" id="d-print">Printing the roster</h3>
   <p>To print the roster for a noticeboard or to hand out:</p>
   <ol class="steps">
     <li>Click <strong>Print / save as PDF</strong> under the search box on the Board. The roster you're looking at opens in a new tab: every date as a row and every role as a column, with everyone's names. Weeks with no service say so, and people who declined are left out. (A Daily roster prints as you see it on the Board: as a calendar, or as this list. See <a href="#c-daily-layout">Calendar or List</a>.)
       <figure>
-        <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Sunday Roster Board: the colour key circles Filled, Pending, Unfilled, Subs Chain and Subs exhausted, the Role links and Relates to keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1112" height="90" loading="lazy" decoding="async">
+        <img src="crops/board-legend-print.png" data-full="board-legend-print.png" alt="Top of the Sunday Roster Board: the colour key circles Filled, Pending, Unfilled, Subs Chain and Subs exhausted, the Role links and Relates to keys, the volunteer search and the Print / save as PDF button" class="screenshot crop" width="1275" height="98" loading="lazy" decoding="async">
         <figcaption>The top of the Roster Board: the colour key on the left, and <strong>Print / save as PDF</strong> under the volunteer search.</figcaption>
       </figure>
     </li>
@@ -4152,24 +4154,24 @@
   <p>Click any card on the Board to select it. The card gets a navy border and an action bar appears above the green role headings, showing who is on the card, their frequency and any recent change, with buttons on the right. The buttons depend on the card: a Filled card has nothing to confirm, so it shows no fill button at all.</p>
 
   <figure>
-    <img src="crops/board-action-bar-filled.png" data-full="board-action-bar-filled.png" alt="Roster Board with Ben Nakamura's Filled card selected and the navy action bar showing Open Ben's Profile, Find sub (highlighted), Empty, a ticked Tell Ben box, Replace, Swap with and Close" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
-    <figcaption>A Filled card selected. The action bar shows Find sub, Empty, the Tell Ben box, Replace and Swap with…; there's no fill button because the card is already Filled. On the left, the bar says how often Ben serves, who he serves with and his linked role.</figcaption>
+    <img src="crops/board-action-bar-filled.png" data-full="board-action-bar-filled.png" alt="Roster Board with Ben Nakamura's Filled card selected and the navy action bar showing Open Ben's Profile, Find sub (highlighted), Empty, a ticked Tell Ben box, Replace, Swap with, + Person and Close" class="screenshot crop" width="1275" height="148" loading="lazy" decoding="async">
+    <figcaption>A Filled card selected. The action bar shows Find sub, Empty, the Tell Ben box, Replace, Swap with… and + Person; there's no fill button because the card is already Filled. On the left, the bar says how often Ben serves, who he serves with and his linked role.</figcaption>
   </figure>
 
   <p>A <strong>Pending</strong> card has the same buttons, with <strong>Confirm</strong> first.</p>
 
   <figure>
-    <img src="crops/board-action-bar-chain.png" data-full="board-action-bar-chain.png" alt="Roster Board with Rebecca Chen's blue Subs Chain card selected and the navy action bar showing Open Rebecca's Profile, Keep Rebecca, stop requests, Empty, Pick replacement, Swap with and Close" class="screenshot crop" width="1176" height="131" loading="lazy" decoding="async">
+    <img src="crops/board-action-bar-chain.png" data-full="board-action-bar-chain.png" alt="Roster Board with Rebecca Chen's blue Subs Chain card selected and the navy action bar showing Open Rebecca's Profile, Keep Rebecca, stop requests, Empty, Pick replacement, Swap with, + Person and Close" class="screenshot crop" width="1275" height="200" loading="lazy" decoding="async">
     <figcaption>A card in a Subs Chain (blue) selected. <strong>Keep Rebecca, stop requests</strong> keeps her on; <strong>Pick replacement</strong> lets you choose who covers instead of waiting for replies.</figcaption>
   </figure>
 
   <figure>
-    <img src="crops/board-action-bar-exhausted.png" data-full="board-action-bar-exhausted.png" alt="Roster Board with James Taufa's purple Subs exhausted card selected and the navy action bar showing Open James's Profile, Keep James, Empty, Pick replacement, Swap with and Close. His linked card in Door and Offering the same day has a bold green border" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
+    <img src="crops/board-action-bar-exhausted.png" data-full="board-action-bar-exhausted.png" alt="Roster Board with James Taufa's purple Subs exhausted card selected and the navy action bar showing Open James's Profile, Keep James, Empty, Pick replacement, Swap with, + Person and Close. His linked card in Door and Offering the same day has a bold green border" class="screenshot crop" width="1275" height="148" loading="lazy" decoding="async">
     <figcaption>A Subs exhausted (purple) card selected: the chain ran out of people to ask. <strong>Keep James</strong> keeps him on (there are no requests left to stop); <strong>Pick replacement</strong> lets you choose who covers.</figcaption>
   </figure>
 
   <figure>
-    <img src="crops/board-action-bar-empty.png" data-full="board-action-bar-empty.png" alt="Roster Board with Ben Nakamura's Filled card selected and the Empty button and the ticked Tell Ben box highlighted in the navy action bar, between Find sub and Replace" class="screenshot crop" width="1176" height="146" loading="lazy" decoding="async">
+    <img src="crops/board-action-bar-empty.png" data-full="board-action-bar-empty.png" alt="Roster Board with Ben Nakamura's Filled card selected and the Empty button and the ticked Tell Ben box highlighted in the navy action bar, between Find sub and Replace" class="screenshot crop" width="1275" height="148" loading="lazy" decoding="async">
     <figcaption>The <strong>Empty</strong> button sits next to <strong>Find sub</strong>, followed by the <strong>Tell Ben</strong> box. Use Empty to take someone off a card and leave the slot Unfilled, without asking anyone to cover.</figcaption>
   </figure>
 
@@ -4190,6 +4192,8 @@
         <tr><td><strong>Replace</strong></td><td>Any card with someone on it (reads <strong>Pick replacement</strong> on a Subs Chain or Subs exhausted card)</td><td>Opens the replacement panel so you choose who covers. See <a href="#d-replace">Choosing a replacement yourself</a>.</td></tr>
         <tr><td><strong>Assign volunteer</strong></td><td>Unfilled cards (red dashed)</td><td>Opens the same panel so you can fill the gap.</td></tr>
         <tr><td><strong>Swap with…</strong></td><td>Any card with someone on it</td><td>Swaps this assignment with another volunteer's slot — both move at once. Rostas flags any clashes as amber warnings, but they're advisory: you can always proceed.</td></tr>
+        <tr><td><strong>+ Person</strong></td><td>Any card with someone on it, except on a paused role</td><td>Adds an extra person to the same role on that date, beside the usual number. See <a href="#d-extra">Adding an extra person</a>.</td></tr>
+        <tr><td><strong>Remove</strong></td><td>Cards marked <strong>Extra</strong>, in place of Empty</td><td>Takes the extra person off, and their extra place goes with them, so no gap is left.</td></tr>
         <tr><td><strong>Close</strong></td><td>Every card</td><td>Deselects the card without making any changes.</td></tr>
       </tbody>
     </table>
@@ -4262,6 +4266,33 @@
     <strong>Empty, Find sub or Replace?</strong> All three take the person off. <strong>Find sub</strong> asks Rostas to find cover by app message or text. <strong>Replace</strong> lets you choose who covers now. <strong>Empty</strong> asks nobody and leaves the gap for you to fill later.
   </div>
 
+  <h3 class="sub-title" id="d-extra">Adding an extra person</h3>
+  <p>When one date needs more people than usual, for example a second person on Barista Coffee for a busy Sunday, add them from the Board. It changes that date only: the role keeps its usual number on every other date.</p>
+  <ol class="steps">
+    <li>Click the card of someone already on that role on that date.</li>
+    <li>Click <strong>+ Person</strong> in the action bar, next to <strong>Swap with…</strong>.
+      <figure>
+        <img src="crops/board-extra-button.png" data-full="board-extra-button.png" alt="Lisa Ngatai's Barista Coffee card on 20 December selected, with the + Person button highlighted in the action bar between Swap with and Close" class="screenshot crop" width="1275" height="213" loading="lazy" decoding="async">
+        <figcaption>Lisa's card selected. <strong>+ Person</strong> adds someone beside her on Barista Coffee for 20 December.</figcaption>
+      </figure>
+    </li>
+    <li>Click the person you want. It's the same list, in the same bands, as when you <a href="#d-replace">choose a replacement</a>, and you can search it by name.</li>
+    <li>If that date's roster has already gone out, Rostas asks whether to message them. Nobody is told unless you say so.</li>
+  </ol>
+  <figure>
+    <img src="crops/board-extra-card.png" data-full="board-extra-card.png" alt="The Board after adding Grace Hohepa: her card, marked Extra, sits directly under Lisa Ngatai's in the Barista Coffee column for 20 December, and the count for that date reads 12/12" class="screenshot crop" width="1125" height="332" loading="lazy" decoding="async">
+    <figcaption>Grace's card sits under Lisa's in the same column, marked <strong>Extra</strong>. The other columns stay as they were.</figcaption>
+  </figure>
+  <p>Good to know:</p>
+  <ul>
+    <li><strong>A gap is filled first.</strong> If that role has an Unfilled place on that date, the person goes into it instead of becoming an extra.</li>
+    <li><strong>You can add more than one.</strong> Each extra goes under the last. On a <a href="#c-daily-board">calendar Board</a>, extras are listed at the end of their role for that day.</li>
+    <li><strong>An extra card works like any other.</strong> You can replace, swap or find a sub for it. If the person can't make it, Rostas looks for cover in the usual way.</li>
+    <li><strong>To take an extra person off</strong>, click their card and click <strong>Remove</strong>. The extra place goes too. Leave the <strong>Tell …</strong> box ticked to let them know, or untick it if you've already told them.</li>
+    <li><strong>Refill and Complete Rebuild keep extras.</strong> You don't need to add them again.</li>
+  </ul>
+  <p>If the role needs more people on every date, change its headcount instead: see <a href="#c-manage-roles">Adding and changing roles</a>.</p>
+
   <h3 class="sub-title" id="d-live">When the roster changes while the Board is open</h3>
   <p>Volunteers answer texts and emails at any time, and other coordinators may be working on the same roster, so the Board keeps itself up to date:</p>
   <ul>
@@ -4307,7 +4338,7 @@
     <li>Click the card on the Board.</li>
     <li>Click <strong>Replace</strong> (or <strong>Assign volunteer</strong> on an Unfilled card). The replacement panel opens below the action bar. It shows everyone who could cover that role on that date, in coloured bands down the left, best fit first. Each card shows the person's name and how recently they've been rostered.
       <figure>
-        <img src="crops/board-replace-panel.png" data-full="board-replace-panel.png" alt="Mark's Prayer Ministry card on 27 December with the action bar (Open Mark's Profile, Find sub, Empty, Tell Mark, Replace, Swap with, Close) and the replacement panel below it: a Search names box, then bands for Best fit Primary role, Best fit Fillable role and Other options Bends a usual rule" class="screenshot crop" width="1176" height="248" loading="lazy" decoding="async">
+        <img src="crops/board-replace-panel.png" data-full="board-replace-panel.png" alt="Mark's Prayer Ministry card on 27 December with the action bar (Open Mark's Profile, Find sub, Empty, Tell Mark, Replace, Swap with, + Person, Close) and the replacement panel below it: a Search names box, then bands for Best fit Primary role, Best fit Fillable role and Other options Bends a usual rule" class="screenshot crop" width="1275" height="261" loading="lazy" decoding="async">
         <figcaption>The top of the replacement panel. The bands down the left say why each person is offered, best fit first; more bands follow further down. Up to seven cards fit across a band, then they wrap onto a new row.</figcaption>
       </figure>
     </li>
@@ -4344,7 +4375,7 @@
   <p>The <strong>Search names</strong> box at the top of the panel narrows the cards as you type. Bands with nobody matching are hidden, and if nobody matches at all the panel says "No one by that name." Clear the box with its ✕ to see everyone again.</p>
 
   <figure>
-    <img src="crops/board-replace-search.png" data-full="board-replace-search.png" alt="Replacement panel with Chen typed in the Search names box, leaving David Chen under Other options, Rebecca Chen under the tan Hasn't ticked this role band, and Liam Chen and Sophie Chen under the purple No roster band" class="screenshot crop" width="1176" height="250" loading="lazy" decoding="async">
+    <img src="crops/board-replace-search.png" data-full="board-replace-search.png" alt="Replacement panel with Chen typed in the Search names box, leaving David Chen under Other options, Rebecca Chen under the tan Hasn't ticked this role band, and Liam Chen and Sophie Chen under the purple No roster band" class="screenshot crop" width="1275" height="261" loading="lazy" decoding="async">
     <figcaption>Typing "Chen" leaves just the matching cards, still in their bands: here Other options, Hasn't ticked this role (tan) and No roster (purple).</figcaption>
   </figure>
 
@@ -4452,7 +4483,7 @@
   <ol class="steps">
     <li>Type their name in the <strong>Search volunteer…</strong> box at the top right of the Board. Their assignments are highlighted across the whole Board.
       <figure>
-        <img src="crops/board-search-highlight.png" data-full="board-search-highlight.png" alt="Sophie typed into the Sunday Board's search box. Her cards have gold borders, and the header shows Frequency: Once every 1 weeks, and Relates to: Ben Nakamura" class="screenshot crop" width="1176" height="452" loading="lazy" decoding="async">
+        <img src="crops/board-search-highlight.png" data-full="board-search-highlight.png" alt="Sophie typed into the Sunday Board's search box. Her cards have gold borders, and the header shows Frequency: Once every 1 weeks, and Relates to: Ben Nakamura" class="screenshot crop" width="1275" height="530" loading="lazy" decoding="async">
         <figcaption>Every one of the volunteer's assignments gets a gold border, so you can see their whole schedule at a glance. The header shows how often they serve and who they're paired with.</figcaption>
       </figure>
     </li>

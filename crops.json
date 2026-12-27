@@ -50,8 +50,8 @@
     },
     "board-overview": {
       "src": "board-overview.png",
-      "box": [0, 0, 1483, 792],
-      "highlights": [[27, 10, 751, 56], [28, 113, 327, 168]]
+      "box": [0, 0, 1700, 950],
+      "highlights": [[30, 10, 829, 63], [30, 120, 495, 190]]
     },
     "vol-import-csv-upload": {
       "src": "vol-import-csv-upload.png",
@@ -235,28 +235,38 @@
     },
     "board-legend-print": {
       "src": "board-legend-print.png",
-      "box": [0, 66, 1483, 186],
-      "highlights": [[28, 113, 327, 168], [1162, 134, 1472, 162]]
+      "box": [0, 74, 1700, 204],
+      "highlights": [[30, 120, 495, 190], [1325, 146, 1670, 180]]
     },
     "board-action-bar-filled": {
       "src": "board-action-bar-filled.png",
-      "box": [0, 0, 1568, 194],
-      "highlights": [[1003, 18, 1093, 44], [139, 116, 303, 183]]
+      "box": [0, 214, 1700, 412],
+      "highlights": [[1014, 225, 1112, 254], [145, 327, 300, 398]]
+    },
+    "board-extra-button": {
+      "src": "board-extra-button.png",
+      "box": [0, 214, 1700, 498],
+      "highlights": [[1531, 224, 1618, 255], [654, 413, 809, 482]]
+    },
+    "board-extra-card": {
+      "src": "board-extra-card.png",
+      "box": [0, 208, 1500, 650],
+      "highlights": [[654, 474, 809, 544]]
     },
     "board-action-bar-chain": {
       "src": "board-action-bar-chain.png",
-      "box": [0, 0, 1568, 175],
-      "highlights": [[898, 18, 1365, 44], [320, 99, 486, 172]]
+      "box": [0, 165, 1700, 431],
+      "highlights": [[902, 175, 1396, 206], [315, 362, 469, 431]]
     },
     "board-action-bar-exhausted": {
       "src": "board-action-bar-exhausted.png",
-      "box": [0, 0, 1568, 194],
-      "highlights": [[1006, 18, 1120, 44], [499, 113, 667, 184]]
+      "box": [0, 214, 1700, 412],
+      "highlights": [[1017, 224, 1139, 255], [484, 327, 639, 398]]
     },
     "board-action-bar-empty": {
       "src": "board-action-bar-empty.png",
-      "box": [0, 0, 1568, 194],
-      "highlights": [[1102, 18, 1268, 44], [139, 116, 303, 183]]
+      "box": [0, 214, 1700, 412],
+      "highlights": [[1119, 225, 1291, 254], [145, 327, 300, 398]]
     },
     "board-swap-confirm": {
       "src": "board-swap-confirm.png",
@@ -265,18 +275,18 @@
     },
     "board-replace-panel": {
       "src": "board-replace-panel.png",
-      "box": [0, 0, 1568, 330],
-      "highlights": [[20, 110, 125, 322]]
+      "box": [0, 214, 1700, 562],
+      "highlights": [[17, 322, 133, 556]]
     },
     "board-replace-search": {
       "src": "board-replace-search.png",
-      "box": [0, 0, 1568, 334],
-      "highlights": [[141, 66, 453, 92], [20, 110, 125, 324]]
+      "box": [0, 214, 1700, 562],
+      "highlights": [[145, 276, 470, 307], [17, 322, 133, 556]]
     },
     "board-search-highlight": {
       "src": "board-search-highlight.png",
-      "box": [0, 0, 1568, 603],
-      "highlights": [[1228, 12, 1557, 64], [859, 360, 1027, 430]]
+      "box": [0, 74, 1700, 780],
+      "highlights": [[1325, 86, 1670, 141], [824, 621, 978, 691]]
     },
     "settings-main-two-column": {
       "src": "settings-main.png",
@@ -510,8 +520,8 @@
     },
     "board-calendar-roles": {
       "src": "board-calendar-roles.png",
-      "box": [8, 78, 1637, 732],
-      "highlights": [[1235, 146, 1421, 180]]
+      "box": [8, 74, 1637, 745],
+      "highlights": [[1232, 147, 1417, 179]]
     }
   }
 }

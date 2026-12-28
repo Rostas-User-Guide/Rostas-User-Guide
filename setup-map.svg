@@ -41,7 +41,7 @@
   <g>
   <rect x="50" y="710" width="520" height="190" rx="18" fill="#ffffff" stroke="#1a2e4a" stroke-width="3"/>
   <text x="310.0" y="798" font-size="40" font-weight="700" fill="#1a2e4a" text-anchor="middle">Google&#x27;s warning</text>
-  <text x="310.0" y="848" font-size="34" font-weight="400" fill="#5a6a7e" text-anchor="middle">Advanced → Go to… (unsafe)</text>
+  <text x="310.0" y="848" font-size="34" font-weight="400" fill="#5a6a7e" text-anchor="middle">Click Go to… (unsafe)</text>
   </g>
   <g>
   <rect x="650" y="710" width="520" height="190" rx="18" fill="#fdf3dc" stroke="#b8932a" stroke-width="5"/>

@@ -101,7 +101,7 @@ section(420, "1 · Make your copy of Rostas", "  (about 10 minutes, once)", [
     ("Make your copy", ["From your welcome page"]),
     ("Share for updates", ["rostasapp@gmail.com", "as Editor"], "optional"),
     ("Deploy as Web app", ["Extensions → Apps Script", "→ Deploy"]),
-    ("Google's warning", ["Advanced → Go to… (unsafe)"]),
+    ("Google's warning", ["Click Go to… (unsafe)"]),
     ("Tick Select all", ["then Continue"], "critical"),
     ("Open Rostas", ["Open the Web app URL", "and bookmark it"]),
 ])

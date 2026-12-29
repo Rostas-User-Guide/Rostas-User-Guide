@@ -40,8 +40,8 @@
     },
     "vol-list": {
       "src": "vol-list.png",
-      "box": [0, 0, 1465, 658],
-      "highlights": [[564, 68, 1004, 123], [1098, 400, 1126, 444]]
+      "box": [0, 0, 1485, 675],
+      "highlights": [[412, 17, 624, 62], [1108, 13, 1457, 66]]
     },
     "builds-dashboard-rows": {
       "src": "builds-dashboard.png",
@@ -70,8 +70,8 @@
     },
     "vol-no-roles-list": {
       "src": "vol-no-roles-list.png",
-      "box": [0, 0, 1620, 206],
-      "highlights": [[422, 51, 666, 111]]
+      "box": [80, 94, 1565, 320],
+      "highlights": [[299, 178, 524, 232]]
     },
     "vol-bulk-select": {
       "src": "vol-bulk-select.png",
@@ -85,8 +85,8 @@
     },
     "vol-no-roles-profile": {
       "src": "vol-no-roles-profile.png",
-      "box": [400, 92, 1579, 404],
-      "highlights": [[1328, 189, 1553, 241]]
+      "box": [370, 84, 1632, 326],
+      "highlights": [[1393, 180, 1598, 228]]
     },
     "board-dominant-shadow-cards": {
       "src": "board-dominant-shadow-cards.png",
@@ -110,8 +110,8 @@
     },
     "vol-list-install-menu": {
       "src": "vol-list-install-menu.png",
-      "box": [70, 375, 1575, 850],
-      "highlights": [[1283, 545, 1510, 640]]
+      "box": [80, 324, 1565, 940],
+      "highlights": [[1285, 652, 1508, 752]]
     },
     "insights-overview-table": {
       "src": "insights-overview-table.png",
@@ -460,18 +460,18 @@
     },
     "profile-on-call": {
       "src": "vol-detail-overview.png",
-      "box": [362, 312, 792, 602],
-      "highlights": [[392, 549, 727, 574]]
+      "box": [366, 318, 802, 608],
+      "highlights": [[398, 556, 735, 582]]
     },
     "profile-frequency": {
       "src": "vol-detail-overview.png",
-      "box": [362, 312, 792, 602],
+      "box": [366, 318, 802, 608],
       "highlights": []
     },
     "profile-strict": {
       "src": "vol-detail-overview.png",
-      "box": [362, 312, 792, 602],
-      "highlights": [[392, 517, 672, 544]]
+      "box": [366, 318, 802, 608],
+      "highlights": [[398, 524, 678, 550]]
     },
     "wizard-build-reach": {
       "src": "wizard-build-reach.png",

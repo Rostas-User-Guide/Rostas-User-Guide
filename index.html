@@ -959,6 +959,7 @@
       <a class="toc-item toc-h2" href="#c-daily-open">Days open</a>
       <a class="toc-item toc-h2" href="#c-daily-usual">Usual days</a>
       <a class="toc-item toc-h2" href="#c-daily-week">Days a week</a>
+      <a class="toc-item toc-h2" href="#c-daily-shifts">More than one shift a day</a>
       <a class="toc-item toc-h2" href="#c-daily-dates">How far ahead</a>
       <a class="toc-item toc-h2" href="#c-daily-board">The calendar Board</a>
       <a class="toc-item toc-h2" href="#c-daily-layout">Calendar or List</a>
@@ -4024,7 +4025,7 @@
     <figcaption>This person can be rostered on Tuesdays and Thursdays, both days in the same week.</figcaption>
   </figure>
 
-  <p>Builds and replacement requests only use them on those days, and they're only asked about their availability for those days. You can still choose them for another day yourself on the Board.</p>
+  <p>Builds only use them on those days, and they're only asked about their availability for those days. If someone can't make it and nobody who usually does that day can be asked, or they've all been asked and no one said yes, replacement requests go to people who usually do other days. You can also choose them for another day yourself on the Board.</p>
 
   <h3 class="sub-title" id="c-daily-week">Days a week — the most they do in one week</h3>
   <p><strong>Days a week</strong> appears under the frequency pills when <strong>1wk</strong> is chosen on a Daily roster. Tap the most days this person will do in one week, from Monday to Sunday. It starts at <strong>1</strong>. If they come less often than every week, choose <strong>2wk</strong> or more instead, and Days a week goes away.</p>
@@ -4033,6 +4034,9 @@
     <span class="callout-icon">ℹ️</span>
     <strong>The two settings work together.</strong> Usual days says <em>which</em> days; Days a week says <em>how many</em>. With Tuesday and Thursday switched on, <strong>1</strong> gives them one of those days each week, and <strong>2</strong> lets them do both. It's a limit, not a promise: Rostas still shares the days around.
   </div>
+
+  <h3 class="sub-title" id="c-daily-shifts">More than one shift a day</h3>
+  <p>Make a Daily roster for each shift and put the time in its name, for example <em>Shop 10am-1pm</em> and <em>Shop 1-4pm</em>. With two or more Daily rosters, reminders, cover requests and other messages name the shift: "Can you cover Till (Shop 1-4pm) on Wed 6 Jan?" In the app, someone's shifts on the same day are listed in time order, using each roster's start time.</p>
 
   <h3 class="sub-title" id="c-daily-dates">How far ahead a Daily roster goes</h3>
   <p>Unless you change it, each build covers <strong>8 weeks</strong>, and volunteers can give their availability for the <strong>8 weeks after that</strong>. So <strong>Set Next Dates</strong> shows 16 weeks, with a column for each day you're open and a row for each week.</p>
@@ -4475,7 +4479,7 @@
     </table>
   </div>
 
-  <p><strong>Who isn't asked.</strong> Someone who was asked to cover anything in the last 7 days, or who still has a request to answer, isn't asked again. Nor is anyone already rostered that day, marked unavailable, or who has said they can't make that day. So a chain can run out straight away if everyone left is resting, unavailable or has no mobile number.</p>
+  <p><strong>Who isn't asked.</strong> Someone who was asked to cover anything in the last 7 days, or who still has a request to answer, isn't asked again. Nor is anyone already rostered that day, marked unavailable, or who has said they can't make that day. On a <a href="#c-daily">Daily roster</a>, people who usually do other days are asked last. So a chain can run out straight away if everyone left is resting, unavailable or has no mobile number.</p>
 
   <p>The request text carries a <strong>direct personalised link</strong> straight to the accept / decline page. See Part A for the full explanation.</p>
 
@@ -5242,7 +5246,7 @@
   </ol>
 
   <h3 class="sub-title" id="f-not-asked">“Why wasn't a particular volunteer asked to cover?”</h3>
-  <p>Rostas only asks volunteers who have <strong>ticked that role</strong> on their profile, and leaves out anyone who marked themselves <strong>unavailable for that date</strong>. Frequency caps also apply, and on a Daily roster so do their <a href="#c-daily-usual">Usual days</a> and <a href="#c-daily-week">Days a week</a>. If you know they'd happily do it, tick the role on their profile, or <a href="#d-replace">choose them yourself</a> on the Board.</p>
+  <p>Rostas only asks volunteers who have <strong>ticked that role</strong> on their profile, and leaves out anyone who marked themselves <strong>unavailable for that date</strong>. On a Daily roster, people whose <a href="#c-daily-usual">Usual days</a> don't include that day are asked last. If you know they'd happily do it, tick the role on their profile, or <a href="#d-replace">choose them yourself</a> on the Board.</p>
 
   <h3 class="sub-title" id="f-unable-to-open">“Sorry, unable to open the file at this time”</h3>
   <p>This Google message almost always means your browser is signed in to <strong>more than one Google account</strong>. Google can't tell which account should open Rostas, and you may see <code>u/1/</code> in the address bar. Rostas itself is fine.</p>
@@ -5316,7 +5320,7 @@
         <tr><td><strong>Standard wording</strong></td><td>What a roster's emails say when it has no wording of its own. See <a href="#f-roster-settings">Settings for each roster</a>.</td></tr>
         <tr><td><strong>Test mode</strong></td><td>A switch (SMS, Email and App push each have one) that sends every message to you instead of to volunteers, so you can try things safely. Each is the last row of its section in Settings. See <a href="#f-quick-controls">Test modes and on/off switches</a>.</td></tr>
         <tr><td><strong>Unfilled</strong></td><td>A red card: no one could be found for that slot. It needs you.</td></tr>
-        <tr><td><strong>Usual days</strong></td><td>On a Daily roster, the days of the week one volunteer can do. Builds and replacement requests only use them on those days. See <a href="#c-daily-usual">Usual days</a>.</td></tr>
+        <tr><td><strong>Usual days</strong></td><td>On a Daily roster, the days of the week one volunteer can do. Builds only use them on those days; replacement requests ask people on their usual days first. See <a href="#c-daily-usual">Usual days</a>.</td></tr>
       </tbody>
     </table>
   </div>
@@ -5616,6 +5620,7 @@
 "c-daily-open": ["days open","closed days","never open on Sunday","skip weekends"],
 "c-daily-usual": ["usual days","only Tuesdays","which days someone can do","regular day"],
 "c-daily-week": ["days a week","more than one day a week","twice a week","two days a week","full-time volunteer"],
+"c-daily-shifts": ["shifts","two shifts a day","morning and afternoon","which shift","shift name in texts"],
 "c-daily-dates": ["how far ahead daily","build weeks ahead","16 weeks","too many dates"],
 "c-daily-board": ["calendar board","monthly calendar","print a month","two roles","supervisor","helper"],
 "c-daily-layout": ["calendar or list","calendar view","list view","switch layout"],

@@ -808,6 +808,7 @@
       <a class="toc-item toc-h2" href="#b-copy-select-all">6. Choose what to share</a>
       <a class="toc-item toc-h2" href="#b-copy-url">7. Copy your Web app URL</a>
       <a class="toc-item toc-h2" href="#b-copy-open">8. Open Rostas</a>
+      <a class="toc-item toc-h2" href="#b-copy-update">Switching on an update</a>
     </div>
     <a class="toc-item toc-h1" href="#b-wizard">The Setup Wizard</a>
     <div class="toc-parent" id="parent-b-steps">
@@ -1446,12 +1447,12 @@
   <p>Click <strong>Make your copy of Rostas</strong> on your welcome page (or in the video guide), then <strong>Make a copy</strong>. Your own copy of the spreadsheet opens in a new tab.</p>
 
   <h3 class="sub-title" id="b-copy-share">2. Let Rostas keep your copy up to date (optional)</h3>
-  <p>In your new sheet, click <strong>Share</strong> (top right). Type <strong>rostasapp@gmail.com</strong>, choose <strong>Editor</strong>, and click <strong>Send</strong>. This lets Rostas send your copy fixes and new features, the same as every other organisation. Your copy then finishes setting each update up by itself, so once setup is done you never need to open the script editor.</p>
+  <p>In your new sheet, click <strong>Share</strong> (top right). Type <strong>rostasapp@gmail.com</strong>, choose <strong>Editor</strong>, and click <strong>Send</strong>. This lets Rostas send your copy fixes and new features, the same as every other organisation. When an update arrives, your Rostas home page tells you, and you switch it on in about a minute (see <a href="#b-copy-update">Switching on an update</a>).</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
     <strong>This step is your choice.</strong> Editor access lets Rostas open your sheet, and your sheet holds your volunteers' names and contact details. We only use it to update your copy of Rostas, never to look at, copy or change your volunteer or roster information. If you'd rather not give that access, simply skip this step: your copy keeps working just as it is, with every feature it has today. It won't get fixes and new features until you share it.
-    <p>You can also share only when you need to. When we let you know that an important update is ready, share your sheet as above, wait until we confirm your copy is updated, then remove the access: click <strong>Share</strong>, open the menu beside <strong>rostasapp@gmail.com</strong> and choose <strong>Remove access</strong>.</p>
+    <p>You can also share only when you need to. When we let you know that an important update is ready, share your sheet as above, wait until we confirm the update has been sent, then remove the access: click <strong>Share</strong>, open the menu beside <strong>rostasapp@gmail.com</strong> and choose <strong>Remove access</strong>.</p>
   </div>
 
   <h3 class="sub-title" id="b-copy-script">3. Open the script editor</h3>
@@ -1487,6 +1488,16 @@
     <span class="callout-icon">💡</span>
     <strong>Lost the link?</strong> Open your sheet, then <strong>Extensions → Apps Script → Deploy → Manage deployments</strong>, and copy the Web app URL again.
   </div>
+
+  <h3 class="sub-title" id="b-copy-update">Switching on an update</h3>
+  <p>If you share your sheet with Rostas, we send updates to your copy from time to time. When one arrives, an amber box on your Rostas home page says <strong>A Rostas update is ready to switch on</strong>. Sign in to the Google account that owns your Rostas sheet, then:</p>
+  <ol class="steps">
+    <li>In your sheet, open the <strong>Extensions</strong> menu and choose <strong>Apps Script</strong>.</li>
+    <li>Click <strong>Deploy</strong>, then <strong>Manage deployments</strong> (not New deployment).</li>
+    <li>Click the pencil. Under Version, choose <strong>New version</strong>.</li>
+    <li>Check that “Execute as” says <strong>Me</strong>, then click <strong>Deploy</strong>.</li>
+  </ol>
+  <p>Your links and bookmarks stay the same. Please do this soon after the box appears: until then, some parts of Rostas run the new version while your pages still run the old one.</p>
 
 
   <p>When you open Rostas for the first time, the setup wizard runs automatically. It takes about five minutes and covers the essentials: your organisation name, your contact details, and a quick SMS test to make sure everything is working before your first roster build.</p>
@@ -5490,6 +5501,7 @@
 "b-copy": ["install Rostas","first time setup","get started","set up my own copy","Google account setup"],
 "b-copy-make": ["make a copy","copy the spreadsheet","welcome page link","create my copy"],
 "b-copy-share": ["share with Rostas","get updates and fixes","editor access","let Rostas update my copy"],
+"b-copy-update": ["switch on an update","update is ready","new version","manage deployments","redeploy"],
 "b-copy-script": ["open apps script","extensions menu","script editor"],
 "b-copy-deploy": ["deploy","new deployment","web app settings","execute as me","anyone access"],
 "b-copy-warning": ["google says unverified","app not verified","unsafe warning","advanced go to Rostas","is it safe"],

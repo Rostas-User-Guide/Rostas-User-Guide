@@ -875,6 +875,17 @@
       <a class="toc-item toc-h2" href="#e-detail-add-roster">Putting a volunteer on another roster</a>
       <a class="toc-item toc-h2" href="#e-detail-remove-roster">Taking someone off a roster</a>
     </div>
+    <div class="toc-parent" id="parent-c-timesheet">
+      <a class="toc-parent-link" href="#c-timesheet">Timesheets for paid staff</a>
+      <button class="toc-toggle" data-target="children-c-timesheet" aria-label="Toggle"><span class="arrow">›</span></button>
+    </div>
+    <div class="toc-children" id="children-c-timesheet">
+      <a class="toc-item toc-h2" href="#c-timesheet-roles">Mark the paid roles</a>
+      <a class="toc-item toc-h2" href="#c-timesheet-person">Set up each paid person</a>
+      <a class="toc-item toc-h2" href="#c-timesheet-shifts">Check the shifts they worked</a>
+      <a class="toc-item toc-h2" href="#c-timesheet-all">Approve and export the pay period</a>
+      <a class="toc-item toc-h2" href="#c-timesheet-records">Keeping the records</a>
+    </div>
     <div class="toc-parent" id="parent-e-volunteer-facing">
       <a class="toc-parent-link" href="#e-volunteer-facing">What Volunteers See</a>
       <button class="toc-toggle" data-target="children-e-volunteer-facing" aria-label="Toggle"><span class="arrow">›</span></button>
@@ -964,17 +975,6 @@
       <a class="toc-item toc-h2" href="#c-daily-dates">How far ahead</a>
       <a class="toc-item toc-h2" href="#c-daily-board">The calendar Board</a>
       <a class="toc-item toc-h2" href="#c-daily-layout">Calendar or List</a>
-    </div>
-    <div class="toc-parent" id="parent-c-timesheet">
-      <a class="toc-parent-link" href="#c-timesheet">Timesheets for paid staff</a>
-      <button class="toc-toggle" data-target="children-c-timesheet" aria-label="Toggle"><span class="arrow">›</span></button>
-    </div>
-    <div class="toc-children" id="children-c-timesheet">
-      <a class="toc-item toc-h2" href="#c-timesheet-roles">Mark the paid roles</a>
-      <a class="toc-item toc-h2" href="#c-timesheet-person">Set up each paid person</a>
-      <a class="toc-item toc-h2" href="#c-timesheet-shifts">Check the shifts they worked</a>
-      <a class="toc-item toc-h2" href="#c-timesheet-all">Approve and export the pay period</a>
-      <a class="toc-item toc-h2" href="#c-timesheet-records">Keeping the records</a>
     </div>
     <a class="toc-item toc-h1" href="#c-reset">Clearing a roster's test data</a>
     <a class="toc-item toc-h1" href="#c-delete">Deleting a Roster</a>
@@ -2021,7 +2021,7 @@
   <div class="part-banner" id="part-e">
     <span class="part-label">Part C</span>
     <span class="part-title">Profiles</span>
-    <span class="part-sub">Volunteers list · Adding · Editing · Volunteer detail</span>
+    <span class="part-sub">Volunteers list · Adding · Editing · Volunteer detail · Timesheets</span>
   </div>
 
   <p>The Profiles section is where you manage everyone who serves in your organisation. Access it by clicking <strong>Profiles</strong> in the sidebar. From here you can view all volunteers, add new ones, edit details, view role lists, and manage per-roster settings like role preferences, frequency caps, and availability.</p>
@@ -2695,6 +2695,70 @@
     <span class="callout-icon">💡</span>
     <strong>Changed your mind?</strong> Click the same roster pill on their profile and choose <em>Add to Sunday roster</em> (or whichever roster it is). Dates you released aren't given back to them; put them back on a date from the Board if you need to.
   </div>
+
+  <h2 class="section-title" id="c-timesheet">Timesheets for paid staff</h2>
+  <p>Some organisations roster paid staff beside their volunteers: a shop manager, a barista, a vet nurse. Rostas can keep a timesheet for them. Each shift they work in a paid role is recorded from the roster, you correct the times if the shift ran differently, approve it, and export a file for your payroll.</p>
+  <p>Rostas keeps hours and rates only. It doesn't work out tax, holiday pay or payslips: your payroll does that from the file. Pay is private, so only the main coordinator sees the Timesheet pages. Roster coordinators can't open them, and they can't change a role's <strong>Paid</strong> tick.</p>
+
+  <h3 class="sub-title" id="c-timesheet-roles">1. Mark the paid roles</h3>
+  <p>Open <strong>Builds</strong>, click the <strong>⋯</strong> button on the roster's row, then <strong>Manage roles</strong> (see <a href="#c-manage-roles">Adding and changing roles</a>). For each paid role, set when it <strong>Starts</strong> and <strong>Ends</strong>, tick <strong>Paid</strong>, and click <strong>Save</strong>.</p>
+  <figure>
+    <img src="crops/manage-roles-paid.png" data-full="manage-roles-paid.png" alt="Manage roles for a shop roster: Shop Supervisor and Barista Coffee have a start and end time and Paid ticked; Shop Assistant and Sorting Room are not paid" class="screenshot crop" width="780" height="319" loading="lazy" decoding="async">
+    <figcaption>Shop Supervisor and Barista Coffee are paid roles. The start and end times become the rostered hours of each shift.</figcaption>
+  </figure>
+  <p>A volunteer who does a paid role is never paid for it. Only people you set up as an <strong>Employee</strong> or <strong>Contractor</strong> (next step) get shifts on a timesheet.</p>
+
+  <h3 class="sub-title" id="c-timesheet-person">2. Set up each paid person</h3>
+  <p>Once any role is Paid, every profile has a <strong>Timesheet</strong> button under <strong>Edit contact details</strong>. Open the person's profile and click it.</p>
+  <figure>
+    <img src="crops/profile-timesheet-button.png" data-full="profile-timesheet-button.png" alt="The left-hand card of a profile with the new Timesheet button under Edit contact details" class="screenshot crop" width="270" height="442" loading="lazy" decoding="async">
+    <figcaption>The <strong>Timesheet</strong> button shows once a role is ticked Paid.</figcaption>
+  </figure>
+  <p>On their Timesheet page, fill in:</p>
+  <ul>
+    <li><strong>Who they are</strong>: <strong>Volunteer</strong>, <strong>Employee</strong> or <strong>Contractor</strong>.</li>
+    <li><strong>How they're paid</strong>: <strong>Hourly</strong>, <strong>Per shift</strong> or <strong>Fixed per pay period</strong>, with the rate and the date it starts from. The rate is optional: your payroll keeps the real rates. A rate here gives an estimate on each shift and goes in the payroll file.</li>
+    <li><strong>A different rate for a role</strong>, if one role pays more. Leave a role blank to pay their usual rate.</li>
+    <li><strong>Payroll details</strong>: the <strong>Payroll ID</strong> your payroll knows them by, their start date, and for an employee the employment agreement, or for a contractor whether they're GST registered. Payroll matches people by Payroll ID, not by name, so fill it in.</li>
+  </ul>
+  <p>Click <strong>Save</strong>. When a rate changes, enter the new rate with a new <strong>From</strong> date. The old one is kept under <strong>Rates saved</strong>, so shifts before that date keep their old rate.</p>
+  <figure>
+    <img src="timesheet-person-settings.png" alt="A person's Timesheet page: Employee chosen, paid hourly at $27.50 from 3 March 2025, a different-rate box for each paid role, and payroll details with Payroll ID E1001" class="screenshot" width="1280" height="1040" loading="lazy" decoding="async">
+    <figcaption>Emma is an employee, paid hourly. The navy bar under her name moves between pay periods.</figcaption>
+  </figure>
+
+  <h3 class="sub-title" id="c-timesheet-shifts">3. Check the shifts they worked</h3>
+  <p>Once a shift's date has come, it appears under <strong>Shifts worked</strong> on the person's Timesheet page. Shifts come from the final roster, so swaps and replacements count, and a shift someone said they couldn't make isn't listed. The times start as rostered.</p>
+  <figure>
+    <img src="timesheet-shifts-worked.png" alt="Shifts worked for one fortnight: four approved shifts with an Unlock button, three open shifts with Save, Approve and Remove buttons, notes such as Stayed late for the stocktake, and totals of 43.25 hours" class="screenshot" width="952" height="800" loading="lazy" decoding="async">
+    <figcaption>Approved shifts are locked. Open shifts can still be changed. A note under a shift shows who changed it and why.</figcaption>
+  </figure>
+  <ul>
+    <li><strong>The shift ran differently?</strong> Change <strong>Start</strong>, <strong>Finish</strong> or <strong>Break (min)</strong> and click <strong>Save</strong>. The break is unpaid.</li>
+    <li><strong>It's right?</strong> Click <strong>Approve</strong>, or <strong>Approve all open shifts</strong> at the bottom. An approved shift is locked. To change it, click <strong>Unlock</strong> and give a reason.</li>
+    <li><strong>They didn't work it?</strong> Click <strong>Remove</strong> and give a reason. The shift stays on the page, greyed out and marked Removed, and isn't paid.</li>
+    <li><strong>They worked a shift that wasn't on the roster?</strong> Open <strong>Add a shift that wasn't on the roster</strong>, choose the date, the paid role and the times, and give a reason.</li>
+  </ul>
+  <p>Every change is written to the Audit_Log tab with who made it and when. The <strong>Estimate</strong> column is a guide only: your payroll works out the real pay.</p>
+
+  <h3 class="sub-title" id="c-timesheet-all">4. Approve and export the pay period</h3>
+  <p>On <strong>Profiles</strong>, click <strong>Timesheets</strong> (it shows once a role is Paid). This page lists every employee and contractor for one pay period. Use <strong>Earlier</strong> and <strong>Later</strong> in the navy bar to move between periods, and <strong>Open timesheet</strong> to go to one person.</p>
+  <figure>
+    <img src="crops/timesheets-all-staff-top.png" data-full="timesheets-all-staff.png" alt="The Timesheets page for 14 to 27 December 2026: buttons for Profiles, Approve all 6 open shifts and Export for payroll; a navy bar with Earlier, the dates and Later; and a card for each paid person with their shifts, hours and estimate" class="screenshot crop" width="795" height="345" loading="lazy" decoding="async">
+    <figcaption>One fortnight for all paid staff. Approve everyone's open shifts at once, then export them for payroll.</figcaption>
+  </figure>
+  <ol class="steps">
+    <li>The first time, open <strong>Pay cycle</strong> and choose whether staff are paid weekly, fortnightly or monthly, and a date a pay period starts on. Monthly periods run from the 1st to the end of the month.</li>
+    <li>Check each person's shifts. Fix any that ran differently on their own Timesheet page.</li>
+    <li>Click <strong>Approve all open shifts</strong>.</li>
+    <li>Click <strong>Export for payroll</strong>. Rostas downloads a CSV file of the approved shifts: Payroll ID, name, date, role, start and finish, break, hours, and the rate where one was entered. Import it into your payroll.</li>
+  </ol>
+  <p>If your browser blocks the download, copy the file from the box that appears on the page, or open the Timesheet_Export tab of your Rostas Sheet and choose <strong>File → Download → Comma-separated values (.csv)</strong>.</p>
+
+  <h3 class="sub-title" id="c-timesheet-records">Keeping the records</h3>
+  <p>Each shift is copied into the Timesheet_Shifts tab of your Rostas Sheet. From then on that row is the record: you can rebuild or archive the roster and the shift, its times and its approval stay. Rostas never deletes a row there. A removed shift is only marked Removed. Rates and payroll details are in the Pay_Settings and Pay_Rates tabs.</p>
+  <p>Keep these tabs for as long as the law says to keep time and wage records. In New Zealand, Australia and the United States, keeping them for at least 7 years after the end of the tax year the pay was for meets the national rules, but check the rules for your country, state and any employment agreement. Your payroll keeps the rest of the pay record, such as tax and leave.</p>
+  <p>Rostas never deletes these rows, but anyone who can edit your Rostas Sheet can change them, and anyone who can open it can read them. Share the Sheet only with people who may see pay, and keep the CSV files you export as your copy of what was approved.</p>
 
   <h2 class="section-title" id="e-volunteer-facing">What Volunteers See</h2>
   <p>Volunteers interact with Rostas through personalised links and, if they've installed it, the Rostas app. Installing is entirely optional: nothing depends on it, and a volunteer who never installs keeps using email and SMS links exactly as before. These are the main things volunteers are sent:</p>
@@ -4094,70 +4158,6 @@
   <p>Use the <strong>Calendar / List</strong> switch at the top of the Board to choose the layout. <strong>List</strong> has a row for each date and a column for each role, like the Board of a weekly roster. The browser you're using remembers your choice for each roster.</p>
   <p>Until you choose, a roster with more than 3 roles, or more than 6 people a day, opens as the list. You can still switch it to the calendar.</p>
   <p><a href="#d-print">Printing</a> gives you the layout you're looking at. The calendar prints one month to a page, or a fortnight to a page when a month won't fit.</p>
-
-  <h2 class="section-title" id="c-timesheet">Timesheets for paid staff</h2>
-  <p>Some organisations roster paid staff beside their volunteers: a shop manager, a barista, a vet nurse. Rostas can keep a timesheet for them. Each shift they work in a paid role is recorded from the roster, you correct the times if the shift ran differently, approve it, and export a file for your payroll.</p>
-  <p>Rostas keeps hours and rates only. It doesn't work out tax, holiday pay or payslips: your payroll does that from the file. Pay is private, so only the main coordinator sees the Timesheet pages. Roster coordinators can't open them, and they can't change a role's <strong>Paid</strong> tick.</p>
-
-  <h3 class="sub-title" id="c-timesheet-roles">1. Mark the paid roles</h3>
-  <p>Open <strong>Builds</strong>, click the <strong>⋯</strong> button on the roster's row, then <strong>Manage roles</strong> (see <a href="#c-manage-roles">Adding and changing roles</a>). For each paid role, set when it <strong>Starts</strong> and <strong>Ends</strong>, tick <strong>Paid</strong>, and click <strong>Save</strong>.</p>
-  <figure>
-    <img src="crops/manage-roles-paid.png" data-full="manage-roles-paid.png" alt="Manage roles for a shop roster: Shop Supervisor and Barista Coffee have a start and end time and Paid ticked; Shop Assistant and Sorting Room are not paid" class="screenshot crop" width="780" height="319" loading="lazy" decoding="async">
-    <figcaption>Shop Supervisor and Barista Coffee are paid roles. The start and end times become the rostered hours of each shift.</figcaption>
-  </figure>
-  <p>A volunteer who does a paid role is never paid for it. Only people you set up as an <strong>Employee</strong> or <strong>Contractor</strong> (next step) get shifts on a timesheet.</p>
-
-  <h3 class="sub-title" id="c-timesheet-person">2. Set up each paid person</h3>
-  <p>Once any role is Paid, every profile has a <strong>Timesheet</strong> button under <strong>Edit contact details</strong>. Open the person's profile and click it.</p>
-  <figure>
-    <img src="crops/profile-timesheet-button.png" data-full="profile-timesheet-button.png" alt="The left-hand card of a profile with the new Timesheet button under Edit contact details" class="screenshot crop" width="270" height="442" loading="lazy" decoding="async">
-    <figcaption>The <strong>Timesheet</strong> button shows once a role is ticked Paid.</figcaption>
-  </figure>
-  <p>On their Timesheet page, fill in:</p>
-  <ul>
-    <li><strong>Who they are</strong>: <strong>Volunteer</strong>, <strong>Employee</strong> or <strong>Contractor</strong>.</li>
-    <li><strong>How they're paid</strong>: <strong>Hourly</strong>, <strong>Per shift</strong> or <strong>Fixed per pay period</strong>, with the rate and the date it starts from. The rate is optional: your payroll keeps the real rates. A rate here gives an estimate on each shift and goes in the payroll file.</li>
-    <li><strong>A different rate for a role</strong>, if one role pays more. Leave a role blank to pay their usual rate.</li>
-    <li><strong>Payroll details</strong>: the <strong>Payroll ID</strong> your payroll knows them by, their start date, and for an employee the employment agreement, or for a contractor whether they're GST registered. Payroll matches people by Payroll ID, not by name, so fill it in.</li>
-  </ul>
-  <p>Click <strong>Save</strong>. When a rate changes, enter the new rate with a new <strong>From</strong> date. The old one is kept under <strong>Rates saved</strong>, so shifts before that date keep their old rate.</p>
-  <figure>
-    <img src="timesheet-person-settings.png" alt="A person's Timesheet page: Employee chosen, paid hourly at $27.50 from 3 March 2025, a different-rate box for each paid role, and payroll details with Payroll ID E1001" class="screenshot" width="1280" height="1040" loading="lazy" decoding="async">
-    <figcaption>Emma is an employee, paid hourly. The navy bar under her name moves between pay periods.</figcaption>
-  </figure>
-
-  <h3 class="sub-title" id="c-timesheet-shifts">3. Check the shifts they worked</h3>
-  <p>Once a shift's date has come, it appears under <strong>Shifts worked</strong> on the person's Timesheet page. Shifts come from the final roster, so swaps and replacements count, and a shift someone said they couldn't make isn't listed. The times start as rostered.</p>
-  <figure>
-    <img src="timesheet-shifts-worked.png" alt="Shifts worked for one fortnight: four approved shifts with an Unlock button, three open shifts with Save, Approve and Remove buttons, notes such as Stayed late for the stocktake, and totals of 43.25 hours" class="screenshot" width="952" height="800" loading="lazy" decoding="async">
-    <figcaption>Approved shifts are locked. Open shifts can still be changed. A note under a shift shows who changed it and why.</figcaption>
-  </figure>
-  <ul>
-    <li><strong>The shift ran differently?</strong> Change <strong>Start</strong>, <strong>Finish</strong> or <strong>Break (min)</strong> and click <strong>Save</strong>. The break is unpaid.</li>
-    <li><strong>It's right?</strong> Click <strong>Approve</strong>, or <strong>Approve all open shifts</strong> at the bottom. An approved shift is locked. To change it, click <strong>Unlock</strong> and give a reason.</li>
-    <li><strong>They didn't work it?</strong> Click <strong>Remove</strong> and give a reason. The shift stays on the page, greyed out and marked Removed, and isn't paid.</li>
-    <li><strong>They worked a shift that wasn't on the roster?</strong> Open <strong>Add a shift that wasn't on the roster</strong>, choose the date, the paid role and the times, and give a reason.</li>
-  </ul>
-  <p>Every change is written to the Audit_Log tab with who made it and when. The <strong>Estimate</strong> column is a guide only: your payroll works out the real pay.</p>
-
-  <h3 class="sub-title" id="c-timesheet-all">4. Approve and export the pay period</h3>
-  <p>On <strong>Profiles</strong>, click <strong>Timesheets</strong> (it shows once a role is Paid). This page lists every employee and contractor for one pay period. Use <strong>Earlier</strong> and <strong>Later</strong> in the navy bar to move between periods, and <strong>Open timesheet</strong> to go to one person.</p>
-  <figure>
-    <img src="crops/timesheets-all-staff-top.png" data-full="timesheets-all-staff.png" alt="The Timesheets page for 14 to 27 December 2026: buttons for Profiles, Approve all 6 open shifts and Export for payroll; a navy bar with Earlier, the dates and Later; and a card for each paid person with their shifts, hours and estimate" class="screenshot crop" width="795" height="345" loading="lazy" decoding="async">
-    <figcaption>One fortnight for all paid staff. Approve everyone's open shifts at once, then export them for payroll.</figcaption>
-  </figure>
-  <ol class="steps">
-    <li>The first time, open <strong>Pay cycle</strong> and choose whether staff are paid weekly, fortnightly or monthly, and a date a pay period starts on. Monthly periods run from the 1st to the end of the month.</li>
-    <li>Check each person's shifts. Fix any that ran differently on their own Timesheet page.</li>
-    <li>Click <strong>Approve all open shifts</strong>.</li>
-    <li>Click <strong>Export for payroll</strong>. Rostas downloads a CSV file of the approved shifts: Payroll ID, name, date, role, start and finish, break, hours, and the rate where one was entered. Import it into your payroll.</li>
-  </ol>
-  <p>If your browser blocks the download, copy the file from the box that appears on the page, or open the Timesheet_Export tab of your Rostas Sheet and choose <strong>File → Download → Comma-separated values (.csv)</strong>.</p>
-
-  <h3 class="sub-title" id="c-timesheet-records">Keeping the records</h3>
-  <p>Each shift is copied into the Timesheet_Shifts tab of your Rostas Sheet. From then on that row is the record: you can rebuild or archive the roster and the shift, its times and its approval stay. Rostas never deletes a row there. A removed shift is only marked Removed. Rates and payroll details are in the Pay_Settings and Pay_Rates tabs.</p>
-  <p>Keep these tabs for as long as the law says to keep time and wage records. In New Zealand, Australia and the United States, keeping them for at least 7 years after the end of the tax year the pay was for meets the national rules, but check the rules for your country, state and any employment agreement. Your payroll keeps the rest of the pay record, such as tax and leave.</p>
-  <p>Rostas never deletes these rows, but anyone who can edit your Rostas Sheet can change them, and anyone who can open it can read them. Share the Sheet only with people who may see pay, and keep the CSV files you export as your copy of what was approved.</p>
 
   <h2 class="section-title" id="c-reset">Clearing a roster's test data</h2>
   <p><strong>Reset roster data</strong> clears a roster type's history (built assignments, availability responses, replacement chains) without touching the roster's setup: its roles, volunteers, and season stay exactly as they are. </p>

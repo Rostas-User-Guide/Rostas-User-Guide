@@ -808,6 +808,7 @@
       <a class="toc-item toc-h2" href="#b-copy-select-all">6. Choose what to share</a>
       <a class="toc-item toc-h2" href="#b-copy-url">7. Copy your Web app URL</a>
       <a class="toc-item toc-h2" href="#b-copy-open">8. Open Rostas</a>
+      <a class="toc-item toc-h2" href="#b-copy-allow">Allowing an update</a>
       <a class="toc-item toc-h2" href="#b-copy-update">Switching on an update</a>
     </div>
     <a class="toc-item toc-h1" href="#b-wizard">The Setup Wizard</a>
@@ -1455,7 +1456,7 @@
   <div class="callout callout-info">
     <span class="callout-icon">ℹ️</span>
     <strong>What sharing lets us see.</strong> Your sheet belongs to you, in your own Google account, and no one can open it unless you share it with them. Sharing it with us means we can open it, and it holds your volunteers' names and contact details. We only use that access to update your copy of Rostas, never to look at, copy or change your volunteer or roster information. Sharing is your choice, and you can stop at any time. If you'd rather not, Rostas still works, but it won't get new features or fixes until you share.
-    <p>You can also share only when you need to. When we let you know that an important update is ready, share your sheet as above, wait until we confirm the update has been sent, then remove the access: click <strong>Share</strong>, open the menu beside <strong>rostasapp@gmail.com</strong> and choose <strong>Remove access</strong>.</p>
+    <p>You can also share only when an update is ready. Your Rostas home page tells you, and one click gives us access for 24 hours at most. See <a href="#b-copy-allow">Allowing an update</a>.</p>
   </div>
 
   <h3 class="sub-title" id="b-copy-script">3. Open the script editor</h3>
@@ -1508,15 +1509,27 @@
     <strong>Signed in to more than one Google account?</strong> If your browser is signed in to two Google accounts at once (for example your personal Gmail and your organisation's account), the setup page won't open: you'll see <strong>"Sorry, unable to open the file at this time"</strong>. This is a Google limitation, not a fault in your copy. The simplest fix is to make a <strong>Rostas</strong> browser profile with only your organisation's account in it, and do the setup there. It takes two minutes. See <a href="#b-desktop-app">Put Rostas on your desktop</a>. For a quick one-off, you can also open the setup link in a private window (Chrome: <strong>Ctrl+Shift+N</strong> on Windows, <strong>⌘+Shift+N</strong> on a Mac).
   </div>
 
+  <h3 class="sub-title" id="b-copy-allow">Allowing an update</h3>
+  <p>If your sheet isn't shared with Rostas, your home page shows <strong>A Rostas update is ready</strong> when there is one. Your main coordinator can choose:</p>
+  <ul>
+    <li><strong>Allow update.</strong> Rostas can open your spreadsheet until the update arrives, or for 24 hours at most. Access then ends by itself.</li>
+    <li><strong>Always allow.</strong> Rostas can open your spreadsheet until you turn this off, so you won't be asked each time.</li>
+  </ul>
+  <p>Google can only share the whole spreadsheet, so your volunteers' details can be seen while access is on. We only use it to update your copy.</p>
+  <p>To check or change this at any time, open <strong>Settings → Advanced → Rostas updates</strong>. It says whether access is on, and until when. Click <strong>Turn off</strong> to end it straight away.</p>
+
   <h3 class="sub-title" id="b-copy-update">Switching on an update</h3>
-  <p>If you share your sheet with Rostas, we send updates to your copy from time to time. When one arrives, an amber box on your Rostas home page says <strong>A Rostas update is ready to switch on</strong>. Sign in to the Google account that owns your Rostas sheet, then:</p>
+  <p>After an update has been sent, an amber box on your Rostas home page says <strong>A Rostas update is ready to switch on</strong>. This takes about a minute, on a computer. Google asks the owner of your Rostas spreadsheet to do it.</p>
   <ol class="steps">
-    <li>In your sheet, open the <strong>Extensions</strong> menu and choose <strong>Apps Script</strong>.</li>
-    <li>Click <strong>Deploy</strong>, then <strong>Manage deployments</strong> (not New deployment).</li>
+    <li>Click <strong>Switch it on</strong>. The steps open, with the owner's email address at the top.</li>
+    <li>Click <strong>Open Google's screen</strong>. If Google asks, sign in with the owner's account.</li>
+    <li>Top right, click <strong>Deploy</strong>, then <strong>Manage deployments</strong> (not New deployment).</li>
     <li>Click the pencil. Under Version, choose <strong>New version</strong>.</li>
     <li>Check that “Execute as” says <strong>Me</strong>, then click <strong>Deploy</strong>.</li>
+    <li>Close Google's screen, go back to Rostas and click <strong>I've clicked Deploy</strong>. The amber box goes away.</li>
   </ol>
   <p>Your links and bookmarks stay the same. Please do this soon after the box appears: until then, some parts of Rostas run the new version while your pages still run the old one.</p>
+  <p>If your amber box shows a list of steps instead of a button, follow those steps. The button appears after your next update.</p>
 
   <h2 class="section-title" id="b-wizard">The Setup Wizard</h2>
   <p>The wizard has five steps (Licence, Organisation, Your Details, SMS and Done), shown across the top of the screen. You can see at a glance how far through you are and what's coming next.</p>
@@ -5085,9 +5098,10 @@
 
   <h2 class="section-title" id="f-advanced">Advanced Settings</h2>
   <p>The Advanced section is the last one in Settings. Most of it is settings that the system needs to function but that coordinators rarely need to touch. Each of those has a small lock icon, and changing them incorrectly can cause roster builds to fail or SMS links to break.</p>
-  <p>Two kinds of row in Advanced have no lock and open straight away, like any other setting:</p>
+  <p>Three kinds of row in Advanced have no lock and open straight away, like any other setting:</p>
   <ul>
     <li><strong>Volunteer database</strong>: the first row. It's where you choose Infoodle, Planning Center, your own Google Sheet or no database (see <a href="#appendix-volunteer-database">Choosing your volunteer database</a>).</li>
+    <li><strong>Rostas updates</strong>: whether Rostas can open your spreadsheet to send an update, and buttons to allow it or turn it off (see <a href="#b-copy-allow">Allowing an update</a>).</li>
     <li><strong>Roster active</strong>: the last rows, one switch per roster (for example <strong>Sunday roster active</strong>). Turn one off to hide that roster on the Builds dashboard and the Board for a while. Hiding a roster doesn't stop its reminders; to stop everything, use <strong>Pause roster</strong> (Builds → ⋯).</li>
   </ul>
   <p>To edit a locked advanced setting:</p>
@@ -5517,7 +5531,8 @@
 "b-copy": ["install Rostas","first time setup","get started","set up my own copy","Google account setup"],
 "b-copy-make": ["make a copy","copy the spreadsheet","welcome page link","create my copy"],
 "b-copy-share": ["share with Rostas","get updates and fixes","editor access","let Rostas update my copy"],
-"b-copy-update": ["switch on an update","update is ready","new version","manage deployments","redeploy"],
+"b-copy-allow": ["allow update","always allow","rostas updates","turn off access","temporary access","24 hours"],
+"b-copy-update": ["switch on an update","switch it on","update is ready","new version","manage deployments","redeploy"],
 "b-copy-script": ["open apps script","extensions menu","script editor"],
 "b-copy-deploy": ["deploy","new deployment","web app settings","execute as me","anyone access"],
 "b-copy-warning": ["google says unverified","app not verified","unsafe warning","advanced go to Rostas","is it safe"],

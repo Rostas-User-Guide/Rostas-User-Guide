@@ -537,6 +537,21 @@
       "src": "board-calendar-roles.png",
       "box": [8, 74, 1637, 745],
       "highlights": [[1232, 147, 1417, 179]]
+    },
+    "manage-roles-paid": {
+      "src": "manage-roles-paid.png",
+      "box": [0, 80, 1040, 505],
+      "highlights": [[572, 136, 756, 481]]
+    },
+    "profile-timesheet-button": {
+      "src": "profile-timesheet-button.png",
+      "box": [0, 0, 360, 590],
+      "highlights": [[29, 462, 239, 501]]
+    },
+    "timesheets-all-staff-top": {
+      "src": "timesheets-all-staff.png",
+      "box": [220, 0, 1280, 460],
+      "highlights": [[765, 9, 1255, 46]]
     }
   }
 }

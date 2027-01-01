@@ -1755,7 +1755,7 @@
       <thead><tr><th>Step</th><th>What it's for</th><th>With the sample</th></tr></thead>
       <tbody>
         <tr><td><strong>1. Confirm Dates</strong></td><td>Choose which Sundays this build covers.</td><td>Try the date controls (below), then click <strong>Continue to Roles →</strong>.</td></tr>
-        <tr><td><strong>2. Roles</strong></td><td>Check each role's headcount (Min and Max) and start time.</td><td>Nothing to change. Click <strong>Continue to Role Prefs →</strong>.</td></tr>
+        <tr><td><strong>2. Roles</strong></td><td>Check each role's headcount (Min and Max) and its times, if it has any.</td><td>Nothing to change. Click <strong>Continue to Role Prefs →</strong>.</td></tr>
         <tr><td><strong>3. Role Prefs</strong></td><td>Ask volunteers which roles suit them.</td><td>Every sample volunteer already has roles. Choose <strong>Skip this step</strong>.</td></tr>
         <tr><td><strong>4. Availability</strong></td><td>Ask volunteers which dates they can't do.</td><td>Choose <strong>Build with everyone available</strong> → <strong>Build roster</strong>. This builds straight away.</td></tr>
         <tr><td><strong>5. Build &amp; Check</strong></td><td>Rostas fills the roster, then you check it on the Board.</td><td>The Board opens by itself when the build is done (a minute or two).</td></tr>
@@ -1779,7 +1779,7 @@
     <figcaption>Confirm Dates for the sample roster: 8 Sundays in This Build, 8 in Next Build. The blue arrows sit at the end of This Build and the start of Next Build.</figcaption>
   </figure>
 
-  <p><strong>Roles.</strong> The <strong>Edit Roles</strong> card lists the six sample roles, each with its <strong>Min</strong> and <strong>Max</strong> headcount, the time it <strong>Starts</strong> and an <strong>Active</strong> tick box. <strong>Pause dates…</strong> under a role takes it off for a stretch of Sundays, and <strong>+ Add a role</strong> adds one. The sample needs no changes, so click <strong>Continue to Role Prefs →</strong>.</p>
+  <p><strong>Roles.</strong> The <strong>Edit Roles</strong> card lists the six sample roles, each with its <strong>Min</strong> and <strong>Max</strong> headcount, the times it <strong>Starts</strong> and <strong>Ends</strong> (both optional) and an <strong>Active</strong> tick box. <strong>Pause dates…</strong> under a role takes it off for a stretch of Sundays, and <strong>+ Add a role</strong> adds one. The sample needs no changes, so click <strong>Continue to Role Prefs →</strong>.</p>
 
   <figure>
     <img src="tour-roles.png" alt="Roles, Step 2 of 6: Back, Continue to Role Prefs, and the Edit Roles card with Add a role. Worship Lead, Guitar and Bass each show Min 1, Max 1, Starts No time, Active ticked, and a Pause dates link." class="screenshot" width="1636" height="843" loading="lazy" decoding="async">
@@ -2847,7 +2847,7 @@
   </ol>
 
   <p><strong>What shows.</strong> Only their own upcoming dates, and only once you've sent that roster out. Each entry has the role, your organisation's name and the roster. A date they haven't answered yet says <em>(please reply)</em>. If they can't make a date, or you replace them, it comes off their calendar. Past dates drop off too.</p>
-  <p><strong>What time it shows.</strong> The role's own start time if it has one (see <a href="#c-manage-roles">Adding and changing roles</a>), otherwise the roster's <strong>first rostered role starts at</strong> time in Settings → Timing &amp; behaviour. Rostas doesn't know when a role finishes, so each entry is one hour long. If neither time is set, the date shows as an all-day entry.</p>
+  <p><strong>What time it shows.</strong> The role's own start time if it has one (see <a href="#c-manage-roles">Adding and changing roles</a>), otherwise the roster's <strong>first rostered role starts at</strong> time in Settings → Timing &amp; behaviour. The entry runs until the role's end time. If the role has no end time, the entry is one hour long. If neither time is set, the date shows as an all-day entry.</p>
   <p><strong>How quickly it changes.</strong> For Google Calendar, Rostas sends changes about every 5 minutes. The phone then decides when to show them, and a date that's been removed can stay until they refresh the calendar. Other calendars decide for themselves when to check, which can take hours. For a last-minute change, volunteers should go by their Rostas messages or Your Roster.</p>
   <p><strong>It's for looking, not answering.</strong> Deleting an entry from the calendar doesn't tell Rostas anything. A volunteer who can't come still needs to tap <strong>Can't make it</strong>. Rostas can't see anything else in their calendar, so they still need to fill in their availability.</p>
   <p><strong>How a volunteer removes it.</strong> For Google Calendar, they open the same page and tap <strong>Stop and remove my calendar</strong>. In the app, the Settings button says <strong>Remove from my calendar</strong> and opens that page. On an iPhone or in Outlook, they remove it in their calendar app, the same way as any other calendar.</p>
@@ -3310,16 +3310,16 @@
   <h3 class="sub-title" id="c-new-step2">Step 2 — Roles</h3>
   <p>Step 2 opens on <strong>Start from rosters you already have</strong>. If you have a recent roster in Word, Excel or a spreadsheet, or a printed one you can photograph, start there: Rostas reads it and fills in the roles, the day, and each volunteer's roles, how often they serve and who they serve with. Nothing is used until you've checked it. See <a href="#c-new-past-roster">Starting from a past roster</a> below.</p>
   <p>No past roster? Click <strong>Set up roles by hand instead</strong> and set them up as follows.</p>
-  <p>Define the roles that need to be filled each time this roster runs. For each role, set a minimum and maximum number of people required, and, if you like, the time it <strong>Starts</strong>. You can add, rename, or retire roles later from <a href="#c-manage-roles">Adding and changing roles</a>.</p>
+  <p>Define the roles that need to be filled each time this roster runs. For each role, set a minimum and maximum number of people required, and, if you like, the times it <strong>Starts</strong> and <strong>Ends</strong>. You can add, rename, or retire roles later from <a href="#c-manage-roles">Adding and changing roles</a>.</p>
 
   <div class="callout callout-info">
     <span class="callout-icon">🕑</span>
-    <strong>Role times are optional.</strong> On a roster where roles start at different times (a marae day with the kitchen at 7am and the karanga at 10am, or Morning Tea at 11am), choose each role's <strong>Starts</strong> time. It then shows after the role name in the Roster Board's green role bars, on the volunteer's roster in the app and in emails, e.g. "Serving Morning Tea · 11am". Text messages leave it out to stay within one text. Leave it on <strong>No time</strong> and nothing extra is shown. You can set the same times later on the roster cycle's Roles step or in <a href="#c-manage-roles">Manage roles</a>.
+    <strong>Role times are optional.</strong> On a roster where roles start at different times (a marae day with the kitchen at 7am and the karanga at 10am, or Morning Tea at 11am), choose each role's <strong>Starts</strong> time, and an <strong>Ends</strong> time if that helps. It then shows after the role name in the Roster Board's green role bars, on the volunteer's roster in the app and in emails, e.g. "Serving Morning Tea · 11am" or, with an end time, "11am to 12pm". Text messages leave it out to stay within one text. Leave both on <strong>No time</strong> and nothing extra is shown. You can set a start without an end, but an end needs a start. You can set the same times later on the roster cycle's Roles step or in <a href="#c-manage-roles">Manage roles</a>.
   </div>
 
   <figure>
     <img src="crops/new-roster-step1-roles.png" data-full="new-roster-step1-roles.png" alt="Set up a new roster: Step 2 — Roles for a Community Meal, each role with Min and Max fields and a Starts time (Chicken Dish and Rice Dish 6:00 PM, Serving 6:15 PM, Dishes no time)" class="screenshot crop" width="638" height="518" loading="lazy" decoding="async">
-    <figcaption>Step 2: add the roles for this roster. Set minimum and maximum people for each role, and optionally when it <strong>Starts</strong>. Rostas always tries to fill the minimum, and never goes over the maximum.</figcaption>
+    <figcaption>Step 2: add the roles for this roster. Set minimum and maximum people for each role, and optionally when it <strong>Starts</strong> and <strong>Ends</strong>. Rostas always tries to fill the minimum, and never goes over the maximum.</figcaption>
   </figure>
 
   <div class="callout callout-tip">
@@ -3341,7 +3341,7 @@
     <figcaption>A past roster pasted in from a spreadsheet: a row for each date, a column for each role, and the names in the cells.</figcaption>
   </figure>
 
-  <p><strong>What Rostas can read.</strong> A table with a row (or column) of dates and a role name for each line, with the names of who served in the cells. For a roster that runs most days, two other layouts work too: a row for each week with the days across the top, and a monthly calendar with the names under each date. Two people in one cell, such as "Ethan Doyle &amp; Rosa Benedetti", are both counted. If Rostas can't make sense of a pasted table, it tries once more with AI. If it still can't, it says how much it could read, so you can tidy the table and paste it again.</p>
+  <p><strong>What Rostas can read.</strong> A table with a row (or column) of dates and a role name for each line, with the names of who served in the cells. For a roster that runs most days, two other layouts work too: a row for each week with the days across the top, and a monthly calendar with the names under each date. Two people in one cell, such as "Ethan Doyle &amp; Rosa Benedetti", are both counted. A time beside a name, such as "Ana Reid 9am-12pm", is taken off the name and used as the role's <strong>Starts</strong> and <strong>Ends</strong>. If a role had several different shifts, its times are left blank and the note lists the shifts, so you can make a roster for each one. If Rostas can't make sense of a pasted table, it tries once more with AI. If it still can't, it says how much it could read, so you can tidy the table and paste it again.</p>
 
   <figure>
     <img src="crops/new-roster-past-roster-daily.png" data-full="new-roster-past-roster-daily.png" alt="A shop roster pasted into the Your most recent roster box: a row for each week from 5 October to 23 November, columns for Monday to Saturday, and a first name in each cell, with the line Got it: 9 rows × 7 columns" class="screenshot crop" width="619" height="308" loading="lazy" decoding="async">
@@ -3357,7 +3357,7 @@
 
   <p>From there, each step shows a note beginning <strong>From your past roster</strong> that says what it filled in. Change anything that isn't right:</p>
   <ul>
-    <li><strong>Step 2 — Roles:</strong> one role for each role in your past roster, for example "2 roles over 8 dates". <strong>Max</strong> is the usual number of people on a date. Check the minimums, rename or reorder the roles, and set a <strong>Starts</strong> time if you want one.</li>
+    <li><strong>Step 2 — Roles:</strong> one role for each role in your past roster, for example "2 roles over 8 dates". <strong>Max</strong> is the usual number of people on a date. Check the minimums, rename or reorder the roles, and set <strong>Starts</strong> and <strong>Ends</strong> times if you want them. If your roster had times beside the names, they're already filled in.</li>
     <li><strong>Step 3 — Season:</strong> the day and how often, for example "Sunday on 100% of dates, weekly". A roster that ran most days is set to Daily, for example "daily, with people on Mon, Tue, Wed, Thu, Fri, Sat", and those become its <a href="#c-daily-open">Days open</a>. You still choose <strong>First rostered role starts at</strong> (unless you gave a role a start time) and the start date.</li>
     <li><strong>Step 4 — Volunteers:</strong> opens on <strong>Match names</strong> (below), then the people from your past roster are ticked for you.</li>
     <li><strong>Step 5 — Set up:</strong> each volunteer's roles, how often they serve, and who they serve with are filled in, and each profile shows the dates it was worked out from.</li>
@@ -3568,7 +3568,7 @@
   </figure>
 
   <h3 class="sub-title" id="c-rebuild-step2">Step 2 — Roles</h3>
-  <p>This step shows one card, <strong>Edit Roles</strong>: every role on this roster with its name, its <strong>Min</strong> and <strong>Max</strong> headcount, the time it <strong>Starts</strong>, and an <strong>Active</strong> tick box. You can rename a role, change its headcount, set or change its start time, untick it to leave it out, or use <strong>+ Add a role</strong>. What you set here carries forward to later builds. Roles start out as they were last time, so on a routine build you can usually just click <strong>Continue to Role Prefs →</strong>.</p>
+  <p>This step shows one card, <strong>Edit Roles</strong>: every role on this roster with its name, its <strong>Min</strong> and <strong>Max</strong> headcount, the times it <strong>Starts</strong> and <strong>Ends</strong> (both optional), and an <strong>Active</strong> tick box. You can rename a role, change its headcount, set or change its times, untick it to leave it out, or use <strong>+ Add a role</strong>. What you set here carries forward to later builds. Roles start out as they were last time, so on a routine build you can usually just click <strong>Continue to Role Prefs →</strong>.</p>
   <p>There's no separate Save button: any change you make is saved when you leave the step, whether by Back, Continue, or clicking a circle at the top.</p>
 
   <figure>
@@ -3898,7 +3898,7 @@
   <ol class="steps">
     <li>Open <strong>Builds</strong>.</li>
     <li>Click the <strong>⋯</strong> button on the roster's row.</li>
-    <li>Click <strong>Manage roles</strong>. The page lists every role with its headcount, its start time and an active switch.
+    <li>Click <strong>Manage roles</strong>. The page lists every role with its headcount, its start and end times and an active switch.
       <figure>
         <img src="crops/build-dashboard-manage-roles.png" data-full="build-dashboard-manage-roles.png" alt="The Manage roles page listing each role with its headcount, a Starts time in the Time column, an Active / Inactive switch and a Reorder menu" class="screenshot crop" width="1190" height="365" loading="lazy" decoding="async">
         <figcaption>Each role shows its <strong>Headcount</strong> (the minimum and maximum people to roster), its <strong>Time</strong> (when it starts, optional) and an <strong>Active / Inactive</strong> switch.</figcaption>
@@ -3916,7 +3916,7 @@
         <tr><td><strong>Add a role</strong></td><td>Use the add option at the bottom of the list; enter the name and its minimum and maximum headcount.</td></tr>
         <tr><td><strong>Rename a role</strong></td><td>Use <strong>Rename</strong> on the role. The new name appears in future messages to volunteers.</td></tr>
         <tr><td><strong>Change headcount</strong></td><td>Adjust the minimum and maximum for how many people the role needs each time. Dates you've already sent keep the number they had. To add someone to one of those, use <a href="#d-extra">+ Person on the Board</a>.</td></tr>
-        <tr><td><strong>Set a start time</strong></td><td>Choose the role's time in the <strong>Time</strong> column (optional). It shows on the Roster Board, in the volunteer app and in emails straight after you save; choose <strong>No time</strong> to remove it.</td></tr>
+        <tr><td><strong>Set start and end times</strong></td><td>Choose when the role <strong>Starts</strong> and <strong>Ends</strong> (both optional, unless the role is ticked <strong>Paid</strong>). It shows on the Roster Board, in the volunteer app and in emails straight after you save; choose <strong>No time</strong> to remove it.</td></tr>
         <tr><td><strong>Deactivate a role</strong></td><td>Switch it to <strong>Inactive</strong>. It drops out of future builds but keeps its history, and you can reactivate it any time.</td></tr>
         <tr><td><strong>Pause a role for some dates</strong></td><td>Click <strong>Pause dates…</strong> under the role and choose the first and last date to leave it out. See <a href="#c-manage-roles-pause">below</a>.</td></tr>
       </tbody>

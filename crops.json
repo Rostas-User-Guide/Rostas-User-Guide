@@ -40,8 +40,8 @@
     },
     "vol-list": {
       "src": "vol-list.png",
-      "box": [0, 0, 1485, 675],
-      "highlights": [[412, 17, 624, 62], [1108, 13, 1457, 66]]
+      "box": [0, 0, 1458, 779],
+      "highlights": [[226, 22, 488, 80], [1055, 17, 1427, 85]]
     },
     "builds-dashboard-rows": {
       "src": "builds-dashboard.png",

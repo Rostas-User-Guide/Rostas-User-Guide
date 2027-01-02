@@ -110,8 +110,8 @@
     },
     "vol-list-install-menu": {
       "src": "vol-list-install-menu.png",
-      "box": [80, 324, 1565, 940],
-      "highlights": [[1285, 652, 1508, 752]]
+      "box": [80, 362, 1565, 975],
+      "highlights": [[1285, 690, 1508, 790]]
     },
     "insights-overview-table": {
       "src": "insights-overview-table.png",
